@@ -1,318 +1,276 @@
 {
-  "atualizado_em": "2026-11-29T03:16:50Z",
-  "total_analisado": 117,
+  "atualizado_em": "2026-11-29T12:35:13Z",
+  "total_analisado": 118,
   "x_recife": [
     {
-      "termo": "Argentina",
-      "posicao": 1,
-      "variacao": "=",
-      "direcao": "igual",
-      "url": "https://x.com/search?q=Argentina",
-      "ruido": false
-    },
-    {
-      "termo": "Botafogo",
-      "posicao": 2,
-      "variacao": "=",
-      "direcao": "igual",
-      "url": "https://x.com/search?q=Botafogo",
-      "ruido": false
-    },
-    {
-      "termo": "Botafogo",
-      "posicao": 3,
-      "variacao": "-1",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=Botafogo",
-      "ruido": false
-    },
-    {
-      "termo": "Fortaleza",
-      "posicao": 4,
-      "variacao": "=",
-      "direcao": "igual",
-      "url": "https://x.com/search?q=Fortaleza",
-      "ruido": false
-    },
-    {
-      "termo": "Alex Telles",
-      "posicao": 5,
-      "variacao": "=",
-      "direcao": "igual",
-      "url": "https://x.com/search?q=Alex%20Telles",
-      "ruido": false
-    },
-    {
-      "termo": "Leila",
-      "posicao": 6,
-      "variacao": "=",
-      "direcao": "igual",
-      "url": "https://x.com/search?q=Leila",
-      "ruido": false
-    },
-    {
-      "termo": "Michel Araújo",
-      "posicao": 7,
-      "variacao": "=",
-      "direcao": "igual",
-      "url": "https://x.com/search?q=Michel%20Ara%C3%BAjo",
-      "ruido": false
-    },
-    {
-      "termo": "#SurvivorSeries",
-      "posicao": 8,
-      "variacao": "+1",
-      "direcao": "sobe",
-      "url": "https://x.com/search?q=%23SurvivorSeries",
-      "ruido": false
-    },
-    {
-      "termo": "Abel",
-      "posicao": 9,
-      "variacao": "-1",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=Abel",
-      "ruido": false
-    },
-    {
       "termo": "Estudiantes",
-      "posicao": 10,
+      "posicao": 1,
       "variacao": "=",
       "direcao": "igual",
       "url": "https://x.com/search?q=Estudiantes",
       "ruido": false
     },
     {
-      "termo": "Kanu",
-      "posicao": 11,
-      "variacao": "=",
-      "direcao": "igual",
-      "url": "https://x.com/search?q=Kanu",
-      "ruido": false
-    },
-    {
-      "termo": "Nestor",
-      "posicao": 12,
-      "variacao": "=",
-      "direcao": "igual",
-      "url": "https://x.com/search?q=Nestor",
-      "ruido": false
-    },
-    {
-      "termo": "Vojvoda",
-      "posicao": 13,
-      "variacao": "=",
-      "direcao": "igual",
-      "url": "https://x.com/search?q=Vojvoda",
-      "ruido": false
-    },
-    {
-      "termo": "Criciúma",
-      "posicao": 14,
-      "variacao": "=",
-      "direcao": "igual",
-      "url": "https://x.com/search?q=Crici%C3%BAma",
-      "ruido": false
-    },
-    {
-      "termo": "Matheus Martins",
-      "posicao": 15,
-      "variacao": "=",
-      "direcao": "igual",
-      "url": "https://x.com/search?q=Matheus%20Martins",
-      "ruido": false
-    },
-    {
-      "termo": "#AltasHoras",
-      "posicao": 16,
-      "variacao": "=",
-      "direcao": "igual",
-      "url": "https://x.com/search?q=%23AltasHoras",
-      "ruido": false
-    },
-    {
-      "termo": "#FestaAFazenda",
-      "posicao": 17,
+      "termo": "#BeckyRunawayConcert",
+      "posicao": 2,
       "variacao": "+1",
       "direcao": "sobe",
-      "url": "https://x.com/search?q=%23FestaAFazenda",
+      "url": "https://x.com/search?q=%23BeckyRunawayConcert",
       "ruido": false
     },
     {
-      "termo": "Carlos Miguel",
-      "posicao": 18,
+      "termo": "#GMMTVStarlympics2026",
+      "posicao": 3,
       "variacao": "-1",
       "direcao": "cai",
-      "url": "https://x.com/search?q=Carlos%20Miguel",
+      "url": "https://x.com/search?q=%23GMMTVStarlympics2026",
       "ruido": false
     },
     {
-      "termo": "Montoro",
-      "posicao": 19,
+      "termo": "Botafogo",
+      "posicao": 4,
       "variacao": "+1",
       "direcao": "sobe",
-      "url": "https://x.com/search?q=Montoro",
+      "url": "https://x.com/search?q=Botafogo",
+      "ruido": false
+    },
+    {
+      "termo": "Pedro Sampaio",
+      "posicao": 5,
+      "variacao": "+1",
+      "direcao": "sobe",
+      "url": "https://x.com/search?q=Pedro%20Sampaio",
+      "ruido": false
+    },
+    {
+      "termo": "Lula",
+      "posicao": 6,
+      "variacao": "+2",
+      "direcao": "sobe",
+      "url": "https://x.com/search?q=Lula",
+      "ruido": false
+    },
+    {
+      "termo": "Trabuco",
+      "posicao": 7,
+      "variacao": "=",
+      "direcao": "igual",
+      "url": "https://x.com/search?q=Trabuco",
       "ruido": false
     },
     {
       "termo": "Sosa",
-      "posicao": 20,
-      "variacao": "-1",
-      "direcao": "cai",
+      "posicao": 8,
+      "variacao": "+1",
+      "direcao": "sobe",
       "url": "https://x.com/search?q=Sosa",
       "ruido": false
+    },
+    {
+      "termo": "Abel",
+      "posicao": 9,
+      "variacao": "+1",
+      "direcao": "sobe",
+      "url": "https://x.com/search?q=Abel",
+      "ruido": false
+    },
+    {
+      "termo": "Leila",
+      "posicao": 10,
+      "variacao": "+2",
+      "direcao": "sobe",
+      "url": "https://x.com/search?q=Leila",
+      "ruido": false
+    },
+    {
+      "termo": "#BARMYPROTECT",
+      "posicao": 11,
+      "variacao": "=",
+      "direcao": "igual",
+      "url": "https://x.com/search?q=%23BARMYPROTECT",
+      "ruido": false
+    },
+    {
+      "termo": "#BTSPROTECT",
+      "posicao": 12,
+      "variacao": "+1",
+      "direcao": "sobe",
+      "url": "https://x.com/search?q=%23BTSPROTECT",
+      "ruido": false
+    },
+    {
+      "termo": "#ARMYSPROTECTBTS",
+      "posicao": 13,
+      "variacao": "+1",
+      "direcao": "sobe",
+      "url": "https://x.com/search?q=%23ARMYSPROTECTBTS",
+      "ruido": false
+    },
+    {
+      "termo": "B-ARMY MASS REPORT",
+      "posicao": 14,
+      "variacao": "+1",
+      "direcao": "sobe",
+      "url": "https://x.com/search?q=B-ARMY%20MASS%20REPORT",
+      "ruido": false
+    },
+    {
+      "termo": "Fortaleza",
+      "posicao": 15,
+      "variacao": "+1",
+      "direcao": "sobe",
+      "url": "https://x.com/search?q=Fortaleza",
+      "ruido": false
+    },
+    {
+      "termo": "Afeganistão",
+      "posicao": 16,
+      "variacao": "+1",
+      "direcao": "sobe",
+      "url": "https://x.com/search?q=Afeganist%C3%A3o",
+      "ruido": false
+    },
+    {
+      "termo": "Carlos Miguel",
+      "posicao": 17,
+      "variacao": "+2",
+      "direcao": "sobe",
+      "url": "https://x.com/search?q=Carlos%20Miguel",
+      "ruido": false
+    },
+    {
+      "termo": "THE ESSENCE OF CHARM W CL",
+      "posicao": 18,
+      "variacao": "=",
+      "direcao": "igual",
+      "url": "https://x.com/search?q=THE%20ESSENCE%20OF%20CHARM%20W%20CL",
+      "ruido": false
+    },
+    {
+      "termo": "FELIPE MELO",
+      "posicao": 19,
+      "variacao": "NOVO",
+      "direcao": "novo",
+      "url": "https://x.com/search?q=FELIPE%20MELO",
+      "ruido": false
+    },
+    {
+      "termo": "Sociedade Esportiva Palmeiras",
+      "posicao": 20,
+      "variacao": "+1",
+      "direcao": "sobe",
+      "url": "https://x.com/search?q=Sociedade%20Esportiva%20Palmeiras",
+      "ruido": true
     }
   ],
   "google_trends": [
     {
       "termo": "Pernambuco",
       "volume": "Últimas 12h",
-      "manchete": "Secretaria de Educação e Esportes de Pernambuco (SEE): Pernambuco encerra participação nas Paralimpíadas Escolares com 133 medalhas conquistadas",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQY0g4eWduSm5xSFdvVFRIYURFVmFmV18xa29YcTJJSEY4YzBLTUZFam9ZclBkMnJzRWxMVGZRUk5Ca2U0dDdBS1h1UXZ5aTNCamhtbzNNTGViQTFGRlFDUXFjZWV2LXlPNGFzMnh6bmM3bWVWTjJ2SWRWTUwyWjBuS2F3cUtkNkNoRnRxUDdNZU05LTZSaGVUakVrUVhfb1M1LWFSdDBTY2VkVHNoaTNhbVRtVjIzME0wbmptdm9CLWQtQQ?oc=5"
+      "manchete": "JC: Distratos crescem e pressionam mercado imobiliário de Pernambuco",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYTZXSUJzVFBYbi1fSlVnYm4yLUM1bDhwSTNtTnJDZGJjNjBRVmFic2k3X3pMNVNZYXFFbVc1cWVHVlpPekRFSmYtT3A1WW5pU2xkZGItUm90X3NxQ25BWDZsX0dRcGs0TGRUTnBBdVQwbXdpdzFRRk5vdjgxS2o0STdwbTl0d3paUGQ1bUlnb19saTcyMHRiNVpmRGNYTEUwSFZoX0xlckpfWUFHczFKUmctQUlhWTFtYURBandXT0h5bzg?oc=5"
     },
     {
       "termo": "Pernambuco",
       "volume": "Últimas 12h",
-      "manchete": "G1: Idosa é atacada na rua com mais de dez facadas; agressor é preso ao entrar em posto policial para evitar linchamento",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUnNxVmhmdFo0akVSajNKS1RROTFVYW5RSWxJQndYT19YYlJ4UHl4RXJyN0Nsb1BlZ2tSTFg0RHhpdnFQMDE5U2piVXFxM3RQSFItNVFFWUlyZHZZRmtBa3E2NXA1cHZmV1JYcVlFRU9ZSXl4S0RBNTRYTHRDVmluU3N3NUlXdkoyU1BsaU1VVHhWWFNQQUFXZkRhWWIxX0g4akU5SUc4X0xONzhZNFlsY3c1dHpFYU1ZRUHSAcgBQVVfeXFMTVRfdDZqTm5KMXczXzFfdE5iVi1Dc1ZFSDN3MFJFV2xXNFB3X25ib2tsUTdFZU5rclBacGN1WllaSnZoLUlLajUyajRJbnlsbWQxWXhlalIxSjUyR0FMOEFBTm5zWWJTN294bkRvVDJOdzlfakthSXFZbjI5RW1LWTRGam5EUHBya0Z2TFBodDhNaVRGNWVwMnlaeEVLeWdha05EcENESkZ0aHY1LWdiUTJ3dWU4VXBrRTlQNk5RYlZTYWhhdm5xSDI?oc=5"
+      "manchete": "G1: Previsão do tempo hoje para Paulista (PE): sol com algumas nuvens; não chove",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQd3JEei1hcV83QlJfYmVrcFR1YjNQSUk3OUVHc25jd2djR1pJZGpRaWxmeWxiMUhfOFJ4N1c5MDh2eGxpQWR0emVNRjV6dmJYM0Y5MDU3RGN2cS1hQzdoZktqNjdTem9yMzFVcW9SSDk2ZGxuNjZpUlhTZE5ySzZXVVRzM1dfZUx5akZSUUF5VWFjY3BFRDFaOElXTnV6dnRPR2JuUnhtTHNWZmJZT0JubW9WX3F3Q0UtTnJJM2pGRVd4ejVUSk5sSTA2UmU2VGVFZjJNWmVvLVlXTkZNdExHa2N0cjTSAfMBQVVfeXFMTmx3ai11NDlFX0wyUkhHdU5FUW1aWk1KZnFWbHdQZUx2M0Q4Qm8tRTdSN29JYjNRSk56Y0hyRTEyZHA5NlB6R3AtUmppd2lnLWFxWlVVd25DaS1LN3V2Q1VUZ1FJN09EMzB0cTg4SF9FYmcza0xMd0J2UjgtZU9NYmRUc0twZVUzTDhjdU16ZnBhSDg3a3lOUjZSQlFqelpVTFNDZEY3YlloemxsdHNUckY5OWxRRUk3U0xGdVN2WmpjeG9mRmhVUVo1RklqZlRPNzc5Sno1TWhfamZCNVAzTmlPX01Ed1JtRmdvVEw2aEoxb2Vz?oc=5"
     },
     {
       "termo": "Pernambuco",
       "volume": "Últimas 12h",
-      "manchete": "Tribuna do Sertão: Unidos pela Cura Pernambuco celebra trajetória pela promoção do diagnóstico precoce do câncer infantojuvenil",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNcWE2VFVWYmVic2dCV0RtemZqOGMyT1B0NmxZRG41eDRiQlpWUklMT1Ayb3p3OHpWRGUzSWpPVGJ0a2JqQ05oNW53cnhQbjBuQkxBUHgwM1ZEQW93V0JDSGY5d0F6OV9mbFV5ZExISjlTaC1uOGxFRVFURGZGU0ZJRWxvTXJtYWxNN250cjNUUWNFVFdMQUVZNXBtWHZnZlhlUXo5X3ZYaS16TlltSVNyOGkxNnZrOTcxbnVpaDRDdVBSX1RBMll6aG55S0lQUXBSU09nNXBHVlZ1eXctaDAxUWd5ckxUeEgwUTdqYXJRLXF2QkltV0JxRXZaaHU?oc=5"
-    },
-    {
-      "termo": "Pernambuco",
-      "volume": "Últimas 12h",
-      "manchete": "Diario de Pernambuco: Metrô do Recife vai funcionar aos domingos em dezembro",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMktPOUQ4MkRVTXB3b3lLNzg3eTBNRTc3Y3V0UFZYem9oMjJ4Xzg5dFdDSVF4bWtMZWJEei03WXdDTHhZanFFV3piN2RvOHpBMWxfWmtVb2FNYlJNVlZ3QTc0LThrSWhsUXdhdnY0TUNwaVhWNzdwTGxWUmVael91YmxTcXp3SFMtMzF1VlhIRGs0bUxuR0MwSVJHZUNpdXVTempBWXMyNXM4SEsyNmJMMjV1Nm9ETS1aVEMtdHNYNmFrS28?oc=5"
+      "manchete": "ANF - Agência de Notícias das Favelas: Tradições mantidas pelo povo conquistam título de Patrimônio Cultural Imaterial em Pernambuco e no Brasil - ANF",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNN29RRHdXa05HT0JEN3EyYjY1Z2VCQVM5b1VFdW1pQnBJRGFmRXI0YTh1MmFDc3huTkkzZXZ1eElMSHh6UFdIN0FjWlBFdzg3dGJ3YXhyRUlfYjFXZDZ4cHFWbV8zM0NaTngwMGhkaXdDMUszcVNrRTBLcTBVYjBkRXBXR1BrNXpvQ2VaWDJnN2dpSWFpQ01QUjVPLTh0bm5MODh2Sk8xdml5cjJrNUlEODBCR1N5a3cyMGJhQno4Mkswek4xdGtCUQ?oc=5"
     },
     {
       "termo": "Recife",
       "volume": "Últimas 12h",
-      "manchete": "RioMar Recife: Ballet de Kiev - O Lago dos Cisnes",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBmaUx6ZG9XcG1hS3lpdDYwVjJmN1hyZ3FWemV0MVJQVU9UR1JMODBURllad244SGxhQy0xektBcDAzdU8wSWlIWGgzUklrajRPVlg3cTA5cG15UGNhUmVqQzNES3ZVZTFCN3FITjItS1NrN0F5d0h2WHdpNElHZw?oc=5"
+      "manchete": "RioMar Recife: Uma Celebração a Freddie Mercury",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1NZy02WEtVSzFsWHU3YzlObzRFVVR6LUJ5aUNkSFFXTGt5TmozTjJUV2NKYjJTU0dIVy1fTFB4LVFfcHM3eXZqUFhmeGpVY092Z1JqRGpSVkE2dFdJN2EyYUFyVXlVdVctRzJwTXpYaEczQm5Kb3J6Y2llLWtTQQ?oc=5"
     },
     {
       "termo": "Recife",
       "volume": "Últimas 12h",
-      "manchete": "G1: Procissão da Bandeira abre 122ª Festa do Morro da Conceição, no Recife",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQ3B4MlgybG10Z3U1ZVo2enp1RHUwQzFfckJCMFI5MUFVZWVvX0dZOEZ4RE5FV2pyUTdyaVhRX2dFb2FBVkp5V1pjM2ZVZ2pfY0JnQXNVdk9jT2RqOHB1UWd3MTdidmVzSW9XcExwRHRJaFJWWWptYmtlbXlwNW15LVlPbEM4UGpKZElSbGNNTWZxMDJoRnpWZjhkaWJwSmtYeGFrWUhLRjIyVnI5QWN5V21wbzdLc29CRjlfbHFXR3UwT01iUVl6RnRQczZaalhkVXppSWZORdIB1wFBVV95cUxOQ3B4MlgybG10Z3U1ZVo2enp1RHUwQzFfckJCMFI5MUFVZWVvX0dZOEZ4RE5FV2pyUTdyaVhRX2dFb2FBVkp5V1pjM2ZVZ2pfY0JnQXNVdk9jT2RqOHB1UWd3MTdidmVzSW9XcExwRHRJaFJWWWptYmtlbXlwNW15LVlPbEM4UGpKZElSbGNNTWZxMDJoRnpWZjhkaWJwSmtYeGFrWUhLRjIyVnI5QWN5V21wbzdLc29CRjlfbHFXR3UwT01iUVl6RnRQczZaalhkVXppSWZORQ?oc=5"
+      "manchete": "Alma Preta Jornalismo: Festival No Ar Coquetel Molotov reúne 25 atrações neste sábado no Recife",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTkFwS2lnYndsTVNYdW9IaXlVckgtdzdGTUktMzRiN3VtZHNhSlJoM0FvUUstSTVuYnlLOU5Wa3RHczBvZmREOGJVWWk5NjlLZm1LOU1fZXFOTjRTZmt3ejBKdVJVekw4SGJmVDV4aXpvanBveHJxT1VYdFl2Zkg3WXRKdw?oc=5"
     },
     {
       "termo": "Recife",
       "volume": "Últimas 12h",
-      "manchete": "Clima ao vivo: Clima ao Vivo em Recife | Câmera do tempo - veja agora - Clima ao Vivo",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5QVk01b05lbHMxdzJqT0hsWHN4emlLZzVuX0QwbmIta1FHVWRMQUx1N3RLUE5lQm91bEpBYWNuYnRvR294Uk9UbVdjNzVVMHZUSXlnZHBMdVh4MjkyT2x1Ty10YWdwVXpqXzlOeHVDdVl1alM5VFRRWTNxX1I?oc=5"
+      "manchete": "Agência Aids: Dia Mundial de Luta contra a Aids: Recife terá mobilização contra o estigma, o preconceito e as barreiras de acesso à saúde",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOOGtzRWRZYjRqNmVMNDhqd2poQ3g2UG4yUjNCQmhFc3YzTm9kTWV2WVpBdU5DaTBDUzFQTUtwam5yRnJucmFUVXRJY2JiVEZyN1NucDNjZ1pueFVUSklWLTM5anZHbi12cHlnLXR1MGhrQXREMXFGUFc3NnF0X0JESDdva1JjY1NYckc3MTFqb0FVNzFvMkVxSmpRaUMwN1lJU2tENFl2d0ZmWU9weEd6aHRjazUyVHpCV0NFOUVTaDNydktfU0M4cmx5VV9DclZ2Z2lxVjluMHZFY0pqN1JLdnRnaU1QaldCcVJITzUyMA?oc=5"
     },
     {
       "termo": "Recife",
       "volume": "Últimas 12h",
-      "manchete": "Melhores Destinos: [Black Friday] Passagens para Recife a partir de R$ 300 ida e volta",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOckNvZnQwWmxGN2g5ZkNGdmdvSldlMXRXTUxtNUtJZzFpdVJfZW53bWd2R3hIaVVRX3R0WjQ1a0xNeFN1dzRzNzlYQVlYdVNUcURUcWdVdy1VVl9sSkhnOFlmb2RycDhrU2hBMk5IVW80dEQyTmxvX0JBSGVQMUsyYVR3VS0?oc=5"
+      "manchete": "Instagram: Um voo de Recife para Goiânia chegou com cerca de duas horas e meia de atraso após os passageiros precisarem desembarcar por um problema mecânico. O juiz J. Leal de Sousa, da 5ª Vara Cível e de Arbitragem de Goiânia, condenou a Azul a pagar R$",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ldUtJckc5T2pMTkwxZVY2YXQ5aS1pN3RYdHNLaUxlaGY4VU9lWGRmM2R5blc4dW13dGxDbXhYUXotYjNmTnZQTDFBc25ZbjVJalE?oc=5"
     },
     {
-      "termo": "Região Metropolitana do Recife",
+      "termo": "Recife",
       "volume": "Últimas 12h",
-      "manchete": "Folha PE: Metrô do Recife volta a funcionar aos domingos no mês de dezembro",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONExyZmY3cFd0aERURGhQY19aMHVnREZ6WS11WloyOWhXYjdBU1VZNFBNWmRlNHVMVUFZLXJvcUtDTFAtRlJQTEN1QUtKZDBsVzlkN0hlRWJlanlOWXlPLTFoUy1ldnhSSGhhNGFsUFpOcW0yRmxXT2xHUENMRWd6cGdyMktvbU5YbUJac3BiT1hpNGk4bmdxWExTbWhaMTlfejJ4M1hUSEXSAagBQVVfeXFMTjRMcmZmN3BXdGhEVERoUGNfWjB1Z0RGelktdVpaMjloV2I3QVNVWTRQTVpkZTR1TFVBWS1yb3FLQ0xQLUZSUExDdUFLSmQwbFc5ZDdIZUViZWp5Tll5Ty0xaFMtZXZ4UkhoYTRhbFBaTnFtMkZsV09sR1BDTEVnenBncjJLb21OWG1CWnNwYk9YaTRpOG5ncVhMU21oWjE5X3oyeDNYVEhF?oc=5"
-    },
-    {
-      "termo": "Região Metropolitana do Recife",
-      "volume": "Últimas 12h",
-      "manchete": "Terra: Arquidiocese de Olinda e Recife reúne oito paróquias dedicadas a Nossa Senhora da Conceição na RMR; veja cidades",
-      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOX0FfUWtMc21Odjk5OTRXQWRTUWFyWmprRENmdW1fSTFJa2MxemdpT2F1SVhId3RNWmsxOWFaMmctY1JkTzl5NnRhRDVHWE9DV19RQ3lPVDFVZzJDZVJ0U2M0TlJTSzhWSFBUaHBpaDZJM0Y5aEhUVHNERWFxcmJBb2lHMEduSGVocW9uaEIxWmVkVnJKY1ZPcDdnNERNeG56NmlPOWs3Mm9NZEZvMlp2c3R3VVRUQk1wWFJCRHB5NUJDd3dHcjJzOVBDeDVwN05KeTh2bkJfZzdwc0RtWVYyOHBCdWdDM05mY2tUNW83U1lmX0RKLWh5MkxBUTBZZzdaeDJXRjhEdEc3QXN4TUpkaFVhZXVlV3lodUZYYnluZWh6dw?oc=5"
-    },
-    {
-      "termo": "Alepe",
-      "volume": "Últimas 12h",
-      "manchete": "Noticia Preta: Deputadas da Alepe sofrem ameaças de morte e ataques racistas em PE",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWGxJUmo4cWF5V0RLZDQ3Q0w3MzBldWxXcmNMcW54cDZpS3B1VDEtQ2thMGNDbVhyWE9fd0NuX2NybVVZeGNyc2F6RDVtYzR2cWt4SGJ1b3hGdVQxcDI5Q1BDdERwLXhzMG1BT0RRcm1RZjRnUWdEWmF4N0JZdlcxTEJDZXRzeG01WWhBRG9raVoxeGs5dTBNcE1JMFc?oc=5"
-    },
-    {
-      "termo": "Alepe",
-      "volume": "Últimas 12h",
-      "manchete": "Jamildo: Cayo Albino conquista apoio da prefeita de Jupi, Rivanda Freire",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNmh4WFVYUlllX3hreFFCdTVTelF5T2I4cUZJaERlSVUwYXdlUWY5cmRweGVWSU5LTXNZZEw5TlhlWlhPa0xlQjdzaTNNZG5TbGkwWEJUUUFPd2ZOcVB6bVFDbVFubjZDZGJObTJUUHNNSjdTUEpiUVAzekpqX1VpajBaYXU2ZFJGVlpkNkd2alREbXlOMk5YdHRGT040M3ZiU3fSAaIBQVVfeXFMTTZoeFhVWFJZZV94a3hRQnU1U3pReU9iOHFGSWhEZUlVMGF3ZVFmOXJkcHhlVklOS01zWWRMOU5YZVpYT2tMZUI3c2kzTWRuU2xpMFhCVFFBT3dmTnFQem1RQ21Rbm42Q2RiTm0yVFBzTUo3U1BKYlFQM3pKal9VaWowWmF1NmRSRlZaZDZHdmpURG15TjJOWHR0Rk9ONDN2YlN3?oc=5"
+      "manchete": "G1: Previsão do tempo hoje para o Recife (PE): sol com algumas nuvens e chuva passageira durante o dia; à noite o tempo fica firme",
+      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOSHNNZGlhV2g2YWwycDJBeDlTZWVfWjd3ekFQUHB2QmdQQlNMelNlYkNBRTIyMEs4Q19NQ1VyZzJlY2UwS2NQMnpTbk1zb21rd0pBYVI5aU8zalhHR1JwLTZxZ0N2TEpNXy1OQTN2MV9OMTgtWjVUNkNGV2xZeUVpV1dYSVJPX2d6ZGNGdndWLXlHdjZZNHY4OERtckNUX0FRVkRycm9OUEVIRGdnaE1FcW0wazBVb2pjV0QwUUlqSmxSWllOVGNyMDFpdF9JRW9POVA2dWRiM2ZZcTBmNXhTaHJLZF9wdXd3emxxbUpzY2hmMDVVWXhHOXhKZ0lVSkY5bVFHajA2TDdSY2JUTlNkSWFYclZNTmF1enRQOV9pdkFOUWhlZmkw0gG2AkFVX3lxTE1XaGs2WTI2RmlOUENPZFRLODBZbTFQSFl4cENkc0UwMHgzOElHaVN5WWotVnhGZWZaVlFwZTltaU1LMHJ4cElvWU1KUzNqX0VrTkNGMC1Ic2RQMkZKTTNYRzU2RHBjLXN1SG5PMl9JUnN2NnFEcE9hTG5KZ0swV3ozRTZ0OE1JWE8tTmVZSUZfSnEzZkFqeGhJbXlyc1BGSm84eHFiNU1vdnhqeEc2OFlzOVFDamRwdW0tV1VMUVVoV1V5UUFuSFlsd205b3JvWHlNZ01mS2doWVZJQ3ZKLTFYdHRhOTR4WG1Oek1XSFJKY3FiRkZMbG1YYkowTm5CZ0J1OXlua1RwVy1HcW02Yk5Mb3F6MXZwYi16OGtQdWNpZGpyZjM0bGhzLS14dTJySEVqczRuSEE?oc=5"
     },
     {
       "termo": "Governo de Pernambuco",
       "volume": "Últimas 12h",
-      "manchete": "G1: Morre aos 76 anos Benedito da Macuca, Patrimônio Vivo de Pernambuco",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQa3Q4Vm9Bdzc0N3pfOXcxTDEwYWhEN1VLTUtpWHp5S1hBaWFDc1dQSGc5NFFkb21qV0gxemQ5Qzc5VUFtZGRGMG9ydjhQRUVEM054M2tMVkppTWFYaHFTcG84Q182bkFWMUVlSW01NzlEUWJ4Tk5Ca3VxUXdyY3ItMUpBRVdSaS1sMW1sQ1BOUmxyU1VVbFlLOV9FR0c1Rl9QUzlvbXRMbXNHUElpY1RkbHJvQ03SAcMBQVVfeXFMUDk2ZGpqS01qZGltdmx2N2p0M2pXcnFWREpTT0I0di11TVgyTkNtM24xNkFPd3RGVTlXM3lvX0F6TC1WWDF3eVdLR3lRSF9ST04yX3JOWjIzeVF0WktHVWZ1U28wQ0ZhVmkyb2FiMkI3emxyWlVqaGJWek5MSDZxYnV4MER3YUVxbklwTlZsVXlWOGdpWktKZjl2WjFlUlRKUVJXaFBnN0ZCTzBoVlp5TndwckgyWWR6QzF6d25vZEpSc3hZ?oc=5"
-    },
-    {
-      "termo": "Governo de Pernambuco",
-      "volume": "Últimas 12h",
-      "manchete": "Diario de Pernambuco: Professor é afastado após suposta troca de mensagens com aluna em Serra Talhada",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQkM5WVJYMFlzQ3MwRE9rSjBoa0pIbUh1Wm9xRmoxOGVxVmM4clp0eDFmVTVQb203dkk4MGZwR2w4eEltWjNybVgzUS0zdVJTWDRYNkpOTzhxOWlJUVFtQTM1MFh0a1EtbEpydi0wYXdMSDhwNmYwUGxJMC1DcjEyd3VlN01za0gxbnhDNWRURUNlYy02UTlQQk8yN1Y4YlNjTEN1YU5oUUtlTFk5ZGxjY0l2ZHhZMndIQ0pRVkN6VThEcUR6Njd5RnVuM0NCN1RwN2E5VUtTNktTdFFhODdCLVJ4U0M?oc=5"
+      "manchete": "Blog do Alberes Xavier: Israel avança nas negociações para formação de um governo de unidade",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObVBjVnM3alVGZUwta1lNbDN1VHR5UFk1ZENEUFRvUm1Bc2lSbDFTQkdwNkJSV3JEaUZXTk8zejNvZGJqQ2wzemE5Z1JaSzNzZkhfZWdkeXg4enQ0dklxUWFVQ2dCX3J4ZUQzZ1dGUFdqTjhXa251VDFRbVppS2htVEtQSGkxOS1JdHQ0bkh0ekxnOWZBTkpjdVJCMkJvNHJ1U0dIS3JhR3JDRUJWWEg3alJ3VkJTdGdFVGxJ?oc=5"
     }
   ],
   "picos": [
     {
-      "termo": "apresenta melhora clínica",
-      "razao_aumento": 153.8,
+      "termo": "decisão de Dino",
+      "razao_aumento": 125.0,
       "gatilho": {
         "rede": "Imprensa",
-        "fonte": "Vero Notícias",
-        "hora": "2026-11-28T19:40:00Z",
-        "titulo": "Bolsonaro apresenta melhora clínica, mas possibilidade de cirurgia permanece",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbjRHWUlZYXJLWG02RlpnUjFrNXNRcXpQNjdjdkNkOXY4LXEtMmkySkZHOFlWX1plUXlVLTJoTEpkQ3d3Q3BiVWNxaU1sb3prVzktaE9vV1dHUkxLcmg3UEZCV0RxUFFEdDZoY2tUX3dvRW5mOVBsc3VJWVhRYXRaWjhmX1lSR1dCUW1VaTQ5bTcyVnlBVUZVNElSeTlJVW9mNGx4N0NkMjJLalZZOWQ0?oc=5",
+        "fonte": "www.correiodamanha.com.br",
+        "hora": "2026-11-28T15:45:00Z",
+        "titulo": "Flávio Bolsonaro chama decisão de Dino de \"malandragem jurídica\"",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTTRWby1HODFwdEZVclUzWEgtXzlWZHVkWF9xdGE2TWpSbUpKVnNFYjlYSTB3TE1zMDlPNjBDUUR3T2xsZmVROUZ4UjhWcTJJS1ZDcllfYWk1WUwydEV2UFBZWnR1T3ltOTZsUl9YS1BqckdidmJQTEtmcVdWaDBVNmF0V3BpVUxGSUZqNGVob1VTUEFMN0hoT1lTTlNjLU9SNzNqOUV1VFppVlpyZ0g4c1k4eVM3Wlphak1QNmstMkdpOWM?oc=5",
         "peso": 1.0
       }
     },
     {
-      "termo": "apresenta melhora",
-      "razao_aumento": 127.9,
+      "termo": "Judiciário",
+      "razao_aumento": 90.9,
       "gatilho": {
         "rede": "Imprensa",
-        "fonte": "Vero Notícias",
-        "hora": "2026-11-28T19:40:00Z",
-        "titulo": "Bolsonaro apresenta melhora clínica, mas possibilidade de cirurgia permanece",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbjRHWUlZYXJLWG02RlpnUjFrNXNRcXpQNjdjdkNkOXY4LXEtMmkySkZHOFlWX1plUXlVLTJoTEpkQ3d3Q3BiVWNxaU1sb3prVzktaE9vV1dHUkxLcmg3UEZCV0RxUFFEdDZoY2tUX3dvRW5mOVBsc3VJWVhRYXRaWjhmX1lSR1dCUW1VaTQ5bTcyVnlBVUZVNElSeTlJVW9mNGx4N0NkMjJLalZZOWQ0?oc=5",
+        "fonte": "Folha de S.Paulo",
+        "hora": "2026-11-29T02:00:00Z",
+        "titulo": "Governo quer idade mínima e freio a conflito de interesse em reforma do Judiciário, e STF mira lentidão",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQcUpkdm9KTG5iMC1lVGtwdTJCVkdFRGFNck1IdmQxdHBRRmowT2ZFUUpmeXZNcDR2YWRhLUNwQ0hQSlpoalNhZ3Ztd3YybzNwQkQ5ZlcxMl9OY2tSOC0yZGEwR2RCOGU4UG8yNU94T0hCc3dOaEQ5YmVuRUpaMTJxODkxRzh1NHotekI5YVdCT1gwTFR4OHZmQVh6dXpiWGVfTzYtSnRsWEJRRFdFcVFuRWZtdnZCbXZTcnY1bFJSa0NfdUdXTWxDdFhrRFR3V3R6YnI4Q054UDBXUHNrNEdkQjE5UGo4cEk?oc=5",
         "peso": 1.0
       }
     },
     {
-      "termo": "Bolsonaro apresenta melhora",
-      "razao_aumento": 127.9,
+      "termo": "reforma do Judiciário",
+      "razao_aumento": 90.9,
       "gatilho": {
         "rede": "Imprensa",
-        "fonte": "Vero Notícias",
-        "hora": "2026-11-28T19:40:00Z",
-        "titulo": "Bolsonaro apresenta melhora clínica, mas possibilidade de cirurgia permanece",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbjRHWUlZYXJLWG02RlpnUjFrNXNRcXpQNjdjdkNkOXY4LXEtMmkySkZHOFlWX1plUXlVLTJoTEpkQ3d3Q3BiVWNxaU1sb3prVzktaE9vV1dHUkxLcmg3UEZCV0RxUFFEdDZoY2tUX3dvRW5mOVBsc3VJWVhRYXRaWjhmX1lSR1dCUW1VaTQ5bTcyVnlBVUZVNElSeTlJVW9mNGx4N0NkMjJLalZZOWQ0?oc=5",
+        "fonte": "Folha de S.Paulo",
+        "hora": "2026-11-29T02:00:00Z",
+        "titulo": "Governo quer idade mínima e freio a conflito de interesse em reforma do Judiciário, e STF mira lentidão",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQcUpkdm9KTG5iMC1lVGtwdTJCVkdFRGFNck1IdmQxdHBRRmowT2ZFUUpmeXZNcDR2YWRhLUNwQ0hQSlpoalNhZ3Ztd3YybzNwQkQ5ZlcxMl9OY2tSOC0yZGEwR2RCOGU4UG8yNU94T0hCc3dOaEQ5YmVuRUpaMTJxODkxRzh1NHotekI5YVdCT1gwTFR4OHZmQVh6dXpiWGVfTzYtSnRsWEJRRFdFcVFuRWZtdnZCbXZTcnY1bFJSa0NfdUdXTWxDdFhrRFR3V3R6YnI4Q054UDBXUHNrNEdkQjE5UGo4cEk?oc=5",
         "peso": 1.0
       }
     },
     {
       "termo": "dieta cremosa",
-      "razao_aumento": 105.3,
+      "razao_aumento": 83.3,
       "gatilho": {
         "rede": "Imprensa",
-        "fonte": "Jovem Pan",
-        "hora": "2026-11-28T22:43:33Z",
-        "titulo": "Bolsonaro passa a receber dieta cremosa, mas segue sem previsão de alta",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcmVuUHhwdWhyVEpaNDgybTNzczNTX3gzTjUzSjM1dnNWRDcyeWFsSFB1bW9MNS1lZWx4LUc1Z3hveTFOTmM4akhPMWVuODdkeXBUakRZZVJoSGxkMFZvU3lFQUc3OC0xWk1EWDJKY0JPUHY3ODA0WEkxQU8zQmoyZFFvNHJzVVI1bHZzajhzMGJZUmgtcTNJUWlFOHpsbnFRX1E3bkNmbw?oc=5",
-        "peso": 1.0
-      }
-    },
-    {
-      "termo": "Valdemar",
-      "razao_aumento": 100.6,
-      "gatilho": {
-        "rede": "Imprensa",
-        "fonte": "O GLOBO",
-        "hora": "2026-11-28T20:45:29Z",
-        "titulo": "Lula deve receber Valdemar e deputado do PL na próxima terça",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNkwzWWwtTTdwLUp2dl9hYTdkY21DYjgyV056YnBrbnI0M3JVUUQ2WW1TQklRdW9QUE52aG1ubDdjbHhMZlE3STJGQkwyeHE4XzlnbG1kVTZtMVRMY2htbVE4WGRFT29DaVlLZXptWFZLbjdyeUhTWUc5VFRDYldSNmhKbVFsalNUMjBhSHVSZXZ5Q3lNYkh1RlhqdDZoR0M1WG56UFYzU3ZVVEV5MkU0Qm11NXVmR2pOTEdF0gHKAUFVX3lxTFBXaDIxam1GUlpVY2xDb2lNWjhHVm9MS3ltYnNQOXdjU0ZrWEEyS0I1UXl0U3F0TjdVbG9ENnNQbjY5Tlh0bkF4dTZMbzgxLXl3c0xjOU1iTHQ2M1U1TWtkWU9IU3VUVVh3NzlPUk1KQXlGdXJQdnMwZFo1SG1kcy12NHlzOThKTVBYdElzcGs4TEhZeVYzV0R2ZFNDUmJPT3E2M01qVlNmY2tUbUpBTzlDVk4zX2pZckduV1FoeHJFaHlaZjBHVHVqZXc?oc=5",
+        "fonte": "VEJA",
+        "hora": "2026-11-28T23:20:51Z",
+        "titulo": "Bolsonaro apresenta melhora clínica e passa para dieta cremosa, diz boletim médico",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVEVlY2daWVQ0WkphQmNHdTh6bjloOFZNWFZtVDliQi1WSTBybjV1ZFR0SmxyZ3pDdnRlUk5MRUhndlVZbFRVbGRRd0tJc2ZNRGtTR2tBcXFlWG1SUnk1UDlhOXJXN0Jqc3dUc2ZfX19lWnB3T084dW5iSkppMVpkRjhubGppNERjRTJwT1VMTl9oUldJemlwbE9kMDNEWU1wMndnWDdiT1QzNkw0aG1nVzBFb3FYNmlp?oc=5",
         "peso": 1.0
       }
     },
     {
       "termo": "Bolsonaro critica",
-      "razao_aumento": 90.9,
+      "razao_aumento": 83.3,
       "gatilho": {
         "rede": "Imprensa",
         "fonte": "Vero Notícias",
@@ -324,7 +282,7 @@
     },
     {
       "termo": "Flávio Bolsonaro critica",
-      "razao_aumento": 90.9,
+      "razao_aumento": 83.3,
       "gatilho": {
         "rede": "Imprensa",
         "fonte": "Vero Notícias",
@@ -335,14 +293,26 @@
       }
     },
     {
-      "termo": "gafe muito ruim",
+      "termo": "ex agente",
       "razao_aumento": 76.9,
       "gatilho": {
         "rede": "Imprensa",
-        "fonte": "G1",
-        "hora": "2026-11-28T14:27:47Z",
-        "titulo": "Lula se desculpa por fala sobre estado de saúde de FHC: 'Cometi uma gafe muito ruim'",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOWFTT3NtN3VScVJnQ1FxN0VkNWxIdjZXUWZ1TzJMTUtNNXI0SVNlNHJLeU9tRWFUREFZRnZZWUZOSzBVbVRNNG9IR292N29oT3pTYXhKd1JYTVRJemdZVzEtU3pBTXJvOURaV0UyNEE5MnYxY2lvZllpWHVhODJkRFgxbmJlUFhOVTd6ZEx1dFRDdFdtZjVnc2FzOWZ6SHNmY0FRazhDakZrNWc2bU4zX2c2SW5JbXlt0gHHAUFVX3lxTE1VUDN3VnVnVG5oYi1OZHVHeWIzOEo3cjRsU3NodW41MXFvWWwwbWdtYkZFTy1pWUYxY1UtV1pGbEVtMDZ4SzNxQ3RMREY4cWNlelVVSkxCNFlPZTFrSHB1THFJbEVpelZaWmxXZlNuVzhjQ1ExbWdTbkVRcWluT01OdjQ1YWRMb25RMnV6ZDZoemtEX194NUlMN2NZdGNHb1BDcTNpZWh3NmhveGNIOEMtam1WeGo5YVdnM2h5YUN1RjRMMXdWdkU?oc=5",
+        "fonte": "O GLOBO",
+        "hora": "2026-11-29T08:53:09Z",
+        "titulo": "PF busca no celular de ex-agente israelense respostas sobre fuga de Flávio Bolsonaro",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPajhwYVFtcEhHbkxIaFBTMC04TUZYdDc3UUJfVkpiaUs0d1JqY2JTNFIzQXBKR1E2TVJUNFlkdDNsM3FOR3l5MEIzQXNsSXZsZktYVWkxb3QxeVNCRVBkcnViM1FlYjB1Zzd2R1RDVHA1Y1A0OVVFMTlMVFpSOV9JVnRuNVh2ZUp3a2dvTnJBNHRKM1lidEl0UVRlZHZJVHRVS1dkdG83TjJNa3F2M09lTXE0cFFyVVBSa0dHQ0VuUDdweGY0MjYyNjJkRi0tYnE2MUJuR2xxTFR2WGlvcHJmWtIB7wFBVV95cUxQdkRUY0E0T2VqYm42TnhVRUgxS2tRX3JQVGFrZm9RbW85NlZrcmg2UkJibkNLaFc3RUxYOHluNmEyTE5YYXJGM1FrcFhOSWVSOUNWU05ralBjdHpuajFaVmZ4THd4WW9IenNSeWRIZVRGWm42NUZVWE5JUXpvVms4SFFpNm04dEsybDNOdGxtcGxpbHdMLVdGMGdLY3F5ZGdET1lTUFZOajJldm5peldBVElmd003ZjhYVDBMOUpHNElZUUl0WDRWNXd3OTR4LTJiNXdIZDZ3eGZOMkkwRU9ZSjFqZjA1bmNvSlVsam1tWQ?oc=5",
+        "peso": 1.0
+      }
+    },
+    {
+      "termo": "celular de ex",
+      "razao_aumento": 76.9,
+      "gatilho": {
+        "rede": "Imprensa",
+        "fonte": "O GLOBO",
+        "hora": "2026-11-29T08:53:09Z",
+        "titulo": "PF busca no celular de ex-agente israelense respostas sobre fuga de Flávio Bolsonaro",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPajhwYVFtcEhHbkxIaFBTMC04TUZYdDc3UUJfVkpiaUs0d1JqY2JTNFIzQXBKR1E2TVJUNFlkdDNsM3FOR3l5MEIzQXNsSXZsZktYVWkxb3QxeVNCRVBkcnViM1FlYjB1Zzd2R1RDVHA1Y1A0OVVFMTlMVFpSOV9JVnRuNVh2ZUp3a2dvTnJBNHRKM1lidEl0UVRlZHZJVHRVS1dkdG83TjJNa3F2M09lTXE0cFFyVVBSa0dHQ0VuUDdweGY0MjYyNjJkRi0tYnE2MUJuR2xxTFR2WGlvcHJmWtIB7wFBVV95cUxQdkRUY0E0T2VqYm42TnhVRUgxS2tRX3JQVGFrZm9RbW85NlZrcmg2UkJibkNLaFc3RUxYOHluNmEyTE5YYXJGM1FrcFhOSWVSOUNWU05ralBjdHpuajFaVmZ4THd4WW9IenNSeWRIZVRGWm42NUZVWE5JUXpvVms4SFFpNm04dEsybDNOdGxtcGxpbHdMLVdGMGdLY3F5ZGdET1lTUFZOajJldm5peldBVElmd003ZjhYVDBMOUpHNElZUUl0WDRWNXd3OTR4LTJiNXdIZDZ3eGZOMkkwRU9ZSjFqZjA1bmNvSlVsam1tWQ?oc=5",
         "peso": 1.0
       }
     }
@@ -351,272 +321,272 @@
     {
       "termo": "Bolsonaro",
       "peso_relativo": 100.0,
-      "fatia_pct": 26.88,
-      "fontes_distintas": 30
+      "fatia_pct": 24.42,
+      "fontes_distintas": 28
     },
     {
       "termo": "Lula",
-      "peso_relativo": 58.1,
-      "fatia_pct": 15.62,
-      "fontes_distintas": 17
+      "peso_relativo": 83.3,
+      "fatia_pct": 20.35,
+      "fontes_distintas": 18
     },
     {
       "termo": "Flávio",
-      "peso_relativo": 55.8,
-      "fatia_pct": 15.0,
-      "fontes_distintas": 21
+      "peso_relativo": 59.0,
+      "fatia_pct": 14.4,
+      "fontes_distintas": 20
     },
     {
       "termo": "Flávio Bolsonaro",
-      "peso_relativo": 51.2,
-      "fatia_pct": 13.75,
+      "peso_relativo": 56.4,
+      "fatia_pct": 13.78,
       "fontes_distintas": 19
     },
     {
+      "termo": "Senado",
+      "peso_relativo": 23.1,
+      "fatia_pct": 5.64,
+      "fontes_distintas": 8
+    },
+    {
+      "termo": "Trabuco",
+      "peso_relativo": 15.9,
+      "fatia_pct": 3.88,
+      "fontes_distintas": 3
+    },
+    {
       "termo": "Dino",
-      "peso_relativo": 20.9,
-      "fatia_pct": 5.62,
-      "fontes_distintas": 9
-    },
-    {
-      "termo": "melhora clínica",
-      "peso_relativo": 16.3,
-      "fatia_pct": 4.38,
-      "fontes_distintas": 7
-    },
-    {
-      "termo": "Valdemar",
-      "peso_relativo": 14.0,
-      "fatia_pct": 3.75,
+      "peso_relativo": 15.4,
+      "fatia_pct": 3.76,
       "fontes_distintas": 6
     },
     {
-      "termo": "Senado",
-      "peso_relativo": 14.0,
-      "fatia_pct": 3.75,
-      "fontes_distintas": 5
+      "termo": "Estudiantes",
+      "peso_relativo": 15.4,
+      "fatia_pct": 3.76,
+      "fontes_distintas": 1
     },
     {
-      "termo": "Argentina",
-      "peso_relativo": 14.0,
-      "fatia_pct": 3.75,
+      "termo": "Pedro",
+      "peso_relativo": 14.9,
+      "fatia_pct": 3.63,
+      "fontes_distintas": 2
+    },
+    {
+      "termo": "Becky",
+      "peso_relativo": 14.6,
+      "fatia_pct": 3.57,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "Runaway",
+      "peso_relativo": 14.6,
+      "fatia_pct": 3.57,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "Concert",
+      "peso_relativo": 14.6,
+      "fatia_pct": 3.57,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "Becky Runaway",
+      "peso_relativo": 14.6,
+      "fatia_pct": 3.57,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "Runaway Concert",
+      "peso_relativo": 14.6,
+      "fatia_pct": 3.57,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "Becky Runaway Concert",
+      "peso_relativo": 14.6,
+      "fatia_pct": 3.57,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "GMMTVStarlympics2026",
+      "peso_relativo": 13.8,
+      "fatia_pct": 3.38,
       "fontes_distintas": 1
     },
     {
       "termo": "Botafogo",
-      "peso_relativo": 13.3,
-      "fatia_pct": 3.56,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "Fortaleza",
-      "peso_relativo": 11.9,
+      "peso_relativo": 13.1,
       "fatia_pct": 3.19,
       "fontes_distintas": 1
     },
     {
+      "termo": "Valdemar",
+      "peso_relativo": 12.8,
+      "fatia_pct": 3.13,
+      "fontes_distintas": 4
+    },
+    {
+      "termo": "Sampaio",
+      "peso_relativo": 12.3,
+      "fatia_pct": 3.01,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "Pedro Sampaio",
+      "peso_relativo": 12.3,
+      "fatia_pct": 3.01,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "STF",
+      "peso_relativo": 10.3,
+      "fatia_pct": 2.5,
+      "fontes_distintas": 4
+    },
+    {
+      "termo": "Michelle",
+      "peso_relativo": 10.3,
+      "fatia_pct": 2.5,
+      "fontes_distintas": 4
+    },
+    {
       "termo": "Bolsonaro apresenta",
-      "peso_relativo": 11.6,
-      "fatia_pct": 3.12,
-      "fontes_distintas": 5
+      "peso_relativo": 10.3,
+      "fatia_pct": 2.5,
+      "fontes_distintas": 4
     },
     {
       "termo": "apresenta melhora",
-      "peso_relativo": 11.6,
-      "fatia_pct": 3.12,
-      "fontes_distintas": 5
+      "peso_relativo": 10.3,
+      "fatia_pct": 2.5,
+      "fontes_distintas": 4
+    },
+    {
+      "termo": "melhora clínica",
+      "peso_relativo": 10.3,
+      "fatia_pct": 2.5,
+      "fontes_distintas": 4
     },
     {
       "termo": "Bolsonaro apresenta melhora",
-      "peso_relativo": 11.6,
-      "fatia_pct": 3.12,
-      "fontes_distintas": 5
-    },
-    {
-      "termo": "apresenta melhora clínica",
-      "peso_relativo": 11.6,
-      "fatia_pct": 3.12,
-      "fontes_distintas": 5
-    },
-    {
-      "termo": "previsão de alta",
-      "peso_relativo": 11.6,
-      "fatia_pct": 3.12,
-      "fontes_distintas": 4
-    },
-    {
-      "termo": "milhões em emendas",
-      "peso_relativo": 11.6,
-      "fatia_pct": 3.12,
-      "fontes_distintas": 5
-    },
-    {
-      "termo": "Alex",
-      "peso_relativo": 11.2,
-      "fatia_pct": 3.0,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "Telles",
-      "peso_relativo": 11.2,
-      "fatia_pct": 3.0,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "Alex Telles",
-      "peso_relativo": 11.2,
-      "fatia_pct": 3.0,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "Leila",
-      "peso_relativo": 10.5,
-      "fatia_pct": 2.81,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "Michel",
-      "peso_relativo": 9.8,
-      "fatia_pct": 2.63,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "Araújo",
-      "peso_relativo": 9.8,
-      "fatia_pct": 2.63,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "Michel Araújo",
-      "peso_relativo": 9.8,
-      "fatia_pct": 2.63,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "PL",
-      "peso_relativo": 9.3,
+      "peso_relativo": 10.3,
       "fatia_pct": 2.5,
       "fontes_distintas": 4
     },
     {
-      "termo": "Trabuco",
-      "peso_relativo": 9.3,
-      "fatia_pct": 2.5,
-      "fontes_distintas": 4
-    },
-    {
-      "termo": "Jair",
-      "peso_relativo": 9.3,
-      "fatia_pct": 2.5,
-      "fontes_distintas": 4
-    },
-    {
-      "termo": "dieta cremosa",
-      "peso_relativo": 9.3,
-      "fatia_pct": 2.5,
-      "fontes_distintas": 4
-    },
-    {
-      "termo": "Survivor",
-      "peso_relativo": 9.1,
-      "fatia_pct": 2.44,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "Series",
-      "peso_relativo": 9.1,
-      "fatia_pct": 2.44,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "Survivor Series",
-      "peso_relativo": 9.1,
+      "termo": "Sosa",
+      "peso_relativo": 10.0,
       "fatia_pct": 2.44,
       "fontes_distintas": 1
     },
     {
       "termo": "Abel",
-      "peso_relativo": 8.4,
+      "peso_relativo": 9.2,
       "fatia_pct": 2.25,
       "fontes_distintas": 1
     },
     {
-      "termo": "Estudiantes",
-      "peso_relativo": 7.7,
-      "fatia_pct": 2.06,
+      "termo": "Leila",
+      "peso_relativo": 8.5,
+      "fatia_pct": 2.07,
       "fontes_distintas": 1
     },
     {
       "termo": "Raquel",
-      "peso_relativo": 7.0,
+      "peso_relativo": 7.7,
       "fatia_pct": 1.88,
       "fontes_distintas": 3
     },
     {
-      "termo": "PSB",
-      "peso_relativo": 7.0,
+      "termo": "Presidente",
+      "peso_relativo": 7.7,
       "fatia_pct": 1.88,
       "fontes_distintas": 3
     },
     {
-      "termo": "João",
-      "peso_relativo": 7.0,
+      "termo": "PL",
+      "peso_relativo": 7.7,
       "fatia_pct": 1.88,
       "fontes_distintas": 3
     },
     {
-      "termo": "Campos",
-      "peso_relativo": 7.0,
+      "termo": "terça feira",
+      "peso_relativo": 7.7,
       "fatia_pct": 1.88,
       "fontes_distintas": 3
     },
     {
-      "termo": "Márcio",
-      "peso_relativo": 7.0,
+      "termo": "Congresso",
+      "peso_relativo": 7.7,
       "fatia_pct": 1.88,
       "fontes_distintas": 3
     },
     {
-      "termo": "França",
-      "peso_relativo": 7.0,
+      "termo": "reunião com Lula",
+      "peso_relativo": 7.7,
       "fatia_pct": 1.88,
       "fontes_distintas": 3
     },
     {
-      "termo": "João Campos",
-      "peso_relativo": 7.0,
+      "termo": "dieta cremosa",
+      "peso_relativo": 7.7,
       "fatia_pct": 1.88,
       "fontes_distintas": 3
     },
     {
-      "termo": "Márcio França",
-      "peso_relativo": 7.0,
+      "termo": "apresenta melhora clínica",
+      "peso_relativo": 7.7,
       "fatia_pct": 1.88,
       "fontes_distintas": 3
     },
     {
-      "termo": "Campos e Márcio",
-      "peso_relativo": 7.0,
+      "termo": "previsão de alta",
+      "peso_relativo": 7.7,
       "fatia_pct": 1.88,
       "fontes_distintas": 3
     },
     {
-      "termo": "Brasil",
-      "peso_relativo": 7.0,
+      "termo": "malandragem jurídica",
+      "peso_relativo": 7.7,
       "fatia_pct": 1.88,
       "fontes_distintas": 3
     },
     {
-      "termo": "Milei",
-      "peso_relativo": 7.0,
+      "termo": "Bolsonaro chama",
+      "peso_relativo": 7.7,
       "fatia_pct": 1.88,
       "fontes_distintas": 3
     },
     {
-      "termo": "posse de Lula",
-      "peso_relativo": 7.0,
+      "termo": "Flávio Bolsonaro chama",
+      "peso_relativo": 7.7,
       "fatia_pct": 1.88,
       "fontes_distintas": 3
+    },
+    {
+      "termo": "BARMYPROTECT",
+      "peso_relativo": 7.7,
+      "fatia_pct": 1.88,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "BTSPROTECT",
+      "peso_relativo": 6.9,
+      "fatia_pct": 1.69,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "ARMYSPROTECTBTS",
+      "peso_relativo": 6.2,
+      "fatia_pct": 1.5,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "ARMY",
+      "peso_relativo": 5.4,
+      "fatia_pct": 1.31,
+      "fontes_distintas": 1
     }
   ]
 }
