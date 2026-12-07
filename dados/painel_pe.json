@@ -1,204 +1,210 @@
 {
-  "atualizado_em": "2026-12-07T00:10:19Z",
-  "total_analisado": 110,
+  "atualizado_em": "2026-12-07T08:15:19Z",
+  "total_analisado": 119,
   "x_recife": [
     {
-      "termo": "#DançaDosFamosos",
+      "termo": "Lisa",
       "posicao": 1,
-      "variacao": "+5",
-      "direcao": "sobe",
+      "variacao": "=",
+      "direcao": "igual",
+      "url": "https://x.com/search?q=Lisa",
+      "ruido": false
+    },
+    {
+      "termo": "#DançaDosFamosos",
+      "posicao": 2,
+      "variacao": "=",
+      "direcao": "igual",
       "url": "https://x.com/search?q=%23Dan%C3%A7aDosFamosos",
       "ruido": false
     },
     {
       "termo": "Vitor Roque",
-      "posicao": 2,
-      "variacao": "-1",
-      "direcao": "cai",
+      "posicao": 3,
+      "variacao": "=",
+      "direcao": "igual",
       "url": "https://x.com/search?q=Vitor%20Roque",
       "ruido": false
     },
     {
-      "termo": "Marlon",
-      "posicao": 3,
-      "variacao": "-1",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=Marlon",
-      "ruido": false
-    },
-    {
-      "termo": "Betis",
-      "posicao": 4,
-      "variacao": "-1",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=Betis",
-      "ruido": false
-    },
-    {
-      "termo": "Livinho",
-      "posicao": 5,
-      "variacao": "NOVO",
-      "direcao": "novo",
-      "url": "https://x.com/search?q=Livinho",
-      "ruido": false
-    },
-    {
       "termo": "Copa do Brasil",
-      "posicao": 6,
-      "variacao": "-2",
-      "direcao": "cai",
+      "posicao": 4,
+      "variacao": "=",
+      "direcao": "igual",
       "url": "https://x.com/search?q=Copa%20do%20Brasil",
       "ruido": false
     },
     {
-      "termo": "#Domingão",
-      "posicao": 7,
-      "variacao": "+12",
-      "direcao": "sobe",
-      "url": "https://x.com/search?q=%23Doming%C3%A3o",
-      "ruido": false
-    },
-    {
-      "termo": "Weverton",
-      "posicao": 8,
-      "variacao": "-3",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=Weverton",
-      "ruido": false
-    },
-    {
-      "termo": "Carlos Vinicius",
-      "posicao": 9,
+      "termo": "Marlon",
+      "posicao": 5,
       "variacao": "=",
       "direcao": "igual",
-      "url": "https://x.com/search?q=Carlos%20Vinicius",
-      "ruido": false
-    },
-    {
-      "termo": "Pavon",
-      "posicao": 10,
-      "variacao": "-3",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=Pavon",
-      "ruido": false
-    },
-    {
-      "termo": "O Palmeiras",
-      "posicao": 11,
-      "variacao": "-1",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=O%20Palmeiras",
-      "ruido": true
-    },
-    {
-      "termo": "Giovana",
-      "posicao": 12,
-      "variacao": "NOVO",
-      "direcao": "novo",
-      "url": "https://x.com/search?q=Giovana",
-      "ruido": false
-    },
-    {
-      "termo": "Abel Ferreira",
-      "posicao": 13,
-      "variacao": "+9",
-      "direcao": "sobe",
-      "url": "https://x.com/search?q=Abel%20Ferreira",
+      "url": "https://x.com/search?q=Marlon",
       "ruido": false
     },
     {
       "termo": "#GRExPAL",
-      "posicao": 14,
-      "variacao": "-6",
-      "direcao": "cai",
+      "posicao": 6,
+      "variacao": "NOVO",
+      "direcao": "novo",
       "url": "https://x.com/search?q=%23GRExPAL",
       "ruido": false
     },
     {
-      "termo": "Sociedade Esportiva Palmeiras",
-      "posicao": 15,
+      "termo": "#FoolInLoveEP18",
+      "posicao": 7,
+      "variacao": "+1",
+      "direcao": "sobe",
+      "url": "https://x.com/search?q=%23FoolInLoveEP18",
+      "ruido": false
+    },
+    {
+      "termo": "#ProvaDeFogo",
+      "posicao": 8,
+      "variacao": "-2",
+      "direcao": "cai",
+      "url": "https://x.com/search?q=%23ProvaDeFogo",
+      "ruido": false
+    },
+    {
+      "termo": "#WilliamEstConcertD2",
+      "posicao": 9,
+      "variacao": "=",
+      "direcao": "igual",
+      "url": "https://x.com/search?q=%23WilliamEstConcertD2",
+      "ruido": false
+    },
+    {
+      "termo": "WEVERTON",
+      "posicao": 10,
+      "variacao": "=",
+      "direcao": "igual",
+      "url": "https://x.com/search?q=WEVERTON",
+      "ruido": false
+    },
+    {
+      "termo": "Betis",
+      "posicao": 11,
+      "variacao": "=",
+      "direcao": "igual",
+      "url": "https://x.com/search?q=Betis",
+      "ruido": false
+    },
+    {
+      "termo": "Verstappen",
+      "posicao": 12,
+      "variacao": "=",
+      "direcao": "igual",
+      "url": "https://x.com/search?q=Verstappen",
+      "ruido": false
+    },
+    {
+      "termo": "WILLIAMEST REIGN TOGETHER",
+      "posicao": 13,
+      "variacao": "=",
+      "direcao": "igual",
+      "url": "https://x.com/search?q=WILLIAMEST%20REIGN%20TOGETHER",
+      "ruido": false
+    },
+    {
+      "termo": "Bruno arleu",
+      "posicao": 14,
       "variacao": "NOVO",
       "direcao": "novo",
-      "url": "https://x.com/search?q=Sociedade%20Esportiva%20Palmeiras",
-      "ruido": true
+      "url": "https://x.com/search?q=Bruno%20arleu",
+      "ruido": false
     },
     {
-      "termo": "Leila Pereira",
+      "termo": "WAIT FOR ME ONLY ME",
+      "posicao": 15,
+      "variacao": "=",
+      "direcao": "igual",
+      "url": "https://x.com/search?q=WAIT%20FOR%20ME%20ONLY%20ME",
+      "ruido": false
+    },
+    {
+      "termo": "Livinho",
       "posicao": 16,
-      "variacao": "+2",
+      "variacao": "+1",
       "direcao": "sobe",
-      "url": "https://x.com/search?q=Leila%20Pereira",
+      "url": "https://x.com/search?q=Livinho",
       "ruido": false
     },
     {
-      "termo": "Atlético de Madrid",
+      "termo": "fka twigs",
       "posicao": 17,
-      "variacao": "-3",
+      "variacao": "-1",
       "direcao": "cai",
-      "url": "https://x.com/search?q=Atl%C3%A9tico%20de%20Madrid",
+      "url": "https://x.com/search?q=fka%20twigs",
       "ruido": false
     },
     {
-      "termo": "Villasanti",
+      "termo": "kannemann",
       "posicao": 18,
-      "variacao": "-7",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=Villasanti",
-      "ruido": false
-    },
-    {
-      "termo": "O Grêmio",
-      "posicao": 19,
-      "variacao": "-6",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=O%20Gr%C3%AAmio",
+      "variacao": "=",
+      "direcao": "igual",
+      "url": "https://x.com/search?q=kannemann",
       "ruido": false
     },
     {
       "termo": "Wallace",
-      "posicao": 20,
-      "variacao": "-8",
-      "direcao": "cai",
+      "posicao": 19,
+      "variacao": "=",
+      "direcao": "igual",
       "url": "https://x.com/search?q=Wallace",
+      "ruido": false
+    },
+    {
+      "termo": "Carlos Vinicius",
+      "posicao": 20,
+      "variacao": "+1",
+      "direcao": "sobe",
+      "url": "https://x.com/search?q=Carlos%20Vinicius",
       "ruido": false
     }
   ],
   "google_trends": [
     {
-      "termo": "Pernambuco",
-      "volume": "Últimas 12h",
-      "manchete": "G1: Concursos e seleções em PE têm mais de 2,9 mil vagas e salários de até R$ 13,5 mil; saiba como se inscrever",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQSmtnb1psLTctNmE4cFo4OFkwbFZZVTRHckE4YVh5dXVtOS1xSkJoeDlvOThtMzJ1SHZ5U2VTQWk2SHR3TjBoOXdJQzlvbHhMWjV2NEpMVHFmVS1HaEpMNFQwRFZ4VEJaOTMwTHZoaUdmOGliWm90U3BYNkN0dGdIeW56cDl4VUxTNHZMc0k3Y0ItT0FQZnhrcU9zbmRMT2ZTb1A4MWJvVFBtNUR4dC1rV2dGMnBabktYQi1hTVI2UE12ZjdwOVpocDVMS2V3NklULW1FLVVoeXFobEtiWWdMTVAxSXZ2c2xFQUUtUFZ4Q0h3clFlMXfSAYQCQVVfeXFMT1VOZ2NoUzJHMklPbEVVRHU1VXBWYmFJN0xhcGZXSU5sdDQ3TGdjM2xsa0ZVd2F3QV9GMTRiLWZzWFlrRlJvVGZ1U1pEcURIYzJUWjFTRmtvQlZsa1k1Z2RUT0hDY1FQMUxHT0p5c3BhLUloc29SYmVhUVVPQ0JsMHVZU19VaGNyN0RCSFY0YWFUdVpVa0l0UUVrR0Qwa1EyQnRrcmJPNURpTkpsNm80ZGFHRW9GT1Yza21QeXlNMElZZjVHX1k1M0RpbjMwaDNJRnNROGVmazcxd1VpbWFSN245WnFyT2hmUHdlU1o2MWxFMXJpWUJueWRrRm1PUEdSZmt0NU0?oc=5"
+      "termo": "previsão do tempo recife",
+      "volume": "▲ 100+",
+      "manchete": "Previsão do tempo hoje para o Recife (PE): sol com algumas nuvens; chove rápido durante o dia e à noite",
+      "url": "https://g1.globo.com/pe/pernambuco/previsao-do-tempo/noticia/2026/12/07/previsao-do-tempo-hoje-para-o-recife-pe-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml"
     },
     {
       "termo": "Pernambuco",
       "volume": "Últimas 12h",
-      "manchete": "www.correiodamanha.com.br: MC Poze do Rodo tem dois shows cancelados em Pernambuco após ameaças atribuídas ao PCC",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxORlBTX3czeF9zdDdlSm1oZ3cwMHFKeG5wcHhRNTN2Qm01V2xEcXpLUGEwMWNKamFhbGliUExrcUx1SXJEdVhSQmE0Sm4xWU9VRF9jTlNjRmM0OElPUWhDSlZ0ME0zbjFkU29yUXNGemw2SGxCSDBmbnB0LXBIT2J5SmVoLVpXdzI4Q04yaVREa2p0MWVPNENXdzAtNHRQd29hQzBsRTJQa0ZkbDJVUUNtXzZuWWYyeFNfbkROdGZxcmhVNklXeFo1SHZTUk5FWHFIQmNDdTdTTDF2djA1YUFuY1llUzNscDhkMTZXTQ?oc=5"
+      "manchete": "Blog Cenário: Coluna da segunda: Pernambuco precisa dar uma resposta ao crime organizado",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZVBDQ1VsNW54TG5DSXdRbnZUSGZpZmh3TFhTSHVHT29USk9zdzB3XzdWVS02dmhxSmdNa0pVY1hpbWx4cFFENHRWN2RZUFVzVWFqcTZNb3pLclB2VlN0MnBXemVGcXhwa29QM0JNdFBhdTRjb0dERmNUUkVrd0o4VkFzdFRXNU5JTk9wbmtLZEhxRFM1R0hMakttTDdNSWVEcmQ3YUpFSHpUVVdMdmx5eQ?oc=5"
     },
     {
       "termo": "Pernambuco",
       "volume": "Últimas 12h",
-      "manchete": "Diario de Pernambuco: Concursos em Pernambuco oferecem mais de 2,9 mil vagas e salários de até R$ 13,5 mil",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQlQzUlhmVkxZX2lIc3A4R2U5N0RRQVozNmdmR3VLZEd6MUFCWWViSmVlQU5xOU5MdHEtODFneS1aUTg2MFlSWWR3UTR6ZEstZ1B3RXI1aUFvWFlhQzNhY0JBVkd2U2VieVB6TnZ1Q2htVGw2LUxHREt1VGRlSFlBRGJJZjR6UzdvWTktcVN6SXBLb3B1cXhfZl9ac2VQQ1lhX2RDTHN2bW1zcmlfUFRUWWNObjZPbDY2VnhBMTVDSHlkdUoyNkxJUDZUTXhCdDFHeS12UnlVWWJiejVBSV83eDFvWHNaSE5Q?oc=5"
-    },
-    {
-      "termo": "Pernambuco",
-      "volume": "Últimas 12h",
-      "manchete": "Guru dos Carros: IPVA de elétricos em Pernambuco: projeto prevê cobrança já em 2027",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQ1g1cm56cDMzN082RHdicUhvU3FhYXJuTlptcVMzelMxaGlGR213ZWphTENOaDFJYy11RmlxcDJmT0VQdWhQZDRlWTZYdlY3MnhRd3B3eGZjc2EtOEZ6SXMzbmNFZ2l0MUpTczRzdFZrT0pmSEZBcTVxMWJMbVV6M0Uta2VmMXBJQmoyd2J5LTZST25tc0ZVaEk0aFJBem5XUHlPeTdwRlRIUQ?oc=5"
+      "manchete": "www.correiodamanha.com.br: El Niño ameaça safra de cana e produtores em Pernambuco",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTDBtajJrWkJkNkphbUk2TWtsOVQ3MFprMXFXdkhzZmJiRkxlMFlQZDJQdE9LT1VJZDdVQzh6ekxsOVc2Umk4eW9HZ3Z4b08zZS1kc0lycVV3NW5HSzVDdk84U3ZzdkVzeDVjN3ZqenVTc05vQXFsMHE2SkNaOEVQbklMMHJwSF9ZLUNlVG5RcUJETnZfNHpnVUUxNGY2eHZ5UkNDYkZGU3pELUF2dlRJY3dTRXR1aG43MGp1ZDNTQmQ3by1rOXc?oc=5"
     },
     {
       "termo": "Recife",
       "volume": "Últimas 12h",
-      "manchete": "G1: MC Poze do Rodo tem shows cancelados no Grande Recife após ameaças de morte nas redes sociais; polícia investiga",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVnRaT25RcmppQUhZeUlRRmIxVzBWbjczRmNXWllYNTd5aUVRZGlYdEY5Y0IzWDFnc0tvQ0Q1d1hwQU5mQzU1VEFrNzBVaTdnZy1vN0QwaTlFMlRQRTBGMVJDT3Z5MnZxdm5GZDFaWU16WThuRG5PYVF0eTliTzBoYkhfUTlzaVlMMmpSSlVUV2FhUkYxdlR6YnpRbGlTa2VmY245WGdYNzRvUTRzRFB3UzhHZmliRWZsMDRNSEtvdVhMUTBC0gHTAUFVX3lxTE5PQ3MyX1E5c2gyRks3SGQ2ZmZuTTByNXpjbzJ0YVpZYWFKVThCaTRwUTFkSk53U3RZb0JtVlhJYk1EMEZ5MUFTQl81UmNuWUZJcGJFU3dna0xySTVPM3hiZ3ZYZDRHRFRlYW5PdXAtd1lpMUlFYkEzRFcwS3FQeDBNb0p4ZWJWcGs0bERMTG41V0pReXZ2T0Izc3FpWFNEejVUR0FmT1huOGkwMjc1WnU3S0g3QWJmR01ac2x2TFY3MVlLUllnUzZDakZVM3RVRmw3bms?oc=5"
+      "manchete": "G1: Previsão do tempo hoje para o Recife (PE): sol com algumas nuvens; chove rápido durante o dia e à noite",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNYWMxczUydERyS25fRmcybHk5SFdJWlFwMk5lOVlPVGluMW1GZU4zNE9PMk5FdXgyTUFCOVY2RklQc2ZjZW1TSTQ0RlhDR3Jfa1Z6amlRNHVWOVVSU29kY3lZeG5VSUlhYzJUQVdrMjRNSTVsMVU5Q0FhS1hzNnBnX0NrV3VKelV2T0s2d3RMQzhVWmM5QUhBNzlBaE9PUGhqeEQ2bTlCSGZXeUpyTjVTaDV0VTJ2UVZJdUZNRmV5YTZwYzFTb09ocXVzeU9SUkxZcG1mNEJPeW1pNmlXalloZkV3cmFvdEkwVndkZVA0X3VERWFVcVJKZGcwTEZqNlFhVVJzV3hPZTjSAZcCQVVfeXFMTTN3M3dJSWc3dGI5cnc4aTVOd3JuU3dJRzRGcmFjRkZGdlpwbW50aW9QLWtxX1JBSFducXFNUDd4MURiQ29jNm5yeWx1d3lXUFlpNFBLaWNxd0Y5eUVNMjhLNWdNOHJQNTB6ZUhjN2FTbWk0RUJOOTV3YW13ZG1wbjFmYWNuSWNvSlg5cTlTUGw1Q192dkt5Y2d0ZXY1VmdpZVUySDUzQjNCYjhDXzFwMjVHOGE4eXBOaFZTUmJQQkhjWmczT0pDOVpyUkhEeXFfdmxYWktJbUxxNHBKNnc3MG1UMGdxNjZFaTRzREtQZWpKUmJCVXpoNjNkWUdnWW1hejVfQmZRNFFVUTd0ZjRXVTZ4SzUzalk0?oc=5"
     },
     {
       "termo": "Recife",
       "volume": "Últimas 12h",
-      "manchete": "Blog Cenário: Recife avança em obras de conjuntos habitacionais",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSnJ0cjVUd04zdUlDd0tnU1FUWG1sZVlnaExDVGpGN2djYkdEMW5mLVRxRmdfN1FXOHVvV2RwdFVfcC1IZmNUUENYdGdCN3l1N0VuM09kcUhyQXp3YV94cUx4cjRlU3dXWlA4NVRQaDl1cVhUQUhoZEdlakRqWU0tQk9ZVGJyVHB1NjMzcW9UZms?oc=5"
+      "manchete": "Folha PE: Natal 2026: Caixa de Natal abre programação natalina do Recife",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdG91R2k0Ym90el9HUTk4SVdScHU3QUlXVjNzRWwwSDBqN2tLcGgwWk14RmdKVVJEaUhrVWFJVVY0YWtTNTFGeGJudGRHejR5YmZ2dmU2WElKOG96ckxxNjd0ZUtTaVl1ZHVhQUdCRlcwTGtMbmZnR2RQamFSTUFZcUllWlNndmU4YjllNWdUOVVSNVg2LU8xckdaTWMyeEdySTdPYnFFT1TSAawBQVVfeXFMTVIxRTZCWW5mQWF4dnVkckhzeTlSUEdOZW8wNHpZaG5Qam1zTUV4ckdLclJ5S25YVlJGVklnYTRXVi12Vl9jSnVLNzdHQklLWkVGUVZ2OXYzVnh3TlV0Ukk4RVE1MVBNdlV0cEU3OGFzdUhVa0NVankyMTFzcUJVeGU3bVlwM095VFZNOGloQWxHZ0lQNHdXRWFQQTFVMUM0UG5oZENiZHFGOXA5aA?oc=5"
+    },
+    {
+      "termo": "Recife",
+      "volume": "Últimas 12h",
+      "manchete": "TV Guararapes: Prefeitura do Recife inaugura mapa tátil na Festa do Morro",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONFBnVW5HN3VYbEIxcjYzMnlBRTZ6UWxCT3FDa3pjSzZ3Rmc4Rmhqcnh0ZGdEaHU3ZkRTRUVVNC1nNGpZM2l6cXo4RzhjWkZqRXVpX1NrUkg3eUVRVl9wSjB2X1dPWngxOExPalVMbUx5angxaEhwNDJEM3Z3dVpaQUV1T1JKYTZSLVpPLUVJTXBJeHNIQVR1ZlZWdGxfY3AwdDBUWU5SUUo4SEZicFFWT3ByX3FkV2Zl?oc=5"
+    },
+    {
+      "termo": "Recife",
+      "volume": "Últimas 12h",
+      "manchete": "Terra: Previsão do tempo em Recife hoje: veja como fica o clima nesta segunda-feira",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOUG9KVWo5ZUFLdjZVNl9fMndYYmdRSnp4azFhSVI2NFkxaFljSVRxTm9PLXdoZFVfUC1relA5Y2dwU3gza29waE5EWGN0T2xJWFNGZllhUnZDaVpfTVlaRjd3ZnAxUl9hazZjY2pCR3VKYkM2NExjek1TbDRfenpuS0JnekF0MFdsZ09xT1RsemQzUUZpSFBhOThzU0NlME1YSHdSaFBvTXY3dEJXNkV5by1YejJXbmVSNkhqdzBaNkh6eFZacUhFV3k2VE11UEg0eWtUNEI3aFZ1b2U3bXVHNWpaQVg5RTh4NElDazVXYXVvZGlndDZOQU9IcUNzb3R3OHRr?oc=5"
     },
     {
       "termo": "Recife",
@@ -207,160 +213,58 @@
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE85NF85TkhJQjJwZnIwQVRqZmY1ZmU1WThMajJobzFsaTFkMFF6dmtpZUt3WXdaeDhqeWVLejRjN1VlQ0RTZ0R3cDY4eU9aZUwwVlNUVk5KaF9sNGJxdXFUZDlrM3lwM1NvVnJEQWFwaXQ?oc=5"
     },
     {
-      "termo": "Recife",
+      "termo": "Alepe",
       "volume": "Últimas 12h",
-      "manchete": "Diario de Pernambuco: Restaurante chinês da Rua 48 se torna Patrimônio Cultural Imaterial do Recife",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTkJwNWpYWTBia1lLUUpGMmNEZUJkN2Z4blZWazN3cmZZMy1yandnaXBzTTRJRWNjeEZtQzR3blpXZ0tOMlpsR0lnZXhiQnBqRmJMclMySm9lcnBZV1lDMTFZRXNQZVRsNWttbVoyYWhnbmUzaEI0SmJ2U01JM1NGUXRweFg5MllZaDJCeHplN2dSTjJKUk85d1RUdFdBSk5pakxTWjRrdUVMeGN6aHRSUFktb19pQThYcmVGN2JmS0lOVEtxTTlxOFFVdk5pTklTSXdyYWhRbGRHaXpWck1DTU9R?oc=5"
-    },
-    {
-      "termo": "Recife",
-      "volume": "Últimas 12h",
-      "manchete": "Blog do Ricardo Antunes: Multidão lota Marco Zero para acompanhar espetáculo Caixa de Natal no Recife",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc2ZlZEJyX2tsMEtUaWNqYWgyRTdKSFN6SFg5bEFtTVpBQWpnWW42NXRWcE81Qzc5MVJrQUJKNmJsVHptUUt2U1Q3aWU4QW8yQUdHWHRoVlZ4bXZtdVRubC1TTXEwanE4VWE3Q3JxRE1ncU1xaHR1c204Wml0d2Vab2Z4aHZuZ1g3c04wREhGZEN0U2gwSWpKMWVVbFZFbmxjOHpHQU9vRjc?oc=5"
-    },
-    {
-      "termo": "Região Metropolitana do Recife",
-      "volume": "Últimas 12h",
-      "manchete": "Tribuna do Sertão: Dois shows de MC Poze são cancelados no Grande Recife após ameaças",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQ0RBNENJOTlJVUltTDhZcFhINFFwd0RJWm43Qzd3VU9ZS3FKM2w2bWRoSkgxMEVEeWQzaHdrc0NtbzlNU05mUjlHX3IzbEJxdElNUFJNTW9ENXFRVlFDOWhyY0NIa1NvMWN6M0RyZzNxNUtCZWFFTHBQM2JuRFlRd0t5Y2RJZG9yMWVQa25xeEpPbFJQSzZFZVZWcXp5cDNGMDE2RGpiX1hNb3REcHJvS1NvdHIyazlNajVad1gxMk9xcWlNRVNwT3JrVQ?oc=5"
-    },
-    {
-      "termo": "Região Metropolitana do Recife",
-      "volume": "Últimas 12h",
-      "manchete": "Jornal de Brasília: Shows de MC Poze do Rodo são cancelados em Pernambuco após ameaças atribuídas ao PCC",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZ0ItSTRrbTNVd2FwdFJTYUJuakFsUXJpbktPeUhUaXBudXZYMDJYTVZNMU9qQmpFQnB4Z3BhMG5TU0FHUFBUYWZlak5ZRE1ROXVadGVCaXRNT2gwOHN0X21vVzBHRGs0dkpDTHNpNDdTdmpBVXRlWFBwSzV2TzNhcjNNTVc3Wm1OYnc2QWlGdnR5SzhGRDJGWlFkNHdFTW5Vc0o4ZEgzTFhfc3lRTFJPZHRRMkJBcjBDUTBEVzJFVjV2WjE4NHpvZXF2QVM?oc=5"
-    },
-    {
-      "termo": "Região Metropolitana do Recife",
-      "volume": "Últimas 12h",
-      "manchete": "O Tempo: MC Poze do Rodo tem dois shows cancelados no Grande Recife após ameaças",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWVc4aTZVUnhCMy1HdUpESWFLSHlXbTdqUlo4d2xLYzVSNEg2LUlKaXZxaEdjRlUteFktMjEzd0h1MURxR256SVVlWlViYXFMc2VPNnVyTldtdUhuSHpwM1F5TXpaVDZJQ2ljcWx5Nm90NFdPT2Q5X3JDSEs3RUlrV055S0N5UVFFeEVIVW4zVXI4bEFnb0VRUU5uNDdBazlwelpyYnBCT09nSlo5cEdNM3F1Z1RBNFVIQXc?oc=5"
+      "manchete": "Blog Dellas: Giro Político: Raquel deve encerrar esta semana os contatos com sua base para definir postura na Alepe",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQ0IyQnFicWNueUl5MjNQamJzbFF1QnY4dExMNGxsWi1WRkRwbmVmZmk2ajJCVGxOek9MbTRIRnZoNUFOcFRuNlVFbVNXcHFzcm1ZLWdVVkVaS0d5aGYzRVZGYVpYaE5ZSWhyaWY5cFlFSmE0YmhWRjNoMzZPSGNLSVRGMXd6Q1A2ZzEyeG01YURYRHg3azlFc2RKcmNQc01FTnRoQU9ubXV1ejRpREV5NXBvcml0NjJiU0pGekpsMHM1eFF2bEJB?oc=5"
     },
     {
       "termo": "Alepe",
       "volume": "Últimas 12h",
-      "manchete": "Blog do Alberes Xavier: Gilson Machado encontra Flavio Bolsonaro nos Estados Unidos",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTjlSOWEzSmg1WF9ha1lnWHBIU19jX2JHM2w4Y043RU5nSUlMc3R2NFFBNUxRa0ZGb19mU0ltTXk2MnFlSkI1LW9raEhaTEJOaDRyNkNfQ2pCeF96dXE5cGFRYXBYZEtnTGp6dFB3NkQ1RnBwcktvcFlQcFlpRnhxNldqLS0xejVBSXVlZGY5UTBpMndpNHI1Z0tHbzlLSWFnUU9aYmFhejFRMlFNbXM0?oc=5"
+      "manchete": "Terra: Motociclistas por aplicativo vão protestar na manhã desta segunda (7) para cobrar IPVA zero em Pernambuco; veja local",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNM2ZqeHhXbWNYN25UUjdKY3g2Vmx5RXI2U29MSFFZNnJFX0lXdzFob0xfWkRzOG5HRVBrTjhVVzV4R3ZBdzBjcXJPT0hpaEFpcGVDU2RLamloLUFmclNoeDQ1VFpJeU05dXBIc0RSRHdPMVFQY056YlpBaXB1U2E4S0hWUi1BR1VBOVA3blB1VVJZSndYVldWSXlhU3gyeFF0UjVaVjlEei1iQjFIclBEWGZrbUk3Z1lZZ1R4cUVSUzd5SHQybWFvcmxCYk9adnFSdm1Qc0pCZnppYXFYWFZtaW5ETGZLMHJNc3J0Z2ROQnBHWjdJQlNYZnQyMkU4Ui1ETEJZRkliVkdfcGZ6ZUtZVWZzNkwwZ1MyZnhiVUJHaw?oc=5"
     },
     {
       "termo": "Alepe",
       "volume": "Últimas 12h",
-      "manchete": "Jornal Desafio: Raquel: diplomação e reforma; em Serra Talhada, CPI da Saúde e ‘Taxa do Sol’",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSFZXMkJ5ekEtUGpMb2dTcDJPcVNmMlUtNFY2Q2Q2ZHBvM1RfbGx2M1kwOWRKWm8zZFJTZlhOcVdoSW5xTUt2YVVMRU9rMjlQbmRkWklzcVY1cFdwcnpVVjNJc0J4SG5xTUljbERIMHZkMWFSeWlJamc4dzBuRGlvRUNYUHpkU3QzWll3WVFZTHo1T2JMNmx4ZUR0dmZLWFVCb3Bj?oc=5"
+      "manchete": "Diario de Pernambuco: Incêndio em estacionamento expõe insegurança na Rua da União, no Centro do Recife",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOaXpsNTdrNkVYV0RnYjYzdnNSOGVoRHMxMGJIemxOeGhqeDBtZ003VFBXTzBCZzk2MnFjT3NBSWh6RXBHNjFHVENCZ0xBMHNEZGhIdEJiS0Z6X05RVkNlNUM1Xzh2Ny1KNGpBUm40Sm5sX1NscFVwM1R0bGVxWDRGX3dMcjJiWERjc1VxcnZWanJHbzJuWnlkV2hQR09GTmxEbWc4UmpocFZER2lXZzc0RVB0akxFSmFuOGs0WFFJSjJQUlZlbDdZNHFFdjNnTWVydEdJMHVyREVlblo3dElrZy1McGU1NnE5ZmNJ?oc=5"
+    },
+    {
+      "termo": "Governo de Pernambuco",
+      "volume": "Últimas 12h",
+      "manchete": "Blog Edmar Lyra: Coluna desta segunda-feira",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XaTFyWjE4LTZTdl9uQnJmN2lxaGVWbWtjd2RHT3Z1TVFwUXlkRlhzUW5BTjh4bERWNmVhRHQ4UXhoZzlBaW1zd0VXRUZDWkg3WlJCWWZnYXZFaXJRb2tJa2NaTGFWSW12?oc=5"
+    },
+    {
+      "termo": "Governo de Pernambuco",
+      "volume": "Últimas 12h",
+      "manchete": "Blog do Alberes Xavier: Netanyahu critica Eisenkot após anúncio de formação de novo governo em Israel",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRWltZjhDdzN3Ty1QbXhRT0Jjd2JzTlVRRGcxdjlHR0h5ajRHR3dYUGZDZlFwWjY0RmFjVzduMzNOTlFrTVdSYVpHWVppQzFNWmh0c0RWLTkzMXpoc2xhXzBocnRUSFJxQlJvQVpZOWdyUmE2S1ZhOGx4bmJhYjl2N180MTBYSFNiX1pSUUd3SU42akRoMTBIUElqc3VEcGd5bmNUV3FvdXNOaF93MmVVemlvMWhubHMteDRLYU1EamdoWjd5Y0NV?oc=5"
     },
     {
       "termo": "Governo de Pernambuco",
       "volume": "Últimas 12h",
       "manchete": "Blog do Alberes Xavier: Governo Tarcísio transferiu R$ 3,86 bilhões a municípios paulistas durante o mandato",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOalJVak4tMzZtcllJNGFvNU1XeWRWOWh5bktGWXZnbnN2YUl2THlDYkpPajY5Tl8xMUpGeUJBSi16Mmd4aml4RnNDYl9qY1F2el9NbEN6Nk4tY0REb2JkaGhoZFFvRUMxa2oxYURaLXh6OEYtZm5QYm53WU5meHBXamVzbF9GU1lkM3d4ZXZzejhJU0NmVGVVZ3doclpIU19CMExqcVNHODEyUnBSMWtqVjJlQndfMlV1dmtETFBEX2RDdy1VdDVSTEZrRlhYQQ?oc=5"
-    },
-    {
-      "termo": "Governo de Pernambuco",
-      "volume": "Últimas 12h",
-      "manchete": "Blog do Ricardo Antunes: Museu do Estado de Pernambuco inaugura nova exposição na quinta-feira (10)",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWWtDbzVHWld3RkYwR19qVUU5eWRtb1VSTnhSUEVSbTRJdTZFZllRVjBSUjgzbXJEU2wzWGlWOVp4YnNKak1uemZad1J2aGJWZUZjYWFvTW9ZT0tYWHVKX2ZjbUhkNS1ldHROc2k2UHRPZFgxNjJkRUdqYWxmMWo5akIwQjBhZmFUUGptNlM5ZjloUmcxQUtqdmNrOVFKQnBWTkE?oc=5"
-    },
-    {
-      "termo": "Governo de Pernambuco",
-      "volume": "Últimas 12h",
-      "manchete": "Blog do Alberes Xavier: PSOL mantém apoio ao governo Lula em meio a divergências sobre ajuste fiscal e saída de lideranças",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOX2JxYkE2SjgtU05ueE5uOHI5aG1adnFUaEF0c0VqSlpCWkpiN2JCUEVjeGlIRkN5QjYyNzQ3OHVPb0dITE1kN19wR1h6YXgwYjZLZ3VSUWk0OU1ac0FXOW1Hb3JfSVZhX3BjY1hGMmptd3BySWhENlFveHRQbkJpLTRLX2NyMVhHZDBXd0RWVko2d1dhV3I3cnBnbFdBal8zODVQZ1Eta0xXQjVuMXlPaEtSNlVxUHQ3UmlPZUh1SGRWZzJ0YTVGWEdKaFpDb1FpWWFOcTFSUG8wLXg5LVFqYTI0cw?oc=5"
-    },
-    {
-      "termo": "Governo de Pernambuco",
-      "volume": "Últimas 12h",
-      "manchete": "Blog do Alberes Xavier: Composição do novo governo Lula reúne possíveis candidatos à sucessão presidencial em 2030",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMEtXbkhuLTluUUotT09EMVNXVUtsb2lCazM2QXZBUTR1cFlhYm5qenB4bWNFOE5QSDdDMDE3MzNzY0JEZGt0RFJzb2VmOGZiamJMeDlfUEI1VnBGcmJqOF9xVnRvWDFIRDhKYmt5Y3RnbGZ2SEtVS2hFV0JWSFZJUVBjOWxfN0F5WEZfdlo1aW5KREd3QVozb3dDNjVjSURWVTlrOTBzT3dXUk9uLWhUT2lVSlc5OXFVWm51WnF0bTZiRkNhc3p1QXR4eWlGMGl1bU10V094TVc?oc=5"
     }
   ],
   "picos": [
     {
-      "termo": "Milei",
-      "razao_aumento": 125.0,
+      "termo": "segunda feira",
+      "razao_aumento": 111.1,
       "gatilho": {
         "rede": "Imprensa",
-        "fonte": "Folha de S.Paulo",
-        "hora": "2026-12-06T17:51:00Z",
-        "titulo": "Em provocação, Milei acusa Lula de ter abraçado 'os que puseram duas bombas' na Argentina",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMzA4NjlCWXVFMHZOZmZMSGl3anVSX0UzREcwSG5QQTU0NllwQWZmSThlSUxHblpOQWpCMDlWaWxyVk1xSUJNQklMWEZVTkg0UUEyZEhJcm1sTThnUzRXQTl0WDY2UmJ1TmxBNGh5QlpxM0lnU2JiWW9yQ1ZIZ0g4aEt4S050b1AzakJFMWd1TTE2b05lUV9NVmhIV3pFNWZuMU5NQ0gxLWw2RjRXQzZZa1k0RS1FTGt1aTNiUUl6WlpUT1RqaXpoZ2pWVHl3UkRlb1E?oc=5",
-        "peso": 1.0
-      }
-    },
-    {
-      "termo": "meio a racha",
-      "razao_aumento": 93.8,
-      "gatilho": {
-        "rede": "Imprensa",
-        "fonte": "InfoMoney",
-        "hora": "2026-12-06T12:07:45Z",
-        "titulo": "Flávio Bolsonaro fala em ‘traíras’ e cobra lealdade em meio a racha no PL",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMjRIMTdfeWlQU0hiX1FXalVMMzhyX3MtN256amI4TFZqQlBjQmMyWGEwZlQtaTlOX1V6ZkNjQzdCS2FxajRTaTdxRlJSUWVhLXFoSUFRUGhVc0NuMkxuV1lIWGQ4TXdnQ0swNHlYektiYW1IcnB6VGFaakNxaU1MeGxITHpOM1R50gGOAUFVX3lxTE82VTVJRkFGM2k2dy1KQldUVWprRGFoQzNkUGVWV1FMcUwzSFNvQTJQNlNoZW50UDN3eFFZQlo5c1BJZFFjQS00NmljdzZGSHp0amhReEUtaENYUjlGTFdMbGJRVjhtdVE3dG1sYlhEUGdFS3p6OTA1M2hBSVppUnlMRTVQZjRJM1dQUlpISGc?oc=5",
-        "peso": 1.0
-      }
-    },
-    {
-      "termo": "racha no PL",
-      "razao_aumento": 93.8,
-      "gatilho": {
-        "rede": "Imprensa",
-        "fonte": "InfoMoney",
-        "hora": "2026-12-06T12:07:45Z",
-        "titulo": "Flávio Bolsonaro fala em ‘traíras’ e cobra lealdade em meio a racha no PL",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMjRIMTdfeWlQU0hiX1FXalVMMzhyX3MtN256amI4TFZqQlBjQmMyWGEwZlQtaTlOX1V6ZkNjQzdCS2FxajRTaTdxRlJSUWVhLXFoSUFRUGhVc0NuMkxuV1lIWGQ4TXdnQ0swNHlYektiYW1IcnB6VGFaakNxaU1MeGxITHpOM1R50gGOAUFVX3lxTE82VTVJRkFGM2k2dy1KQldUVWprRGFoQzNkUGVWV1FMcUwzSFNvQTJQNlNoZW50UDN3eFFZQlo5c1BJZFFjQS00NmljdzZGSHp0amhReEUtaENYUjlGTFdMbGJRVjhtdVE3dG1sYlhEUGdFS3p6OTA1M2hBSVppUnlMRTVQZjRJM1dQUlpISGc?oc=5",
-        "peso": 1.0
-      }
-    },
-    {
-      "termo": "Saúde",
-      "razao_aumento": 83.3,
-      "gatilho": {
-        "rede": "Imprensa",
-        "fonte": "Jornal Desafio",
-        "hora": "2026-12-06T20:32:00Z",
-        "titulo": "Raquel: diplomação e reforma; em Serra Talhada, CPI da Saúde e ‘Taxa do Sol’",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSFZXMkJ5ekEtUGpMb2dTcDJPcVNmMlUtNFY2Q2Q2ZHBvM1RfbGx2M1kwOWRKWm8zZFJTZlhOcVdoSW5xTUt2YVVMRU9rMjlQbmRkWklzcVY1cFdwcnpVVjNJc0J4SG5xTUljbERIMHZkMWFSeWlJamc4dzBuRGlvRUNYUHpkU3QzWll3WVFZTHo1T2JMNmx4ZUR0dmZLWFVCb3Bj?oc=5",
-        "peso": 1.0
-      }
-    },
-    {
-      "termo": "Milei acusa",
-      "razao_aumento": 75.0,
-      "gatilho": {
-        "rede": "Imprensa",
-        "fonte": "Folha de S.Paulo",
-        "hora": "2026-12-06T17:51:00Z",
-        "titulo": "Em provocação, Milei acusa Lula de ter abraçado 'os que puseram duas bombas' na Argentina",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMzA4NjlCWXVFMHZOZmZMSGl3anVSX0UzREcwSG5QQTU0NllwQWZmSThlSUxHblpOQWpCMDlWaWxyVk1xSUJNQklMWEZVTkg0UUEyZEhJcm1sTThnUzRXQTl0WDY2UmJ1TmxBNGh5QlpxM0lnU2JiWW9yQ1ZIZ0g4aEt4S050b1AzakJFMWd1TTE2b05lUV9NVmhIV3pFNWZuMU5NQ0gxLWw2RjRXQzZZa1k0RS1FTGt1aTNiUUl6WlpUT1RqaXpoZ2pWVHl3UkRlb1E?oc=5",
-        "peso": 1.0
-      }
-    },
-    {
-      "termo": "acusa Lula",
-      "razao_aumento": 75.0,
-      "gatilho": {
-        "rede": "Imprensa",
-        "fonte": "Folha de S.Paulo",
-        "hora": "2026-12-06T17:51:00Z",
-        "titulo": "Em provocação, Milei acusa Lula de ter abraçado 'os que puseram duas bombas' na Argentina",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMzA4NjlCWXVFMHZOZmZMSGl3anVSX0UzREcwSG5QQTU0NllwQWZmSThlSUxHblpOQWpCMDlWaWxyVk1xSUJNQklMWEZVTkg0UUEyZEhJcm1sTThnUzRXQTl0WDY2UmJ1TmxBNGh5QlpxM0lnU2JiWW9yQ1ZIZ0g4aEt4S050b1AzakJFMWd1TTE2b05lUV9NVmhIV3pFNWZuMU5NQ0gxLWw2RjRXQzZZa1k0RS1FTGt1aTNiUUl6WlpUT1RqaXpoZ2pWVHl3UkRlb1E?oc=5",
-        "peso": 1.0
-      }
-    },
-    {
-      "termo": "Milei acusa Lula",
-      "razao_aumento": 75.0,
-      "gatilho": {
-        "rede": "Imprensa",
-        "fonte": "Folha de S.Paulo",
-        "hora": "2026-12-06T17:51:00Z",
-        "titulo": "Em provocação, Milei acusa Lula de ter abraçado 'os que puseram duas bombas' na Argentina",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMzA4NjlCWXVFMHZOZmZMSGl3anVSX0UzREcwSG5QQTU0NllwQWZmSThlSUxHblpOQWpCMDlWaWxyVk1xSUJNQklMWEZVTkg0UUEyZEhJcm1sTThnUzRXQTl0WDY2UmJ1TmxBNGh5QlpxM0lnU2JiWW9yQ1ZIZ0g4aEt4S050b1AzakJFMWd1TTE2b05lUV9NVmhIV3pFNWZuMU5NQ0gxLWw2RjRXQzZZa1k0RS1FTGt1aTNiUUl6WlpUT1RqaXpoZ2pWVHl3UkRlb1E?oc=5",
+        "fonte": "Blog do Alberes Xavier",
+        "hora": "2026-12-07T03:01:00Z",
+        "titulo": "Coluna da segunda-feira: Fernando Dueire na Chesf",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWXdpOVBTZTJWdGNOSkNoWE1KRVVaRm12VG1zcEJBcFhUeFF1TEFpYllyV3FjbWVlVWpoMnUxcmJJSVdaZ3ZTbmpQTjZ6Q2N0bDB6NzA1bjRBaUtrbmVfSnVUZy12dnRVOEZpeDlic0lJd0dwRUlKTkphOGtaVFFjTVVRMWcyQ2V2aWNIMHRDSWFSTHJDZW1VeWR6YUMyc2Vw?oc=5",
         "peso": 1.0
       }
     },
     {
       "termo": "morrendo pela",
-      "razao_aumento": 62.5,
+      "razao_aumento": 83.3,
       "gatilho": {
         "rede": "Imprensa",
         "fonte": "O GLOBO",
@@ -369,278 +273,350 @@
         "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQ09CS1FiQVI3Yk9WQkhqRUhzRjZ3SXdzcENZNkl2UnFRYzI1WTFqWWJuNkxLSWNyRm5kYVpjMWY0M05mWUJMWXhkaHVXaFFOU0R4NElrenRRbzlBaWpFQjVLUGlwU0QwTF9sZ0pPYjJqNVhuci1ib2tlbnJVTGN6V21SYjdBMXhNUDFPeXd2X0xmZWdZZ09QUng4bWl5OUNlVnhXUGlzOThwVWRrUGVFWDhVZ0hHdUpfdWNfUmZTX3Z3R19BSnAwUV9FTmlyeGw3ZVRrQmxFWjc0SXdSNWxpT0JmRdIB8gFBVV95cUxPdEo2cEJPNkNicW1UdHJaVVJVUGUzOER3eXBFc0JVZUNuVzdnYjVocHlVN3hpNXl3endfSzNBMWcxYTZtMVRNQ001bDhhSDVjT2p3QjNsa2R4b1pYcnZpcnYtV0l2RmRNWXdoXzlGZmNfUS16WDNxNkFGZDJLVGNDS013bVNiRmU1MzVOOHphQVNXZ2UzSFNrTk5QeFRVV2NXd3ZzVWQzOUpsMXRpc0FybDZMSXI4Wm5iLTh0RVdfd041dWt5R09zdlNNRXN6SHl1Zlg2eFBuV2JnNjYycGYyOU1aV2YtN1Y2UFVyUnZyZDZzQQ?oc=5",
         "peso": 1.0
       }
+    },
+    {
+      "termo": "pela boca",
+      "razao_aumento": 83.3,
+      "gatilho": {
+        "rede": "Imprensa",
+        "fonte": "O GLOBO",
+        "hora": "2026-12-06T11:31:53Z",
+        "titulo": "Em meio a divisão interna no PL, Flávio Bolsonaro diz que 'traíras' acabam 'morrendo pela boca'",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQ09CS1FiQVI3Yk9WQkhqRUhzRjZ3SXdzcENZNkl2UnFRYzI1WTFqWWJuNkxLSWNyRm5kYVpjMWY0M05mWUJMWXhkaHVXaFFOU0R4NElrenRRbzlBaWpFQjVLUGlwU0QwTF9sZ0pPYjJqNVhuci1ib2tlbnJVTGN6V21SYjdBMXhNUDFPeXd2X0xmZWdZZ09QUng4bWl5OUNlVnhXUGlzOThwVWRrUGVFWDhVZ0hHdUpfdWNfUmZTX3Z3R19BSnAwUV9FTmlyeGw3ZVRrQmxFWjc0SXdSNWxpT0JmRdIB8gFBVV95cUxPdEo2cEJPNkNicW1UdHJaVVJVUGUzOER3eXBFc0JVZUNuVzdnYjVocHlVN3hpNXl3endfSzNBMWcxYTZtMVRNQ001bDhhSDVjT2p3QjNsa2R4b1pYcnZpcnYtV0l2RmRNWXdoXzlGZmNfUS16WDNxNkFGZDJLVGNDS013bVNiRmU1MzVOOHphQVNXZ2UzSFNrTk5QeFRVV2NXd3ZzVWQzOUpsMXRpc0FybDZMSXI4Wm5iLTh0RVdfd041dWt5R09zdlNNRXN6SHl1Zlg2eFBuV2JnNjYycGYyOU1aV2YtN1Y2UFVyUnZyZDZzQQ?oc=5",
+        "peso": 1.0
+      }
+    },
+    {
+      "termo": "morrendo pela boca",
+      "razao_aumento": 83.3,
+      "gatilho": {
+        "rede": "Imprensa",
+        "fonte": "O GLOBO",
+        "hora": "2026-12-06T11:31:53Z",
+        "titulo": "Em meio a divisão interna no PL, Flávio Bolsonaro diz que 'traíras' acabam 'morrendo pela boca'",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQ09CS1FiQVI3Yk9WQkhqRUhzRjZ3SXdzcENZNkl2UnFRYzI1WTFqWWJuNkxLSWNyRm5kYVpjMWY0M05mWUJMWXhkaHVXaFFOU0R4NElrenRRbzlBaWpFQjVLUGlwU0QwTF9sZ0pPYjJqNVhuci1ib2tlbnJVTGN6V21SYjdBMXhNUDFPeXd2X0xmZWdZZ09QUng4bWl5OUNlVnhXUGlzOThwVWRrUGVFWDhVZ0hHdUpfdWNfUmZTX3Z3R19BSnAwUV9FTmlyeGw3ZVRrQmxFWjc0SXdSNWxpT0JmRdIB8gFBVV95cUxPdEo2cEJPNkNicW1UdHJaVVJVUGUzOER3eXBFc0JVZUNuVzdnYjVocHlVN3hpNXl3endfSzNBMWcxYTZtMVRNQ001bDhhSDVjT2p3QjNsa2R4b1pYcnZpcnYtV0l2RmRNWXdoXzlGZmNfUS16WDNxNkFGZDJLVGNDS013bVNiRmU1MzVOOHphQVNXZ2UzSFNrTk5QeFRVV2NXd3ZzVWQzOUpsMXRpc0FybDZMSXI4Wm5iLTh0RVdfd041dWt5R09zdlNNRXN6SHl1Zlg2eFBuV2JnNjYycGYyOU1aV2YtN1Y2UFVyUnZyZDZzQQ?oc=5",
+        "peso": 1.0
+      }
+    },
+    {
+      "termo": "textão enigmático",
+      "razao_aumento": 83.3,
+      "gatilho": {
+        "rede": "Imprensa",
+        "fonte": "Metrópoles",
+        "hora": "2026-12-06T11:43:00Z",
+        "titulo": "O recado de Flávio Bolsonaro para Nikolas em “textão enigmático” no X",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd285d1UtUHZlLUhoWTlFdjVlbnpsb2g5NjFIM2c0U184d3F1bVlEaTFpTGpfcDZCd29RZS1iNVBLRkZzVkF4ZFk2YU9yaUxDMWlnQkh6NXVRcC1ubGg5OWVnUkJ2U2lfekdqQ2k5VExfVUROM3hxemtXUFMxSnNsalFGbFRKTThDbUw5VnM0N0pfRG1tSmZaSm1HQXZDU3o2RzFGaWtwMkdJYjY1YkUwVG10by1BME0?oc=5",
+        "peso": 1.0
+      }
+    },
+    {
+      "termo": "traíras e cobra",
+      "razao_aumento": 83.3,
+      "gatilho": {
+        "rede": "Imprensa",
+        "fonte": "InfoMoney",
+        "hora": "2026-12-06T12:07:45Z",
+        "titulo": "Flávio Bolsonaro fala em ‘traíras’ e cobra lealdade em meio a racha no PL",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMjRIMTdfeWlQU0hiX1FXalVMMzhyX3MtN256amI4TFZqQlBjQmMyWGEwZlQtaTlOX1V6ZkNjQzdCS2FxajRTaTdxRlJSUWVhLXFoSUFRUGhVc0NuMkxuV1lIWGQ4TXdnQ0swNHlYektiYW1IcnB6VGFaakNxaU1MeGxITHpOM1R50gGOAUFVX3lxTE82VTVJRkFGM2k2dy1KQldUVWprRGFoQzNkUGVWV1FMcUwzSFNvQTJQNlNoZW50UDN3eFFZQlo5c1BJZFFjQS00NmljdzZGSHp0amhReEUtaENYUjlGTFdMbGJRVjhtdVE3dG1sYlhEUGdFS3p6OTA1M2hBSVppUnlMRTVQZjRJM1dQUlpISGc?oc=5",
+        "peso": 1.0
+      }
+    },
+    {
+      "termo": "meio a racha",
+      "razao_aumento": 76.2,
+      "gatilho": {
+        "rede": "Imprensa",
+        "fonte": "InfoMoney",
+        "hora": "2026-12-06T12:07:45Z",
+        "titulo": "Flávio Bolsonaro fala em ‘traíras’ e cobra lealdade em meio a racha no PL",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMjRIMTdfeWlQU0hiX1FXalVMMzhyX3MtN256amI4TFZqQlBjQmMyWGEwZlQtaTlOX1V6ZkNjQzdCS2FxajRTaTdxRlJSUWVhLXFoSUFRUGhVc0NuMkxuV1lIWGQ4TXdnQ0swNHlYektiYW1IcnB6VGFaakNxaU1MeGxITHpOM1R50gGOAUFVX3lxTE82VTVJRkFGM2k2dy1KQldUVWprRGFoQzNkUGVWV1FMcUwzSFNvQTJQNlNoZW50UDN3eFFZQlo5c1BJZFFjQS00NmljdzZGSHp0amhReEUtaENYUjlGTFdMbGJRVjhtdVE3dG1sYlhEUGdFS3p6OTA1M2hBSVppUnlMRTVQZjRJM1dQUlpISGc?oc=5",
+        "peso": 1.0
+      }
+    },
+    {
+      "termo": "racha no PL",
+      "razao_aumento": 76.2,
+      "gatilho": {
+        "rede": "Imprensa",
+        "fonte": "InfoMoney",
+        "hora": "2026-12-06T12:07:45Z",
+        "titulo": "Flávio Bolsonaro fala em ‘traíras’ e cobra lealdade em meio a racha no PL",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMjRIMTdfeWlQU0hiX1FXalVMMzhyX3MtN256amI4TFZqQlBjQmMyWGEwZlQtaTlOX1V6ZkNjQzdCS2FxajRTaTdxRlJSUWVhLXFoSUFRUGhVc0NuMkxuV1lIWGQ4TXdnQ0swNHlYektiYW1IcnB6VGFaakNxaU1MeGxITHpOM1R50gGOAUFVX3lxTE82VTVJRkFGM2k2dy1KQldUVWprRGFoQzNkUGVWV1FMcUwzSFNvQTJQNlNoZW50UDN3eFFZQlo5c1BJZFFjQS00NmljdzZGSHp0amhReEUtaENYUjlGTFdMbGJRVjhtdVE3dG1sYlhEUGdFS3p6OTA1M2hBSVppUnlMRTVQZjRJM1dQUlpISGc?oc=5",
+        "peso": 1.0
+      }
     }
   ],
   "nuvem": [
     {
       "termo": "Bolsonaro",
       "peso_relativo": 100.0,
-      "fatia_pct": 30.36,
-      "fontes_distintas": 36
+      "fatia_pct": 27.16,
+      "fontes_distintas": 33
     },
     {
       "termo": "Flávio",
-      "peso_relativo": 53.3,
-      "fatia_pct": 16.19,
-      "fontes_distintas": 23
+      "peso_relativo": 54.5,
+      "fatia_pct": 14.81,
+      "fontes_distintas": 24
     },
     {
       "termo": "Lula",
-      "peso_relativo": 53.3,
-      "fatia_pct": 16.19,
-      "fontes_distintas": 12
+      "peso_relativo": 54.5,
+      "fatia_pct": 14.81,
+      "fontes_distintas": 15
     },
     {
       "termo": "Flávio Bolsonaro",
-      "peso_relativo": 51.1,
-      "fatia_pct": 15.52,
-      "fontes_distintas": 22
+      "peso_relativo": 52.3,
+      "fatia_pct": 14.2,
+      "fontes_distintas": 23
+    },
+    {
+      "termo": "PL",
+      "peso_relativo": 27.3,
+      "fatia_pct": 7.41,
+      "fontes_distintas": 12
     },
     {
       "termo": "Dosimetria",
-      "peso_relativo": 24.4,
-      "fatia_pct": 7.42,
+      "peso_relativo": 25.0,
+      "fatia_pct": 6.79,
       "fontes_distintas": 9
     },
     {
       "termo": "STF",
-      "peso_relativo": 22.2,
-      "fatia_pct": 6.75,
-      "fontes_distintas": 9
-    },
-    {
-      "termo": "PL",
-      "peso_relativo": 22.2,
-      "fatia_pct": 6.75,
-      "fontes_distintas": 10
-    },
-    {
-      "termo": "pena de Bolsonaro",
-      "peso_relativo": 17.8,
-      "fatia_pct": 5.4,
+      "peso_relativo": 20.5,
+      "fatia_pct": 5.56,
       "fontes_distintas": 7
-    },
-    {
-      "termo": "Brasil",
-      "peso_relativo": 16.7,
-      "fatia_pct": 5.06,
-      "fontes_distintas": 3
     },
     {
       "termo": "Lei da Dosimetria",
-      "peso_relativo": 15.6,
-      "fatia_pct": 4.72,
-      "fontes_distintas": 7
+      "peso_relativo": 20.5,
+      "fatia_pct": 5.56,
+      "fontes_distintas": 8
     },
     {
-      "termo": "Bolsonaro critica",
-      "peso_relativo": 15.6,
-      "fatia_pct": 4.72,
-      "fontes_distintas": 7
+      "termo": "Brasil",
+      "peso_relativo": 16.1,
+      "fatia_pct": 4.38,
+      "fontes_distintas": 2
     },
     {
-      "termo": "Flávio Bolsonaro critica",
-      "peso_relativo": 15.6,
-      "fatia_pct": 4.72,
-      "fontes_distintas": 7
-    },
-    {
-      "termo": "Milei",
-      "peso_relativo": 13.3,
-      "fatia_pct": 4.05,
+      "termo": "pena de Bolsonaro",
+      "peso_relativo": 13.6,
+      "fatia_pct": 3.7,
       "fontes_distintas": 6
     },
     {
+      "termo": "Bolsonaro critica",
+      "peso_relativo": 13.6,
+      "fatia_pct": 3.7,
+      "fontes_distintas": 6
+    },
+    {
+      "termo": "Flávio Bolsonaro critica",
+      "peso_relativo": 13.6,
+      "fatia_pct": 3.7,
+      "fontes_distintas": 6
+    },
+    {
+      "termo": "Lisa",
+      "peso_relativo": 13.6,
+      "fatia_pct": 3.7,
+      "fontes_distintas": 1
+    },
+    {
       "termo": "Dança",
-      "peso_relativo": 13.3,
-      "fatia_pct": 4.05,
+      "peso_relativo": 13.0,
+      "fatia_pct": 3.52,
       "fontes_distintas": 1
     },
     {
       "termo": "Famosos",
-      "peso_relativo": 13.3,
-      "fatia_pct": 4.05,
+      "peso_relativo": 13.0,
+      "fatia_pct": 3.52,
       "fontes_distintas": 1
     },
     {
       "termo": "Dança Dos Famosos",
-      "peso_relativo": 13.3,
-      "fatia_pct": 4.05,
+      "peso_relativo": 13.0,
+      "fatia_pct": 3.52,
       "fontes_distintas": 1
     },
     {
       "termo": "Vitor",
-      "peso_relativo": 12.7,
-      "fatia_pct": 3.85,
+      "peso_relativo": 12.3,
+      "fatia_pct": 3.33,
       "fontes_distintas": 1
     },
     {
       "termo": "Roque",
-      "peso_relativo": 12.7,
-      "fatia_pct": 3.85,
+      "peso_relativo": 12.3,
+      "fatia_pct": 3.33,
       "fontes_distintas": 1
     },
     {
       "termo": "Vitor Roque",
-      "peso_relativo": 12.7,
-      "fatia_pct": 3.85,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "Marlon",
-      "peso_relativo": 12.0,
-      "fatia_pct": 3.64,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "Betis",
-      "peso_relativo": 11.3,
-      "fatia_pct": 3.44,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "Raquel",
-      "peso_relativo": 11.1,
-      "fatia_pct": 3.37,
-      "fontes_distintas": 4
-    },
-    {
-      "termo": "Mercosul",
-      "peso_relativo": 11.1,
-      "fatia_pct": 3.37,
-      "fontes_distintas": 4
-    },
-    {
-      "termo": "reduzir pena",
-      "peso_relativo": 11.1,
-      "fatia_pct": 3.37,
-      "fontes_distintas": 5
-    },
-    {
-      "termo": "STF forma",
-      "peso_relativo": 11.1,
-      "fatia_pct": 3.37,
-      "fontes_distintas": 5
-    },
-    {
-      "termo": "cobra lealdade",
-      "peso_relativo": 11.1,
-      "fatia_pct": 3.37,
-      "fontes_distintas": 5
-    },
-    {
-      "termo": "Livinho",
-      "peso_relativo": 10.7,
-      "fatia_pct": 3.24,
+      "peso_relativo": 12.3,
+      "fatia_pct": 3.33,
       "fontes_distintas": 1
     },
     {
       "termo": "Copa",
-      "peso_relativo": 10.0,
-      "fatia_pct": 3.04,
+      "peso_relativo": 11.6,
+      "fatia_pct": 3.15,
       "fontes_distintas": 1
     },
     {
       "termo": "Copa do Brasil",
-      "peso_relativo": 10.0,
-      "fatia_pct": 3.04,
+      "peso_relativo": 11.6,
+      "fatia_pct": 3.15,
       "fontes_distintas": 1
     },
     {
-      "termo": "Domingão",
-      "peso_relativo": 9.3,
-      "fatia_pct": 2.83,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "Lyra",
-      "peso_relativo": 8.9,
-      "fatia_pct": 2.7,
-      "fontes_distintas": 3
-    },
-    {
-      "termo": "Raquel Lyra",
-      "peso_relativo": 8.9,
-      "fatia_pct": 2.7,
-      "fontes_distintas": 3
-    },
-    {
-      "termo": "Milei acusa",
-      "peso_relativo": 8.9,
-      "fatia_pct": 2.7,
-      "fontes_distintas": 4
-    },
-    {
-      "termo": "acusa Lula",
-      "peso_relativo": 8.9,
-      "fatia_pct": 2.7,
-      "fontes_distintas": 4
-    },
-    {
-      "termo": "Milei acusa Lula",
-      "peso_relativo": 8.9,
-      "fatia_pct": 2.7,
-      "fontes_distintas": 4
+      "termo": "Raquel",
+      "peso_relativo": 11.4,
+      "fatia_pct": 3.09,
+      "fontes_distintas": 5
     },
     {
       "termo": "Nikolas",
-      "peso_relativo": 8.9,
-      "fatia_pct": 2.7,
+      "peso_relativo": 11.4,
+      "fatia_pct": 3.09,
       "fontes_distintas": 4
     },
     {
+      "termo": "cobra lealdade",
+      "peso_relativo": 11.4,
+      "fatia_pct": 3.09,
+      "fontes_distintas": 5
+    },
+    {
+      "termo": "Marlon",
+      "peso_relativo": 10.9,
+      "fatia_pct": 2.96,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "GREx",
+      "peso_relativo": 10.2,
+      "fatia_pct": 2.78,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "GREx PAL",
+      "peso_relativo": 10.2,
+      "fatia_pct": 2.78,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "Fool",
+      "peso_relativo": 9.5,
+      "fatia_pct": 2.59,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "Love",
+      "peso_relativo": 9.5,
+      "fatia_pct": 2.59,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "EP18",
+      "peso_relativo": 9.5,
+      "fatia_pct": 2.59,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "Fool In",
+      "peso_relativo": 9.5,
+      "fatia_pct": 2.59,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "In Love",
+      "peso_relativo": 9.5,
+      "fatia_pct": 2.59,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "Love EP18",
+      "peso_relativo": 9.5,
+      "fatia_pct": 2.59,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "Fool In Love",
+      "peso_relativo": 9.5,
+      "fatia_pct": 2.59,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "In Love EP18",
+      "peso_relativo": 9.5,
+      "fatia_pct": 2.59,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "validar Lei",
+      "peso_relativo": 9.1,
+      "fatia_pct": 2.47,
+      "fontes_distintas": 3
+    },
+    {
       "termo": "meio a racha",
-      "peso_relativo": 8.9,
-      "fatia_pct": 2.7,
+      "peso_relativo": 9.1,
+      "fatia_pct": 2.47,
       "fontes_distintas": 4
     },
     {
       "termo": "racha no PL",
-      "peso_relativo": 8.9,
-      "fatia_pct": 2.7,
+      "peso_relativo": 9.1,
+      "fatia_pct": 2.47,
       "fontes_distintas": 4
     },
     {
-      "termo": "Weverton",
-      "peso_relativo": 8.7,
-      "fatia_pct": 2.63,
+      "termo": "Prova",
+      "peso_relativo": 8.9,
+      "fatia_pct": 2.41,
       "fontes_distintas": 1
     },
     {
-      "termo": "Carlos",
-      "peso_relativo": 8.0,
-      "fatia_pct": 2.43,
+      "termo": "Fogo",
+      "peso_relativo": 8.9,
+      "fatia_pct": 2.41,
       "fontes_distintas": 1
     },
     {
-      "termo": "Vinicius",
-      "peso_relativo": 8.0,
-      "fatia_pct": 2.43,
+      "termo": "Prova De Fogo",
+      "peso_relativo": 8.9,
+      "fatia_pct": 2.41,
       "fontes_distintas": 1
     },
     {
-      "termo": "Carlos Vinicius",
-      "peso_relativo": 8.0,
-      "fatia_pct": 2.43,
+      "termo": "William",
+      "peso_relativo": 8.2,
+      "fatia_pct": 2.22,
       "fontes_distintas": 1
     },
     {
-      "termo": "Pavon",
-      "peso_relativo": 7.3,
-      "fatia_pct": 2.23,
+      "termo": "Concert",
+      "peso_relativo": 8.2,
+      "fatia_pct": 2.22,
       "fontes_distintas": 1
     },
     {
-      "termo": "Argentina",
-      "peso_relativo": 6.7,
-      "fatia_pct": 2.02,
-      "fontes_distintas": 3
+      "termo": "William Est",
+      "peso_relativo": 8.2,
+      "fatia_pct": 2.22,
+      "fontes_distintas": 1
     },
     {
-      "termo": "puseram duas",
-      "peso_relativo": 6.7,
-      "fatia_pct": 2.02,
-      "fontes_distintas": 3
+      "termo": "Est Concert",
+      "peso_relativo": 8.2,
+      "fatia_pct": 2.22,
+      "fontes_distintas": 1
     }
   ]
 }
