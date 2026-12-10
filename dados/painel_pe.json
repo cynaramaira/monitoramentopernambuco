@@ -1,169 +1,175 @@
 {
-  "atualizado_em": "2026-12-09T18:54:57Z",
-  "total_analisado": 170,
+  "atualizado_em": "2026-12-10T08:16:16Z",
+  "total_analisado": 158,
   "x_recife": [
     {
-      "termo": "Toluca",
+      "termo": "#PremioMultishow",
       "posicao": 1,
+      "variacao": "=",
+      "direcao": "igual",
+      "url": "https://x.com/search?q=%23PremioMultishow",
+      "ruido": false
+    },
+    {
+      "termo": "Camilo Santana",
+      "posicao": 2,
+      "variacao": "=",
+      "direcao": "igual",
+      "url": "https://x.com/search?q=Camilo%20Santana",
+      "ruido": false
+    },
+    {
+      "termo": "Anitta",
+      "posicao": 3,
+      "variacao": "=",
+      "direcao": "igual",
+      "url": "https://x.com/search?q=Anitta",
+      "ruido": true
+    },
+    {
+      "termo": "Arsenal",
+      "posicao": 4,
+      "variacao": "NOVO",
+      "direcao": "novo",
+      "url": "https://x.com/search?q=Arsenal",
+      "ruido": false
+    },
+    {
+      "termo": "Listing ID",
+      "posicao": 5,
       "variacao": "+2",
       "direcao": "sobe",
+      "url": "https://x.com/search?q=Listing%20ID",
+      "ruido": false
+    },
+    {
+      "termo": "Toluca",
+      "posicao": 6,
+      "variacao": "NOVO",
+      "direcao": "novo",
       "url": "https://x.com/search?q=Toluca",
       "ruido": false
     },
     {
-      "termo": "Gustavo Gomez",
-      "posicao": 2,
-      "variacao": "NOVO",
-      "direcao": "novo",
-      "url": "https://x.com/search?q=Gustavo%20Gomez",
+      "termo": "#ProvaDoFazendeiro",
+      "posicao": 7,
+      "variacao": "+2",
+      "direcao": "sobe",
+      "url": "https://x.com/search?q=%23ProvaDoFazendeiro",
       "ruido": false
     },
     {
-      "termo": "Arias",
-      "posicao": 3,
-      "variacao": "NOVO",
-      "direcao": "novo",
-      "url": "https://x.com/search?q=Arias",
-      "ruido": false
-    },
-    {
-      "termo": "LOPEZ",
-      "posicao": 4,
-      "variacao": "-2",
+      "termo": "#JYPERespectLeeKnow",
+      "posicao": 8,
+      "variacao": "-4",
       "direcao": "cai",
-      "url": "https://x.com/search?q=LOPEZ",
+      "url": "https://x.com/search?q=%23JYPERespectLeeKnow",
       "ruido": false
     },
     {
-      "termo": "Evangelista",
-      "posicao": 5,
+      "termo": "#JYPTreatLeeKnowBetter",
+      "posicao": 9,
+      "variacao": "-4",
+      "direcao": "cai",
+      "url": "https://x.com/search?q=%23JYPTreatLeeKnowBetter",
+      "ruido": false
+    },
+    {
+      "termo": "Fiuk",
+      "posicao": 10,
       "variacao": "NOVO",
       "direcao": "novo",
-      "url": "https://x.com/search?q=Evangelista",
+      "url": "https://x.com/search?q=Fiuk",
+      "ruido": false
+    },
+    {
+      "termo": "JYPE PROTECT LEE KNOW",
+      "posicao": 11,
+      "variacao": "-5",
+      "direcao": "cai",
+      "url": "https://x.com/search?q=JYPE%20PROTECT%20LEE%20KNOW",
+      "ruido": false
+    },
+    {
+      "termo": "Nikolas",
+      "posicao": 12,
+      "variacao": "NOVO",
+      "direcao": "novo",
+      "url": "https://x.com/search?q=Nikolas",
       "ruido": false
     },
     {
       "termo": "Helinho",
-      "posicao": 6,
-      "variacao": "+18",
-      "direcao": "sobe",
+      "posicao": 13,
+      "variacao": "NOVO",
+      "direcao": "novo",
       "url": "https://x.com/search?q=Helinho",
       "ruido": false
     },
     {
-      "termo": "Marlon Freitas",
-      "posicao": 7,
+      "termo": "Sosa",
+      "posicao": 14,
       "variacao": "NOVO",
       "direcao": "novo",
-      "url": "https://x.com/search?q=Marlon%20Freitas",
+      "url": "https://x.com/search?q=Sosa",
       "ruido": false
     },
     {
-      "termo": "Hyunjin",
-      "posicao": 8,
-      "variacao": "-4",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=Hyunjin",
+      "termo": "ISABEL TEIXEIRA",
+      "posicao": 15,
+      "variacao": "NOVO",
+      "direcao": "novo",
+      "url": "https://x.com/search?q=ISABEL%20TEIXEIRA",
+      "ruido": false
+    },
+    {
+      "termo": "#NEWJEANSDISBAND",
+      "posicao": 16,
+      "variacao": "NOVO",
+      "direcao": "novo",
+      "url": "https://x.com/search?q=%23NEWJEANSDISBAND",
       "ruido": false
     },
     {
       "termo": "Sonic",
-      "posicao": 9,
-      "variacao": "-4",
-      "direcao": "cai",
+      "posicao": 17,
+      "variacao": "NOVO",
+      "direcao": "novo",
       "url": "https://x.com/search?q=Sonic",
       "ruido": false
     },
     {
-      "termo": "#PALxTOL",
-      "posicao": 10,
-      "variacao": "NOVO",
-      "direcao": "novo",
-      "url": "https://x.com/search?q=%23PALxTOL",
-      "ruido": false
-    },
-    {
-      "termo": "Silver",
-      "posicao": 11,
-      "variacao": "-5",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=Silver",
-      "ruido": false
-    },
-    {
-      "termo": "Cartola FC",
-      "posicao": 12,
-      "variacao": "-2",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=Cartola%20FC",
-      "ruido": false
-    },
-    {
-      "termo": "#MegaVisitationComing",
-      "posicao": 13,
-      "variacao": "-4",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=%23MegaVisitationComing",
-      "ruido": false
-    },
-    {
-      "termo": "Daniel Alves",
-      "posicao": 14,
-      "variacao": "-3",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=Daniel%20Alves",
-      "ruido": false
-    },
-    {
-      "termo": "slowdive",
-      "posicao": 15,
-      "variacao": "-8",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=slowdive",
-      "ruido": false
-    },
-    {
-      "termo": "#ShoPatrocinaMeuCarrinho",
-      "posicao": 16,
-      "variacao": "-3",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=%23ShoPatrocinaMeuCarrinho",
-      "ruido": false
-    },
-    {
-      "termo": "tove",
-      "posicao": 17,
-      "variacao": "-9",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=tove",
-      "ruido": false
-    },
-    {
-      "termo": "Diogo Dantas",
+      "termo": "Under 100",
       "posicao": 18,
-      "variacao": "-4",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=Diogo%20Dantas",
-      "ruido": false
-    },
-    {
-      "termo": "Ceni",
-      "posicao": 19,
       "variacao": "-7",
       "direcao": "cai",
-      "url": "https://x.com/search?q=Ceni",
+      "url": "https://x.com/search?q=Under%20100",
       "ruido": false
     },
     {
-      "termo": "Shadow",
+      "termo": "Stabile",
+      "posicao": 19,
+      "variacao": "NOVO",
+      "direcao": "novo",
+      "url": "https://x.com/search?q=Stabile",
+      "ruido": false
+    },
+    {
+      "termo": "Américas",
       "posicao": 20,
-      "variacao": "-1",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=Shadow",
+      "variacao": "NOVO",
+      "direcao": "novo",
+      "url": "https://x.com/search?q=Am%C3%A9ricas",
       "ruido": false
     }
   ],
   "google_trends": [
+    {
+      "termo": "Pernambuco",
+      "volume": "Últimas 12h",
+      "manchete": "G1: Alerta de vendaval: 84 municípios de Pernambuco estão sob alerta do Inmet",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQa3NVQUdidTV4c0psT2U5Ulo0T191bDE1MmlkYW9rYTU1dUY5b1lzRFVfYktXN2hZYTFyOGJRck95eXdQMXg5NkhHb2NMaFN2ZFBfYzlfMUYxZXNJMmw3a0ZmbVN6YmsxOUpETXZuX3NVQzN4M2dENWxfeDVwZFVKektZNnlKTE1hRGtGX2dveDl0YVlYUzUyOHRSODlJd1I0dFgzM0JPdzBZMll5a2poZU9feHZiY29JWXl1WTR0TWE1TmxKYzlWVGNha2NhSEJkSmfSAeABQVVfeXFMT3JqS09UeW92SXc3S21uQUxwMDE0NHZrV0pxM3VxYlZteWVPLURQbEltemJaeWpUdzgwZVdTaHJaME5USHEwRmdsY092TmVaTkJJakVKSm1qSldCUEFhaUxUWkZtVkpGQ2x5bFlkejA4OC1LenFOYlZtUkM1YlplQklTV0pFbzZIWklNU1VRU2t1TmFyRWs5SjFzVU11VGNVc2JCRFFDaUVkOWVnNzNYclhERVhYVFFoVTlHRTNiTy1XSHh5MURHWWw0SEFPQndiMHdIVmtacnA0UGhFZlVtTGQ?oc=5"
+    },
     {
       "termo": "Pernambuco",
       "volume": "Últimas 12h",
@@ -173,170 +179,68 @@
     {
       "termo": "Pernambuco",
       "volume": "Últimas 12h",
-      "manchete": "Assembleia Legislativa do Estado de Pernambuco: Após restauro histórico, Alepe inaugura museu em prédio centenário do Palácio Joaquim Nabuco",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOY0xmbHVNWUhZbm9FZ1lBY0N5ai02VmlIcjE3d2NkczluOFJwS0pKLThFLTRqc29NS0NfUzJaZERMamRWRC1veGwtTHVVOWctS0hBTXdtUjY0OUp3a0UwdktzMVlFci0tajd2cGNsYXdGbG1rS0JDOUF5cHpEc2tNdHpYQW9tWm1EcDJxcGNWc1NaM0ZGRzlyckEzZFhEWkhmU0R2ZGtYMW1WV1lkeHdFUEkxNU0zVVZyendPTmFRN0haWnV0aTRCdVkwWQ?oc=5"
+      "manchete": "在ブラジル日本国大使館: Visita do Embaixador Noguchi ao Recife, Pernambuco",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5lZlp0em1RZHRUdkY1YlN6aWw0ZHVTanJSSTNRZDVwd09sX0V5WUZUWlN3N200Vm50UHJBZTNoUmJWZFZPR1hLc29sV3prZkxYR09aVWdhMkFCVGlwWTdZUnpUdHdSU3FsMDVV?oc=5"
     },
     {
       "termo": "Pernambuco",
       "volume": "Últimas 12h",
-      "manchete": "Revista Algomais: Indústria de Pernambuco recua 6,5% em outubro, mas acumula alta de 8,1% em 2026",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUGhUY3NyM2luRGxqMzBReWNfUmNPaHdSUG82WVVCZ3pjSGhwQy1nSTJOQlNBQXFuLXA2el9GV0l4VGNlNUVqTUMtNFNxTEs3Mkp0aVd3YVdKNzgxRkIyRmVKbzlaMHpXNHZ1WDROZTRpQjh4YUVZQV9KU0dkRzRTdUg1S3V1WEtCWEo3MG9kQUpPNEZDSFAtVFhnOHo?oc=5"
-    },
-    {
-      "termo": "Pernambuco",
-      "volume": "Últimas 12h",
-      "manchete": "G1: Operação Gasóleo mira quadrilha que roubou diesel em Pernambuco",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVjM5Mk41VnFzTmt0ZWZtVk8wNEhnR1praW1qclBua09WRDItT05EVE9tdWtWdFZUZ2lBZl9fUVJFZkhvdjB2Z0lxOVFYeUFYRFZzWDlGSVJRdHBBWHk5TnNva0VSZmE2cFVoOEhvMEEyS24zRjhtV0JCTzNqNDlCX0dTck9qa3F2RjBydkRtSV92SWZKTThmN0ZTLTFURDFucUNGQ0hxS1BTQUoxN09MZ3AzMWY0MExnU3JJRzRmSnk2QkxxOGZScnF30gHKAUFVX3lxTE1WMzkyTjVWcXNOa3RlZm1WTzA0SGdHWmtpbWpyUG5rT1ZEMi1PTkRUT211a1Z0VlRnaUFmX19RUkVmSG92MHZnSXE5UVh5QVhEVnNYOUZJUlF0cEFYeTlOc29rRVJmYTZwVWg4SG8wQTJLbjNGOG1XQkJPM2o0OUJfR1NyT2prcXZGMHJ2RG1JX3ZJZkpNOGY3RlMtMVREMW5xQ0ZDSHFLUFNBSjE3T0xncDMxZjQwTGdTcklHNGZKeTZCTHE4ZlJycXc?oc=5"
-    },
-    {
-      "termo": "Pernambuco",
-      "volume": "Últimas 12h",
-      "manchete": "CBN Recife: APAC emite alerta de baixa umidade do ar no Sertão de Pernambuco",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMlF1T3l6bnFUeDk1SU5tdkZ6UmVyREt1LURjRU1XVUFuakNhTkxnSUJ2aWtHdWdWN2hPbXRiZjQxSkJZczJqaGpNZjMyTWJHSDlCd1VldHA4WmM2blVQOE5pMHVVeFFrUVJFUnNhamx1R0lBdG1WMC1vNWxtVk9OSnIzRV9vRHZiQ0RMaUdpeE5SM0pMSTlGal94SE1fcFpzZk9tZw?oc=5"
+      "manchete": "Governo Federal: Pernambuco terá R$ 19,3 milhões em investimentos para reforçar a segurança prisional",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbGlYS2J4TTFOWFJjT0JaV0pVLUNuZjk3c1Y4SkdpWWNoMHRPaG1hNWlpZkw5bjQ2MnRvRzBPU1NQM1hEYUU1Yk5RV1NZSEVjQUxLanFoMEUyMzZXRUt4SG5RR01UeU5aSEdqQjF4cFhNdmJxY2JDZ2ZCdGhqNmdZdnNXUi1TbEE4dEFNbmpyOE5ieXloZDFBNUxqR1dtS1gzc2hNNUoyRDA0Zm9XREVZQkJiNHlGZnVYbk83LU42NDctSGdLY3lxQQ?oc=5"
     },
     {
       "termo": "Recife",
       "volume": "Últimas 12h",
-      "manchete": "Agência Brasil: Palácio histórico do Recife reabre com exposição de arte",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQU40WUNTM1RaNVFhdmczeDRkaENDeXdBVnJFVHpjWjl6ODllRVBidl9BRWR6U2NWNWh5MmZVQ3k4MjNleHhNNE9jVVZVOHZYbm9qOGFKeXlYcmlxSk0tdlpld1IyRllPbkVHdzlnQ29mZEozcW03OGJ5XzZlQlN0Y0d6OUw0WWt6Y1pVUW8yUDRGeVEwTE9RbFliQjRmbXZFSk1OOWhvbGtUamQzZnZoRlJvSWxfQi1tejNjU1J6SUM1M0lseGJ0U1o5Skpwdw?oc=5"
+      "manchete": "RioMar Recife: Isabella Taviani - Confissões de Amor",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNT0NuejY1eFMxdFpSWnZYSXlKZ1VYTjR1djU5dGZONkh2TjhodWZNNEV2Z19mNVEwY2FlUGhGbkpIYm1DUzBkc1MtcFpCdVhLb3Q4b2Q1SVVMTHAzTHJLWFpJLWIzdEFNVGtKV1FHbDhrZ0pqeG9BTTF4U0tNbW1URkV3?oc=5"
     },
     {
       "termo": "Recife",
       "volume": "Últimas 12h",
-      "manchete": "G1: André Rio, Otto e Carmen Pontes são homenageados do carnaval do Recife em 2027",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZF9SSHcwbVRMYnNDTkxHTG1seVZRSTJpeDdKQWF5WGRDT2dUaDBBOVFqVXFLOEdST0diQ3ZCZWZlMkw2TWdNZkxKUzlhRWVrZ0lzOEdfV09kV19BVGtJdFlxekRXM056YUlwMmo1YmdiV2ZMTE1SR0owakxfN3RNX1Z2MTdROXRITFZlYk1neG8tdkd4VUcwbzFraE1TbVpiempkaktJX1VCc3BLdF9WSFdPM3p1M2dRN2JHb0RGZlgxV0xrNWo2bnRZYTN5VEN4dmVyTFJCbkdyNXF6Z0k2MVFob1BTZ9IB9AFBVV95cUxNMW42dkhEd2hDbXNXT05heEhWNjJtSTRSQi1tcEJaNzhpMjM2WDM1WlVnaElITFlnNS10R3F4b08wQXFRWnhZZWlyc0h3LU5tbU9UX1liNG8tNF80Uk9qR2l1bHpKdHlTZkdRMWdISGllR2FNcGJtaVg2VkFES3p6VW1kUFdLcGh1X0ZBMmhzLTVVZEE3Qk1OTzlFWUEtV2ZzdTV4XzJsZ1JuRDE1RFpjc3lhVUI2YWhQbEhVaXowZzVsS0pyT09iQmQ0YnduX0NJM0c1X2lvdHJabjcyZ0pyb3dfRzl5REdvTmRlbnZIS2JfaHBh?oc=5"
-    },
-    {
-      "termo": "Recife",
-      "volume": "Últimas 12h",
-      "manchete": "ACI Digital: Milhares de fiéis homenageiam Nossa Senhora da Conceição no Recife",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbUJFcjNRSzFxWTBSb0FybThXVFV1MVZRWWFGM0RUQWFsMUgxQTJrTXI3cnRSejZXVmxYUUd1TURuUmxfQkMtbk4xVmMtR1ZlNnFHVGVpTlhUSWlwcC1GV0F3QWk1MS1TeWlVRTlYN0ZQZ3lLeWwzS3g4TWtzZWNNeEsxb1NTaWJ1cjhtRDF3OGV6ZHlLMzJ4ZnFTUl9HajNZb0tEel9nOVN5bW8?oc=5"
-    },
-    {
-      "termo": "Recife",
-      "volume": "Últimas 12h",
-      "manchete": "Quero Bolsa: Melhores cursos de Ciência da Computação em Recife",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUGgtdDl5aU51TGswTTBEdkR3VUtwZzFPMXlZMVZGcWVBU3REZUF5X2s2Y0kzcUxJbkkxcVE4d2Z3MHp5bkRzZUw0Zmd0QU9HUVRoaUUxaXZVVEhtZXFXbnJqX0ExeTlwdklBWFZ5RU84bzVVdzJEM19VWV9WS0taSFltNmJaSGxHeTJiMQ?oc=5"
-    },
-    {
-      "termo": "Região Metropolitana do Recife",
-      "volume": "Últimas 12h",
-      "manchete": "Terra: Na Região Metropolitana do Recife, homem é preso com 262 pedras de crack em Moreno",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQM25fMUVfWmhKd3ZscDBfemxLLXZBYmdxTEtFM0ZLeTE4Z3dWblhMVGtBanJzd3hBa2l3ZHRDeTU1ZG1TM2NDOEVRUnlEMXlQLU10UXZFMnA4MldWanlIeUJkLThlbnNYbmVRRHpNbFc5QWhwSm5jR1BoZmk4ZFZELTZRQ3BCRDVkWFA3TVZRcUpqUHFLbjlISUhEODUwcWhybTFwVHBlaE5GT0NfaERjTkRMLW1XWkEtYTlOMmFMSkFrakxJME5haHNWNm94em9hemNzMDFMMVdFUWFHTGczMkZhc19KdHFoSzNyLWtMQnJCWkE0WTdSM0NqSDFveFZSZVhOSzk3TQ?oc=5"
-    },
-    {
-      "termo": "Região Metropolitana do Recife",
-      "volume": "Últimas 12h",
-      "manchete": "Folha PE: IV Cantata Mestre Nado celebra a cultura popular em evento gratuito em Olinda neste sábado (12)",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd2NiTGdZVE9uWnBKcFZyMklTVi11ay1sNzl1Z2ZfZC1fZVFLVVp3MkFPUDZfbXNsSUNaTU1KbFBVRHpHNnQ2bEhYcXZpZnowUmJQVk9Id1JhRDRmTy15T3d5eUExYzI5Zm5hS0xDM25SaVNXOF85RDNYcDJ4dTFCeDB5VnNoM0tPR3FNZ05UQ05TQThFX1VxUF9WX09aOXZBUE9IeGpKSUMxbE45Z2RpeEJLUG9MM3Bx0gG4AUFVX3lxTE13Y2JMZ1lUT25acEpwVnIySVNWLXVrLWw3OXVnZl9kLV9lUUtVWncyQU9QNl9tc2xJQ1pNTUpsUFVEekc2dDZsSFhxdmlmejBSYlBWT0h3UmFENGZPLXlPd3l5QTFjMjlmbmFLTEMzblJpU1c4XzlEM1hwMnh1MUJ4MHlWc2gzS09HcU1nTlRDTlNBOEVfVXFQX1ZfT1o5dkFQT0h4akpJQzFsTjlnZGl4QktQb0wzcHE?oc=5"
-    },
-    {
-      "termo": "Região Metropolitana do Recife",
-      "volume": "Últimas 12h",
-      "manchete": "PE Notícias: Com 26% dos ônibus climatizados, passageiros da RMR 'se viram' como podem no calor do El Niño",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQ0dBZzVLWE9uVGtXdnhDZHZWYU9PcmZmdlA1NkFlN191VFBsNnlmOUV3a21VMlctNGJWQ2ZIQ283c3REdnV5S242UUpudDVvVnF1MERINGtPT1JYR2UyOGVPajFxcHNHZjF0QlhpQmNfb1lUekhBa0xNX1BHVEljYVpGQXVaOGNFTEg3NmtlbGxNNnBzT2UxOTJjS25DcmRlZm44WlpNLWZuQzdxTWNCLWdpcVR4ZjlUb3ByYUZ3?oc=5"
-    },
-    {
-      "termo": "Região Metropolitana do Recife",
-      "volume": "Últimas 12h",
-      "manchete": "Blog do Ricardo Antunes: Ameaças a MC Poze revelam avanço entre facções em Pernambuco",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZ3lRVlN2WXg5Rm1ySzduT05TOFdaZUxrMFJEbmJNam82VkFXSzg0QUVkZ1pDRGhZcDY0X1VLZ1dTS1g5MklGYk0zVUhQeEczcEhrcHhveENzSFF1NUhrei1ScDhhdkFYMThnbENiU1FIaXlWMDB2OVYzamt3d0h6WjNKemR3UFNURHlOcVNHYXlfeVBBZ3c?oc=5"
+      "manchete": "G1: Previsão do tempo hoje para o Recife (PE): sol com algumas nuvens; chove rápido durante o dia e à noite",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQMTFKMzBiS1hOcFdlRXV1ZE13YWpfOWZrWXVMZ1c2cHR1UTRLZ1RUWG0xcmNkMThoamhodGk2R3k3UjBjWGF2VUx5RTVWOHhSMV90STl1bkhiT1RSVkp6TGtEbjh5d014R05SYWtaMXpiTk1JLTVZZ2ZuY01VVFJ3MVJmenN6eTB2WkxvVG80THZha25kNDJ3enVFd2dIOGtYU2dDbXdPdHZXMTExVWhaUC0yQ3F4M0gtMFBtLWFjYXZTNk51UXJ5RnVRLVRYSUwyMm0waTZPRFFRb1B3R1FPbC1vazFYSWE4eVZoSjRwYVFNeURSZThOa0ExalBQWE9RS2NIVXgwdGjSAZcCQVVfeXFMTnV1YWZhM0FrOE9YaENMVUgwaXBQbTVnNXBack5DMmc1ZTJvY09SXy1jd204d0FEZkZPWW9fT19aS1FmOHN3bUdod0FQM21aem5TcG1JVzZBeVFWaElOZFBiS1lFQzhkSDVaYU9oR2lxVmdvbXBlSWl5aFAyazEwTEJNX2djYl9aUGxMVlUzWXFRNkczWnVrdldyWTJxVEQzUGIyaHIwaDlpV21nZ1dESmphTGgtTnpoaWhjVnRtWDRPaTNrMG9HWDFaNEh5OXJ5RkpLTHAtRlYwU0liQ2lHVk8tcDFTbFJEejdhY0x0NmFiMlJoOEpJOGNNZms0NG1zQkdwRWxBUEhUeVVoTFBlV2lqRE1lV2hB?oc=5"
     },
     {
       "termo": "Alepe",
       "volume": "Últimas 12h",
-      "manchete": "Assembleia Legislativa do Estado de Pernambuco: Assista ao vivo à reunião plenária desta quarta (9)",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTnkxVE1Na29xaGtTQVN6QWRBRHFIMzFpTnotWl9zeFU0UU1qMmpLdHAyWU1GemxCV2cwelY1T0VSd3FNNlJwb3lvYl9fNWZUWTJlTEVIdDNQd1V1ZjBkdHl4Z1JsQU1ETTR4b0pVZGkzdjBZdXAxWE9maFB4b0lWc1ZhWkg2eXljZ21mV210OU1Jdw?oc=5"
+      "manchete": "Assembleia Legislativa do Estado de Pernambuco: Plenário aprova 28 projetos do pacote enviado pelo Governo",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSWd1S0NPeXdVQm1WNzVnakR2LTlqQlNmSFRHTHo4MlMzbnZvajRscXdCVXA5VF9kOXRnUkpMMkJYMnNqVHU2dDlQNGh2YnlLRVI4WEhLYWVja0F5V2tGcXpaWDZxeG0tY0R2ZFUyRDN2YVVqakh3Yk04SXU5Q2hORXZGQ2NxLURqYUxRdXYyb28yTUtxa1VwZzhnS0RnQQ?oc=5"
     },
     {
       "termo": "Alepe",
       "volume": "Últimas 12h",
-      "manchete": "G1: Alepe inaugura museu em prédio centenário do Palácio Joaquim Nabuco",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUDIybGF0MU0zRzhqckVUc1pZS3dYSDZzNTNMNWNHWUx2b0VXdjZudTJvTnpxejNqV1lOQ2ZtYy00UjhsNlZGd1hLM2pGaE12Rkp4cWh4RHVKSVhsZW50Wk16NUlfLUpoWFVfRzZ0SVBlUGR5U3g1VmtOQnlLT2NYQ3lhU2E2T003THQyTnJtVDZib1gzOGtVZUtwRU5NV0ctQjdYc1B4M0NDcjlLRHpzWFo5aUtwdm5qSTZBY251RGHSAc8BQVVfeXFMTWxuMkdqeFhCZ0NIb19UblBQSWxzejY4QWpvMzNXa0cwV1NVZkF0eHQ5RTlBTGpWQzlNTXE4ekFScXNNOUJNSVE4elh1eUJxWXVzaDZ6X2tTQWhPb3FUTDdlYkhYZ3Z0cTdSdzBDTlJOVkZQdkdvYWJtdXRha29sU1FZV3lYUDNDWWhwaVA0dWh6Rk1PV1BmRDNrUWZadUszTEplR3dnSDMxUHFTdlFRdlNMMEJmVzVkcWZ4Rm5uTW1LLUE0Szd1OVM5a2RNWVJZ?oc=5"
+      "manchete": "G1: Deputados aprovam aumento de 59% no salário da governadora; vice e secretários também têm remuneração reajustada",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNaGplQ0t3S1VqVG92eU0zZ3NqTzVxbHcwMHMzZnRraVNxN0lBdVRpQkVsbWpFUHoxUEdycDMzMTlxRG15SGdmekwwbXR6MjM5aHlveEhtdEhyT09qUXZ5YklvWlpvVS1KOEhjN1FBRDN4dzlNSVN0eWFLbWYxaUtLOFFicGhHVmxreGNWaDR0SnJndXRteTRNcFVrempyX2ljaElya1BiOHRKdEREUlVhSGdGNTlQZXVDM3YyZ2V5ZnJDeHVoSVFsOHNIZVZHNlFzYzZmM0djcTZFZ2wxY2xLMmMxN0pGYXZ5MXRjRldFaDlTWkxmV2xhQnVycmlZSnQ2RUZkWi05Qm_SAZcCQVVfeXFMTU53REQ2MWtUbnlWQ0F3NFBaTTBqQXI3Mkt2RnZQQTNIR1dNUU54YU5BZVdmanp5dEl5MUY5bjlHeFFkVF9rSzZDTzV2U284a0o4eDU5SWJDNDdOQXAxNl82UEh0Tjg0TEgtSVc4QWo4S2hWUEptSVUzaldCTU1rX3VPdThWdkJVdWxyNEM3LWlhVkl3SmdoV1duZUhCemlUcW5MMkY0UFA1Z3ZfRXBOZGJOM3dTSjcwR0lWWW5zSDVneVh3S2w5UWs3aklSbTh6djNkSWdUZkM3ZXBhMlNBNkVfRmVnQkVIbHJuZUFCT0tZWmJreUtZSkdJS1dSWkQ2b1Q2SGg3d1h5b2tCRWRubkdDZ0tkX29V?oc=5"
     },
     {
       "termo": "Alepe",
       "volume": "Últimas 12h",
-      "manchete": "Blog Cenário: Alepe analisa 28 projetos da governadora Raquel Lyra nesta quarta (9)",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS0xpY3NYQXNmMF9Rb3ZnMFRULUlVXzZUZjRFQjlsc3pqV25rUjdMeHBNdDFzbnBmczVwRm5IZk53NUhSQWRLbWZrV2dmdDNRYmpRY1JDaV9pTm9ldGlyVVNUNFNIX0s4MDdxc0hMaDlxZGhvSzJ3cmx1RU5ENk5HcHF5X1BkT3gtWHVEUkg3YVpnUUFlVU1jLUxQXzl2bzJCWmRSTURKY2w?oc=5"
+      "manchete": "Assembleia Legislativa do Estado de Pernambuco: Colegiado de Desenvolvimento abre discussão sobre impactos do ajuste fiscal no Estado",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVWl2ZVBSdEFTeGVQSnMwNDk3bzZoZ3ByM1o3WEg2eDFWVmRHTHl4MnJWeG5FdExPTVAzTlFpQ0sxY3RUWnYwLW0yb3V0SUtNOFRqbkkzeWZBbnZuSDJiTUpjVDVMMGpRd0NiSTBZSDVIQ3UyaGk3X05faEdISHVSZmx6US1TVnhCYl92SG1NT19QNmJTOE9RbWlDMmFjN3poaUx6UDNIaEVWZw?oc=5"
     },
     {
       "termo": "Alepe",
       "volume": "Últimas 12h",
-      "manchete": "Folha PE: Comissão de Finanças da Alepe aprova projeto que institui IPVA para carros elétricos",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQV9XUzFrT3pzV2lWOXJjWEhJTTZqRkpTTU1SRWJHZFFhb2JCR3U4bXp2LWJSTEd2VlU1WUNnbEE3Y1JzZVBQQ21RbkNIOGNmNmFGWkFEQnM1VHRMLWdDdUItRWtZWUFSWVVZUUxOUGJqbU03OUcwN0ZLZ2JjUmxBajlrVG5QWEM0NUtmaVgxRU1WeWxfVGVjZ0dTbFBIa3ZkRERfNm9mZUNDRU80THRUMUR1c2NRWDZadlZMcFlQZXd0ekxQb1pMTXM2MEZYRm5KcWxaQW5HcHQ?oc=5"
+      "manchete": "G1: Antiga sede da Alepe volta a receber público após reforma e agora será um museu",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQUN1dTlnUWRrWXc0LXd4VEQ4RnJjRlU5dGw5cjFEdkdXUHBtTlRTbXFEYTNoX0NwcHdwcUdPNVZZSWtDYWNPUjJjck5HR2hpcU9LVVVIbDJpX09FMlplOGNPSkZxMmFGbmZBaUVWZHF1WlNqSjVwMm9ILTFmS01xcFlhWkRxQ202dVBKM3BnaEwxMmFFeDcxT05iZXZhZkQ4SjU0RVhMUGEtWDIxNVBpaU9UZ1VMNkJTVV9TRm1zc0VVSzJRTkVhbTNBcGZiN2JqY3p4ZTZn0gHkAUFVX3lxTE5SSzNFaEJhaXc1bEJPckVQdk00aDhReGpOdG9QRnNRajY3S2NLMG9FcTdzS1pObkRnUU5xcmpleXpIZlhrdTdrRV9TYlZUTmNobGgxYi15NnhRZVlaR2dRMFQ4MXBocldBU2lGVDVySHlCU05rWUFEZS0xSnNnNWdLNUoyOW5veVg3QVVna20wMl9PWGVBSF9yOFJJbFFfMlpxdkJ0UV94RTFGMnFfQUozWjFSTVE5TE1ZNDhudEd4Zms3T1lHTnNkSENhbzhuclZ5NzhMT3NXWWp0U01wN3lGaHYxdQ?oc=5"
     },
     {
       "termo": "Governo de Pernambuco",
       "volume": "Últimas 12h",
-      "manchete": "Prefeitura de Gravatá: Mais um ônibus reforça a frota da Rede Municipal de Ensino de Gravatá",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZGpYNWVaZ1hteVNrZTNvQVRIOGN6ZWlURXFHUUxKYkZuU3VXTmFfWGx0TjJhUk1IVDBCRHdYOVVfTEdLUFRRQWppUmVDZngwU0xsTlBEQnR5dXRBUHJhMXZEUEhJTk1ieWl4cXhONTZxZFViWjFXVExJUjZ3WW14RTBwWVR2TUV4SzFxWXlMd0JSQ2NLV0ZWYkp2cWZMM1VQOV8yMnhKVQ?oc=5"
+      "manchete": "Blog do Ricardo Antunes: Governo de Pernambuco pode desembolsar R$ 2 milhões com o Réveillon de Fernando de Noronha",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdTVCQjhIckN5am1JX3kxVkloZ2pkU1VKbGZRY0J6b0VaR1lxT01qMlFmZXhKMUVscTd6dnZPU2tvNktZRVd4cXRQNVRCRWJvczRVTlN0cnNlODJueXhtSVJsRUk5RmFkZ01qaElTSFhMRWI0SFZoa1lJX3JuOTcwQmZhVFFLVzhiaWxiM0V3c1gyU0MwWjhFX0pwQUREcDdjdEhMYmRfdHNrMldkZG05SElEbE9GcmpjY1E?oc=5"
     },
     {
       "termo": "Governo de Pernambuco",
       "volume": "Últimas 12h",
-      "manchete": "Folha PE: Parlamentares pedem informações ao governo estadual sobre impacto da redução de incentivos fiscais",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNUkNRcXlKbEMyQXRQcFd4RldqTGw5QUQ5dk1yYXpDZ202RVI4YnRvV0U1UkZZMy16WXlJcHhHQWI3c2FoUTFpbVJrNExKZGJhWFRtSWt6WkRZVEo0amlpLURtQm5WdmtLM0dRdWRIYXV4UG82OS1tU2tnOE1zbDBJNGdqa1loaEd3Ml9JekRGajBYQkVvcC1sREFrZUxlcm1QYTFwSl9zczJZMmVRX1ZjRzlxYV8tLTFhZV9JeHk4SDBBVG9ta0dUMDFGZEtudUhnRUk0S25HQ3FIRThFRkNCZlVwb3N2dFVfM2lr?oc=5"
-    },
-    {
-      "termo": "Governo de Pernambuco",
-      "volume": "Últimas 12h",
-      "manchete": "Blog do Ricardo Antunes: Suruba em Noronha teve participação de superintendente de Turismo do Governo de PE",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUUZ3dUpOeDNaWkJqQ2FVMVRFZ0tEczVuUV94c3U0d3Q4S3hEYW05OEtRNGUtdkpVUkdpVE1SR2xDXzBRWHAxVlY2Snk2UjZTcFBzOXh2ZzFIMGwxbzNiZUtpQi1yeXVieWk0clQ4NW1NWG9yb0lQNl9keVIxOWFSZ3BpaXFLb0NXb3lHQ0JDZjF2NVl2QnlodURFNmpHNWhnYlJZTDJZV2otdkpYV2I0?oc=5"
+      "manchete": "Jornal de Brasília: Governo federal entrega R$ 19,3 mi em equipamentos a Pernambuco",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPLWc4cnhjWVcxZS1VUVQ3akFMbTl2eEh4Y05mZVE3eDZnLXBBbTJOaFRXT3NhR0ZKSXBXZ3FuSXVrOF9iOHRYTzRXTnB6eGlibzZLVFg1ZVdIYVVxX0RwOE5hWm91WjI0OFppdVFfcnVHdThpZnVkX3JNczhKRGEwTVBsRE1pVENMd2p6bVlUTGEtVHNJbGZZNWdiYmtPYzNDUnlmNTUwcDFDVWE3YnAwcDMzREpuMTh0aXBYRVNjNHVzWlk?oc=5"
     }
   ],
   "picos": [
     {
-      "termo": "encerramento da Festa",
-      "razao_aumento": 71.4,
-      "gatilho": {
-        "rede": "Imprensa",
-        "fonte": "Folha PE",
-        "hora": "2026-12-08T22:54:00Z",
-        "titulo": "Raquel Lyra participa de encerramento da Festa do Morro e agradece bênçãos de Nossa Senhora",
-        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPaGwwRTZXbGl0cnZGLUliSlBpZXhQN1NydWowZndZVnBxdzUtUWJOdVktUXAtemJJSEZHaWlvZ0RnRld4TkFWcDhPTmJqOUhiWFl5T21mNVJWTUh4Yk5ZYmt5WGlOYmRmTWxhQ29wOWtua19VT2wtSVN6U1FiMDJVM3E4WWptbG51bzBxUVdHV0Itc3pCd08ycWNPY3Z0WGpNejQ2ZHV6VmRGM2Npd2k5MkxrUlIwa1k2Y2p3YkR1VnE1ZkdKOVI0N2xMcUdWaGgxZXhDOE9aLXVpWms1R1dnLU1n?oc=5",
-        "peso": 1.0
-      }
-    },
-    {
-      "termo": "Lula cancela",
-      "razao_aumento": 52.6,
-      "gatilho": {
-        "rede": "Imprensa",
-        "fonte": "Poder360",
-        "hora": "2026-12-09T12:53:36Z",
-        "titulo": "Lula cancela participação em eventos para poupar a voz",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQemh1cHEzNEdDMkZuQ2FIU29uSnFPSURqTXJiR1U1MTRXVW4tVkd3NG5mZkpBbUpNdHI4eW1QYWJnd0VUVlhTWHY5VWRMb2o3Zk1xVi0teV9qclpoc1BVNGxzcVhNTE9vYVJnVUpqWUdJSmZTbkpNLUNkTFVkdmcxNk9uaHdSVHFBOVl4WkwxcjNjUjNMOHJPSE11dHk1QQ?oc=5",
-        "peso": 1.0
-      }
-    },
-    {
-      "termo": "Senado",
-      "razao_aumento": 45.0,
-      "gatilho": {
-        "rede": "Imprensa",
-        "fonte": "Blog do Alberes Xavier",
-        "hora": "2026-12-08T22:34:00Z",
-        "titulo": "Representando Pernambuco, Simão Durando discursa no Senado sobre priorizar investimentos para os municípios: “Menos Brasília, mais cidades”",
-        "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPMUlPS1YwdXZrZHVnSEZleXI0Rk9WbFdqem15OTlyYld4bjJKLXdhbVFPcDZSdk84YkwwOUV3UVdqNmd5cU1Kc3h2ak0xcllGOHJGUm05YjNlYnp5RExxSmVkVFAxU0NVZjhJb2FlbEFkWEZzXzFmSm0xZkJ5ckZRTWhzXzlMa3o1dTFhVEtpRkk3ckFYampkSllzNW5DRjdDTGowZ29zYVBRYjgxaGFKVzV5cC1keWFUUTVvc09QNGpURHdPSnNES1U1amJKZVI0TGIxLXUydWdETXg3NjBWYkJGOFpUaW4zRzlWMkZZbUFOTkRkSWxUdnlxellaa05tVW9hUTB4SnRpYmFvaEs0Z1R3Zw?oc=5",
-        "peso": 1.0
-      }
-    },
-    {
       "termo": "Otto",
-      "razao_aumento": 40.8,
-      "gatilho": {
-        "rede": "Imprensa",
-        "fonte": "Folha PE",
-        "hora": "2026-12-09T14:17:00Z",
-        "titulo": "André Rio, Maestrina Carmen Pontes e Otto são os homenageados do Carnaval do Recife 2027",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZDRJeWJDS3IzejJGMVJTeDlnWlA3ZHh2Zzg3ZEpvdXFOYzdaV2FsZUZMMlhMSDgzMDh0RkdKejloa29VU3FlQ2JBM2Nmdkt3d1l4LUFacWNmeFRqcG9mUHlkdldOdW9DRnVHM3Q5UHhoeE1wYXQ2dl9oUENTWkhoZWNIZWVBMEV1UG5BQkphZ2o5bkRaRGJiZ0k2WEtGUDNJQjRqN0gzRldNTVHSAa8BQVVfeXFMTndPZEk5b2xaMUx6ZWdpWFQ3bU9rUE5Ma085VmFuLXg0eEZ6Tl93LU1zZVZxX09VLXNWSTgtYmNXV0pCbzc0dk9GaUlxTDlJOUtsT19nQXFVVkVWWE9iSHVlZjdFdmFkbldod0hIY3ZPSlVGMFRRVWx5dVhTSzVmSUtVZVkwdVFDc19JVDllWXExcjkxRlhneDVrMFpvQW82OGI3SENaa2FqYzJmVm51Zw?oc=5",
-        "peso": 1.0
-      }
-    },
-    {
-      "termo": "homenageados do Carnaval",
-      "razao_aumento": 40.8,
+      "razao_aumento": 125.0,
       "gatilho": {
         "rede": "Imprensa",
         "fonte": "Folha PE",
@@ -348,7 +252,7 @@
     },
     {
       "termo": "Carnaval",
-      "razao_aumento": 40.8,
+      "razao_aumento": 125.0,
       "gatilho": {
         "rede": "Imprensa",
         "fonte": "Folha PE",
@@ -359,26 +263,74 @@
       }
     },
     {
-      "termo": "Joaquim",
-      "razao_aumento": 38.5,
+      "termo": "homenageados do Carnaval",
+      "razao_aumento": 125.0,
       "gatilho": {
         "rede": "Imprensa",
-        "fonte": "CBN Recife",
-        "hora": "2026-12-09T13:32:35Z",
-        "titulo": "Alepe inaugura museu no Palácio Joaquim Nabuco após restauração de prédio histórico, no centro do Recife",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeDJCMy1iSWNkT0JhWVVtUmRfZHFiWWJ2NGJIbU85TmhYLWphSHBZNzQ1VWFsbFoyaXd5Mllod1ktdDlHNTkxRks3UVZ6T1ZiTkVBa0ZjdmJfcl8wdU85aTV4OHg5eHhxOEtuZWRYcWdlOUM1SjRlV3ZSOWRfRm9EUjlPNExPZGsySkgtWktPTzI0aU9oVEtBM1BMY1VvQnZJa0VlMUYwMElDYkdvNloxbzBLc1U4cG9jOUM5UFZwaHh6eG96MW9RcThjaDF1THRiSnpFMW1IaGM?oc=5",
+        "fonte": "Folha PE",
+        "hora": "2026-12-09T14:17:00Z",
+        "titulo": "André Rio, Maestrina Carmen Pontes e Otto são os homenageados do Carnaval do Recife 2027",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZDRJeWJDS3IzejJGMVJTeDlnWlA3ZHh2Zzg3ZEpvdXFOYzdaV2FsZUZMMlhMSDgzMDh0RkdKejloa29VU3FlQ2JBM2Nmdkt3d1l4LUFacWNmeFRqcG9mUHlkdldOdW9DRnVHM3Q5UHhoeE1wYXQ2dl9oUENTWkhoZWNIZWVBMEV1UG5BQkphZ2o5bkRaRGJiZ0k2WEtGUDNJQjRqN0gzRldNTVHSAa8BQVVfeXFMTndPZEk5b2xaMUx6ZWdpWFQ3bU9rUE5Ma085VmFuLXg0eEZ6Tl93LU1zZVZxX09VLXNWSTgtYmNXV0pCbzc0dk9GaUlxTDlJOUtsT19nQXFVVkVWWE9iSHVlZjdFdmFkbldod0hIY3ZPSlVGMFRRVWx5dVhTSzVmSUtVZVkwdVFDc19JVDllWXExcjkxRlhneDVrMFpvQW82OGI3SENaa2FqYzJmVm51Zw?oc=5",
         "peso": 1.0
       }
     },
     {
-      "termo": "Nabuco",
-      "razao_aumento": 38.5,
+      "termo": "Lula e Alckmin",
+      "razao_aumento": 100.0,
       "gatilho": {
         "rede": "Imprensa",
-        "fonte": "CBN Recife",
-        "hora": "2026-12-09T13:32:35Z",
-        "titulo": "Alepe inaugura museu no Palácio Joaquim Nabuco após restauração de prédio histórico, no centro do Recife",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeDJCMy1iSWNkT0JhWVVtUmRfZHFiWWJ2NGJIbU85TmhYLWphSHBZNzQ1VWFsbFoyaXd5Mllod1ktdDlHNTkxRks3UVZ6T1ZiTkVBa0ZjdmJfcl8wdU85aTV4OHg5eHhxOEtuZWRYcWdlOUM1SjRlV3ZSOWRfRm9EUjlPNExPZGsySkgtWktPTzI0aU9oVEtBM1BMY1VvQnZJa0VlMUYwMElDYkdvNloxbzBLc1U4cG9jOUM5UFZwaHh6eG96MW9RcThjaDF1THRiSnpFMW1IaGM?oc=5",
+        "fonte": "G1",
+        "hora": "2026-12-10T03:00:00Z",
+        "titulo": "TSE diploma Lula e Alckmin pela reeleição nesta quinta-feira; documento permite posse",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZlp2R2VhejI0S3VEcUJFYk15MjZrY19YeFo4aFdVY1F1SlBGbURvMS1WYW1PQnpSUWpfSjAtdjBXWTE2SzZ1QjI4V2FWcHVxUFVCWWVReXI4ekRTR2lMdm5ESWpFMldWdWRSRDRfX0dwelFlMkY2MHlHRjNmY3lqTWVKM3doTTB0SjR3MWlMR3V0Y29HZzZEMTZsaGtjcm9lMHpzM3ppMldsTkJ2TTZpc0dQdW1hOUFWbHZyYkptZnUwYVQxdEdWY3ZlQ09xNXg2WUMtMzZn0gHkAUFVX3lxTFAxT2N5TWRZUzd6Vjd6MmVhaGxyaVBOWmpRYllGMkxSc0t0c1d0NjFwamlfQUJ3eWg0TEF6SDllSC1XOXFMaFNpV3dQUnFhVWswU0tvNkdmSkJiVXRXNWdBVUxnWWlFaDN3c01pcGNtY01FS0F1N2JoeHo3QkJ3YnRoeW9zQTU4Yl93NTlCMlgwaUFVbTdMY2doeHNXMXM1OGkteUxQeWdQM0traGRyZmxBNzh3LUZiRktTV0FmcTZEZmlNWERIVVhETjdvajlucXIwdGJZQXJlQS1UdXQ3LWF6V0RQaw?oc=5",
+        "peso": 1.0
+      }
+    },
+    {
+      "termo": "TSE diploma",
+      "razao_aumento": 100.0,
+      "gatilho": {
+        "rede": "Imprensa",
+        "fonte": "G1",
+        "hora": "2026-12-10T03:00:00Z",
+        "titulo": "TSE diploma Lula e Alckmin pela reeleição nesta quinta-feira; documento permite posse",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZlp2R2VhejI0S3VEcUJFYk15MjZrY19YeFo4aFdVY1F1SlBGbURvMS1WYW1PQnpSUWpfSjAtdjBXWTE2SzZ1QjI4V2FWcHVxUFVCWWVReXI4ekRTR2lMdm5ESWpFMldWdWRSRDRfX0dwelFlMkY2MHlHRjNmY3lqTWVKM3doTTB0SjR3MWlMR3V0Y29HZzZEMTZsaGtjcm9lMHpzM3ppMldsTkJ2TTZpc0dQdW1hOUFWbHZyYkptZnUwYVQxdEdWY3ZlQ09xNXg2WUMtMzZn0gHkAUFVX3lxTFAxT2N5TWRZUzd6Vjd6MmVhaGxyaVBOWmpRYllGMkxSc0t0c1d0NjFwamlfQUJ3eWg0TEF6SDllSC1XOXFMaFNpV3dQUnFhVWswU0tvNkdmSkJiVXRXNWdBVUxnWWlFaDN3c01pcGNtY01FS0F1N2JoeHo3QkJ3YnRoeW9zQTU4Yl93NTlCMlgwaUFVbTdMY2doeHNXMXM1OGkteUxQeWdQM0traGRyZmxBNzh3LUZiRktTV0FmcTZEZmlNWERIVVhETjdvajlucXIwdGJZQXJlQS1UdXQ3LWF6V0RQaw?oc=5",
+        "peso": 1.0
+      }
+    },
+    {
+      "termo": "diploma Lula",
+      "razao_aumento": 100.0,
+      "gatilho": {
+        "rede": "Imprensa",
+        "fonte": "G1",
+        "hora": "2026-12-10T03:00:00Z",
+        "titulo": "TSE diploma Lula e Alckmin pela reeleição nesta quinta-feira; documento permite posse",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZlp2R2VhejI0S3VEcUJFYk15MjZrY19YeFo4aFdVY1F1SlBGbURvMS1WYW1PQnpSUWpfSjAtdjBXWTE2SzZ1QjI4V2FWcHVxUFVCWWVReXI4ekRTR2lMdm5ESWpFMldWdWRSRDRfX0dwelFlMkY2MHlHRjNmY3lqTWVKM3doTTB0SjR3MWlMR3V0Y29HZzZEMTZsaGtjcm9lMHpzM3ppMldsTkJ2TTZpc0dQdW1hOUFWbHZyYkptZnUwYVQxdEdWY3ZlQ09xNXg2WUMtMzZn0gHkAUFVX3lxTFAxT2N5TWRZUzd6Vjd6MmVhaGxyaVBOWmpRYllGMkxSc0t0c1d0NjFwamlfQUJ3eWg0TEF6SDllSC1XOXFMaFNpV3dQUnFhVWswU0tvNkdmSkJiVXRXNWdBVUxnWWlFaDN3c01pcGNtY01FS0F1N2JoeHo3QkJ3YnRoeW9zQTU4Yl93NTlCMlgwaUFVbTdMY2doeHNXMXM1OGkteUxQeWdQM0traGRyZmxBNzh3LUZiRktTV0FmcTZEZmlNWERIVVhETjdvajlucXIwdGJZQXJlQS1UdXQ3LWF6V0RQaw?oc=5",
+        "peso": 1.0
+      }
+    },
+    {
+      "termo": "TSE diploma Lula",
+      "razao_aumento": 100.0,
+      "gatilho": {
+        "rede": "Imprensa",
+        "fonte": "G1",
+        "hora": "2026-12-10T03:00:00Z",
+        "titulo": "TSE diploma Lula e Alckmin pela reeleição nesta quinta-feira; documento permite posse",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZlp2R2VhejI0S3VEcUJFYk15MjZrY19YeFo4aFdVY1F1SlBGbURvMS1WYW1PQnpSUWpfSjAtdjBXWTE2SzZ1QjI4V2FWcHVxUFVCWWVReXI4ekRTR2lMdm5ESWpFMldWdWRSRDRfX0dwelFlMkY2MHlHRjNmY3lqTWVKM3doTTB0SjR3MWlMR3V0Y29HZzZEMTZsaGtjcm9lMHpzM3ppMldsTkJ2TTZpc0dQdW1hOUFWbHZyYkptZnUwYVQxdEdWY3ZlQ09xNXg2WUMtMzZn0gHkAUFVX3lxTFAxT2N5TWRZUzd6Vjd6MmVhaGxyaVBOWmpRYllGMkxSc0t0c1d0NjFwamlfQUJ3eWg0TEF6SDllSC1XOXFMaFNpV3dQUnFhVWswU0tvNkdmSkJiVXRXNWdBVUxnWWlFaDN3c01pcGNtY01FS0F1N2JoeHo3QkJ3YnRoeW9zQTU4Yl93NTlCMlgwaUFVbTdMY2doeHNXMXM1OGkteUxQeWdQM0traGRyZmxBNzh3LUZiRktTV0FmcTZEZmlNWERIVVhETjdvajlucXIwdGJZQXJlQS1UdXQ3LWF6V0RQaw?oc=5",
+        "peso": 1.0
+      }
+    },
+    {
+      "termo": "André",
+      "razao_aumento": 93.8,
+      "gatilho": {
+        "rede": "Imprensa",
+        "fonte": "Folha PE",
+        "hora": "2026-12-09T14:17:00Z",
+        "titulo": "André Rio, Maestrina Carmen Pontes e Otto são os homenageados do Carnaval do Recife 2027",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZDRJeWJDS3IzejJGMVJTeDlnWlA3ZHh2Zzg3ZEpvdXFOYzdaV2FsZUZMMlhMSDgzMDh0RkdKejloa29VU3FlQ2JBM2Nmdkt3d1l4LUFacWNmeFRqcG9mUHlkdldOdW9DRnVHM3Q5UHhoeE1wYXQ2dl9oUENTWkhoZWNIZWVBMEV1UG5BQkphZ2o5bkRaRGJiZ0k2WEtGUDNJQjRqN0gzRldNTVHSAa8BQVVfeXFMTndPZEk5b2xaMUx6ZWdpWFQ3bU9rUE5Ma085VmFuLXg0eEZ6Tl93LU1zZVZxX09VLXNWSTgtYmNXV0pCbzc0dk9GaUlxTDlJOUtsT19nQXFVVkVWWE9iSHVlZjdFdmFkbldod0hIY3ZPSlVGMFRRVWx5dVhTSzVmSUtVZVkwdVFDc19JVDllWXExcjkxRlhneDVrMFpvQW82OGI3SENaa2FqYzJmVm51Zw?oc=5",
         "peso": 1.0
       }
     }
@@ -387,272 +339,272 @@
     {
       "termo": "Bolsonaro",
       "peso_relativo": 100.0,
-      "fatia_pct": 17.84,
-      "fontes_distintas": 28
-    },
-    {
-      "termo": "Lula",
-      "peso_relativo": 86.8,
-      "fatia_pct": 15.49,
-      "fontes_distintas": 20
+      "fatia_pct": 21.36,
+      "fontes_distintas": 27
     },
     {
       "termo": "Flávio",
-      "peso_relativo": 63.2,
-      "fatia_pct": 11.27,
+      "peso_relativo": 61.9,
+      "fatia_pct": 13.22,
       "fontes_distintas": 21
     },
     {
-      "termo": "Flávio Bolsonaro",
-      "peso_relativo": 60.5,
-      "fatia_pct": 10.8,
-      "fontes_distintas": 20
+      "termo": "Lula",
+      "peso_relativo": 59.5,
+      "fatia_pct": 12.72,
+      "fontes_distintas": 14
     },
     {
-      "termo": "Alepe",
-      "peso_relativo": 55.3,
-      "fatia_pct": 9.86,
-      "fontes_distintas": 13
+      "termo": "Flávio Bolsonaro",
+      "peso_relativo": 54.8,
+      "fatia_pct": 11.7,
+      "fontes_distintas": 19
     },
     {
       "termo": "Raquel",
-      "peso_relativo": 36.8,
-      "fatia_pct": 6.57,
-      "fontes_distintas": 10
-    },
-    {
-      "termo": "Senado",
-      "peso_relativo": 34.2,
-      "fatia_pct": 6.1,
+      "peso_relativo": 47.6,
+      "fatia_pct": 10.17,
       "fontes_distintas": 13
     },
     {
+      "termo": "Alepe",
+      "peso_relativo": 42.9,
+      "fatia_pct": 9.16,
+      "fontes_distintas": 12
+    },
+    {
       "termo": "Lyra",
-      "peso_relativo": 31.6,
-      "fatia_pct": 5.63,
-      "fontes_distintas": 8
+      "peso_relativo": 40.5,
+      "fatia_pct": 8.65,
+      "fontes_distintas": 12
     },
     {
       "termo": "Raquel Lyra",
-      "peso_relativo": 31.6,
-      "fatia_pct": 5.63,
-      "fontes_distintas": 8
+      "peso_relativo": 40.5,
+      "fatia_pct": 8.65,
+      "fontes_distintas": 12
     },
     {
-      "termo": "João",
-      "peso_relativo": 28.9,
-      "fatia_pct": 5.16,
+      "termo": "Senado",
+      "peso_relativo": 28.6,
+      "fatia_pct": 6.1,
       "fontes_distintas": 11
     },
     {
       "termo": "Campos",
-      "peso_relativo": 26.3,
-      "fatia_pct": 4.69,
+      "peso_relativo": 23.8,
+      "fatia_pct": 5.09,
       "fontes_distintas": 10
+    },
+    {
+      "termo": "Câmara",
+      "peso_relativo": 23.8,
+      "fatia_pct": 5.09,
+      "fontes_distintas": 7
+    },
+    {
+      "termo": "João",
+      "peso_relativo": 21.4,
+      "fatia_pct": 4.58,
+      "fontes_distintas": 9
     },
     {
       "termo": "João Campos",
-      "peso_relativo": 26.3,
-      "fatia_pct": 4.69,
-      "fontes_distintas": 10
+      "peso_relativo": 21.4,
+      "fatia_pct": 4.58,
+      "fontes_distintas": 9
     },
     {
       "termo": "Nikolas",
-      "peso_relativo": 26.3,
-      "fatia_pct": 4.69,
+      "peso_relativo": 20.7,
+      "fatia_pct": 4.43,
       "fontes_distintas": 7
     },
     {
-      "termo": "Morro",
-      "peso_relativo": 21.1,
-      "fatia_pct": 3.76,
+      "termo": "Alepe aprova",
+      "peso_relativo": 19.0,
+      "fatia_pct": 4.07,
+      "fontes_distintas": 8
+    },
+    {
+      "termo": "Fachin",
+      "peso_relativo": 16.7,
+      "fatia_pct": 3.56,
       "fontes_distintas": 7
     },
     {
-      "termo": "STF",
-      "peso_relativo": 21.1,
-      "fatia_pct": 3.76,
+      "termo": "Fachin arquiva",
+      "peso_relativo": 16.7,
+      "fatia_pct": 3.56,
       "fontes_distintas": 7
     },
     {
-      "termo": "Eduardo",
-      "peso_relativo": 21.1,
-      "fatia_pct": 3.76,
-      "fontes_distintas": 6
-    },
-    {
-      "termo": "Valdemar",
-      "peso_relativo": 18.4,
-      "fatia_pct": 3.29,
-      "fontes_distintas": 7
-    },
-    {
-      "termo": "Festa",
-      "peso_relativo": 15.8,
-      "fatia_pct": 2.82,
-      "fontes_distintas": 6
-    },
-    {
-      "termo": "Conceição",
-      "peso_relativo": 15.8,
-      "fatia_pct": 2.82,
-      "fontes_distintas": 6
-    },
-    {
-      "termo": "PL",
-      "peso_relativo": 15.8,
-      "fatia_pct": 2.82,
-      "fontes_distintas": 5
-    },
-    {
-      "termo": "PSB",
-      "peso_relativo": 15.8,
-      "fatia_pct": 2.82,
-      "fontes_distintas": 6
-    },
-    {
-      "termo": "aos EUA",
-      "peso_relativo": 15.8,
-      "fatia_pct": 2.82,
-      "fontes_distintas": 6
-    },
-    {
-      "termo": "Toluca",
-      "peso_relativo": 15.8,
-      "fatia_pct": 2.82,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "Gustavo",
-      "peso_relativo": 15.0,
-      "fatia_pct": 2.68,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "Gomez",
-      "peso_relativo": 15.0,
-      "fatia_pct": 2.68,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "Gustavo Gomez",
-      "peso_relativo": 15.0,
-      "fatia_pct": 2.68,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "Arias",
-      "peso_relativo": 14.2,
-      "fatia_pct": 2.54,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "LOPEZ",
-      "peso_relativo": 13.4,
-      "fatia_pct": 2.39,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "encerramento da Festa",
-      "peso_relativo": 13.2,
-      "fatia_pct": 2.35,
+      "termo": "Marques",
+      "peso_relativo": 14.3,
+      "fatia_pct": 3.05,
       "fontes_distintas": 5
     },
     {
       "termo": "Comissão",
-      "peso_relativo": 13.2,
-      "fatia_pct": 2.35,
+      "peso_relativo": 14.3,
+      "fatia_pct": 3.05,
+      "fontes_distintas": 6
+    },
+    {
+      "termo": "Premio",
+      "peso_relativo": 14.3,
+      "fatia_pct": 3.05,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "Multishow",
+      "peso_relativo": 14.3,
+      "fatia_pct": 3.05,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "Premio Multishow",
+      "peso_relativo": 14.3,
+      "fatia_pct": 3.05,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "Camilo",
+      "peso_relativo": 13.6,
+      "fatia_pct": 2.9,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "Santana",
+      "peso_relativo": 13.6,
+      "fatia_pct": 2.9,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "Camilo Santana",
+      "peso_relativo": 13.6,
+      "fatia_pct": 2.9,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "Arsenal",
+      "peso_relativo": 12.1,
+      "fatia_pct": 2.59,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "Fabrício",
+      "peso_relativo": 11.9,
+      "fatia_pct": 2.54,
+      "fontes_distintas": 5
+    },
+    {
+      "termo": "Fabrício Marques",
+      "peso_relativo": 11.9,
+      "fatia_pct": 2.54,
       "fontes_distintas": 5
     },
     {
       "termo": "IPVA",
-      "peso_relativo": 13.2,
-      "fatia_pct": 2.35,
+      "peso_relativo": 11.9,
+      "fatia_pct": 2.54,
       "fontes_distintas": 5
+    },
+    {
+      "termo": "PT",
+      "peso_relativo": 11.9,
+      "fatia_pct": 2.54,
+      "fontes_distintas": 4
+    },
+    {
+      "termo": "Câmara do Recife",
+      "peso_relativo": 11.9,
+      "fatia_pct": 2.54,
+      "fontes_distintas": 4
     },
     {
       "termo": "Brasil",
-      "peso_relativo": 13.2,
-      "fatia_pct": 2.35,
-      "fontes_distintas": 5
+      "peso_relativo": 11.9,
+      "fatia_pct": 2.54,
+      "fontes_distintas": 4
     },
     {
-      "termo": "Eduardo Bolsonaro",
-      "peso_relativo": 13.2,
-      "fatia_pct": 2.35,
-      "fontes_distintas": 5
+      "termo": "TSE",
+      "peso_relativo": 11.9,
+      "fatia_pct": 2.54,
+      "fontes_distintas": 4
     },
     {
-      "termo": "STF que Flávio",
-      "peso_relativo": 13.2,
-      "fatia_pct": 2.35,
+      "termo": "STF",
+      "peso_relativo": 11.9,
+      "fatia_pct": 2.54,
       "fontes_distintas": 5
     },
     {
       "termo": "emendas de Flávio",
-      "peso_relativo": 13.2,
-      "fatia_pct": 2.35,
+      "peso_relativo": 11.9,
+      "fatia_pct": 2.54,
       "fontes_distintas": 5
     },
     {
-      "termo": "Palácio",
-      "peso_relativo": 13.2,
-      "fatia_pct": 2.35,
+      "termo": "Otto",
+      "peso_relativo": 11.9,
+      "fatia_pct": 2.54,
       "fontes_distintas": 5
     },
     {
-      "termo": "Joaquim",
-      "peso_relativo": 13.2,
-      "fatia_pct": 2.35,
+      "termo": "Carnaval",
+      "peso_relativo": 11.9,
+      "fatia_pct": 2.54,
       "fontes_distintas": 5
     },
     {
-      "termo": "Nabuco",
-      "peso_relativo": 13.2,
-      "fatia_pct": 2.35,
-      "fontes_distintas": 5
-    },
-    {
-      "termo": "Palácio Joaquim",
-      "peso_relativo": 13.2,
-      "fatia_pct": 2.35,
-      "fontes_distintas": 5
-    },
-    {
-      "termo": "Joaquim Nabuco",
-      "peso_relativo": 13.2,
-      "fatia_pct": 2.35,
-      "fontes_distintas": 5
-    },
-    {
-      "termo": "Palácio Joaquim Nabuco",
-      "peso_relativo": 13.2,
-      "fatia_pct": 2.35,
-      "fontes_distintas": 5
-    },
-    {
-      "termo": "Evangelista",
-      "peso_relativo": 12.6,
-      "fatia_pct": 2.25,
+      "termo": "Listing",
+      "peso_relativo": 11.4,
+      "fatia_pct": 2.44,
       "fontes_distintas": 1
     },
     {
-      "termo": "Helinho",
-      "peso_relativo": 11.8,
-      "fatia_pct": 2.11,
+      "termo": "Listing ID",
+      "peso_relativo": 11.4,
+      "fatia_pct": 2.44,
       "fontes_distintas": 1
     },
     {
-      "termo": "Marlon",
-      "peso_relativo": 11.1,
-      "fatia_pct": 1.97,
+      "termo": "Toluca",
+      "peso_relativo": 10.7,
+      "fatia_pct": 2.29,
       "fontes_distintas": 1
     },
     {
-      "termo": "Freitas",
-      "peso_relativo": 11.1,
-      "fatia_pct": 1.97,
+      "termo": "Prova",
+      "peso_relativo": 10.0,
+      "fatia_pct": 2.14,
       "fontes_distintas": 1
+    },
+    {
+      "termo": "Fazendeiro",
+      "peso_relativo": 10.0,
+      "fatia_pct": 2.14,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "Prova Do Fazendeiro",
+      "peso_relativo": 10.0,
+      "fatia_pct": 2.14,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "governo Raquel",
+      "peso_relativo": 9.5,
+      "fatia_pct": 2.03,
+      "fontes_distintas": 4
+    },
+    {
+      "termo": "governo Raquel Lyra",
+      "peso_relativo": 9.5,
+      "fatia_pct": 2.03,
+      "fontes_distintas": 4
     }
   ]
 }
