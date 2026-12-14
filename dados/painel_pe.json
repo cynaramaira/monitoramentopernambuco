@@ -1,165 +1,165 @@
 {
-  "atualizado_em": "2026-12-14T05:39:11Z",
-  "total_analisado": 116,
+  "atualizado_em": "2026-12-14T23:28:47Z",
+  "total_analisado": 147,
   "x_recife": [
     {
       "termo": "WhatsApp",
       "posicao": 1,
-      "variacao": "NOVO",
-      "direcao": "novo",
+      "variacao": "=",
+      "direcao": "igual",
       "url": "https://x.com/search?q=WhatsApp",
       "ruido": false
     },
     {
-      "termo": "Alfredo",
+      "termo": "Thyere",
       "posicao": 2,
-      "variacao": "-1",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=Alfredo",
+      "variacao": "=",
+      "direcao": "igual",
+      "url": "https://x.com/search?q=Thyere",
       "ruido": false
     },
     {
-      "termo": "#EliminaçãoAFazenda",
+      "termo": "vingadores",
       "posicao": 3,
-      "variacao": "-1",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=%23Elimina%C3%A7%C3%A3oAFazenda",
+      "variacao": "=",
+      "direcao": "igual",
+      "url": "https://x.com/search?q=vingadores",
       "ruido": false
     },
     {
-      "termo": "Duda",
+      "termo": "Raoni",
       "posicao": 4,
-      "variacao": "-1",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=Duda",
+      "variacao": "=",
+      "direcao": "igual",
+      "url": "https://x.com/search?q=Raoni",
       "ruido": false
     },
     {
-      "termo": "Mark Zuckerberg",
+      "termo": "Supla",
       "posicao": 5,
-      "variacao": "NOVO",
-      "direcao": "novo",
-      "url": "https://x.com/search?q=Mark%20Zuckerberg",
-      "ruido": false
-    },
-    {
-      "termo": "Josh Allen",
-      "posicao": 6,
-      "variacao": "+2",
+      "variacao": "+4",
       "direcao": "sobe",
-      "url": "https://x.com/search?q=Josh%20Allen",
+      "url": "https://x.com/search?q=Supla",
       "ruido": false
     },
     {
-      "termo": "Packers",
+      "termo": "Nobel",
+      "posicao": 6,
+      "variacao": "+6",
+      "direcao": "sobe",
+      "url": "https://x.com/search?q=Nobel",
+      "ruido": false
+    },
+    {
+      "termo": "FANS ARE NOT FAKE",
       "posicao": 7,
-      "variacao": "-2",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=Packers",
+      "variacao": "+1",
+      "direcao": "sobe",
+      "url": "https://x.com/search?q=FANS%20ARE%20NOT%20FAKE",
       "ruido": false
     },
     {
-      "termo": "O Instagram",
+      "termo": "Nescau",
       "posicao": 8,
-      "variacao": "NOVO",
-      "direcao": "novo",
-      "url": "https://x.com/search?q=O%20Instagram",
-      "ruido": false
-    },
-    {
-      "termo": "karlie",
-      "posicao": 9,
-      "variacao": "NOVO",
-      "direcao": "novo",
-      "url": "https://x.com/search?q=karlie",
-      "ruido": false
-    },
-    {
-      "termo": "Bills",
-      "posicao": 10,
       "variacao": "-1",
       "direcao": "cai",
-      "url": "https://x.com/search?q=Bills",
+      "url": "https://x.com/search?q=Nescau",
       "ruido": false
     },
     {
-      "termo": "Matt LaFleur",
+      "termo": "Amazônia",
+      "posicao": 9,
+      "variacao": "-3",
+      "direcao": "cai",
+      "url": "https://x.com/search?q=Amaz%C3%B4nia",
+      "ruido": false
+    },
+    {
+      "termo": "Jardim Catarina",
+      "posicao": 10,
+      "variacao": "-5",
+      "direcao": "cai",
+      "url": "https://x.com/search?q=Jardim%20Catarina",
+      "ruido": false
+    },
+    {
+      "termo": "Solanke",
       "posicao": 11,
       "variacao": "NOVO",
       "direcao": "novo",
-      "url": "https://x.com/search?q=Matt%20LaFleur",
+      "url": "https://x.com/search?q=Solanke",
       "ruido": false
     },
     {
-      "termo": "#NFLnoSportv",
+      "termo": "Tottenham",
       "posicao": 12,
-      "variacao": "-6",
+      "variacao": "-1",
       "direcao": "cai",
-      "url": "https://x.com/search?q=%23NFLnoSportv",
+      "url": "https://x.com/search?q=Tottenham",
       "ruido": false
     },
     {
-      "termo": "#Fantástico",
+      "termo": "Kayapó",
       "posicao": 13,
-      "variacao": "NOVO",
-      "direcao": "novo",
-      "url": "https://x.com/search?q=%23Fant%C3%A1stico",
+      "variacao": "-3",
+      "direcao": "cai",
+      "url": "https://x.com/search?q=Kayap%C3%B3",
       "ruido": false
     },
     {
-      "termo": "#BBB27",
+      "termo": "Jardim América",
       "posicao": 14,
-      "variacao": "-7",
+      "variacao": "-1",
       "direcao": "cai",
-      "url": "https://x.com/search?q=%23BBB27",
+      "url": "https://x.com/search?q=Jardim%20Am%C3%A9rica",
       "ruido": false
     },
     {
-      "termo": "#LoveInTheFastLane",
+      "termo": "Juventus",
       "posicao": 15,
-      "variacao": "NOVO",
-      "direcao": "novo",
-      "url": "https://x.com/search?q=%23LoveInTheFastLane",
+      "variacao": "+12",
+      "direcao": "sobe",
+      "url": "https://x.com/search?q=Juventus",
       "ruido": false
     },
     {
-      "termo": "Ariela",
+      "termo": "Cate Blanchett",
       "posicao": 16,
-      "variacao": "-6",
+      "variacao": "-2",
       "direcao": "cai",
-      "url": "https://x.com/search?q=Ariela",
+      "url": "https://x.com/search?q=Cate%20Blanchett",
       "ruido": false
     },
     {
-      "termo": "Jordan Love",
+      "termo": "Gollum",
       "posicao": 17,
-      "variacao": "NOVO",
-      "direcao": "novo",
-      "url": "https://x.com/search?q=Jordan%20Love",
+      "variacao": "+4",
+      "direcao": "sobe",
+      "url": "https://x.com/search?q=Gollum",
       "ruido": false
     },
     {
-      "termo": "Nestha",
+      "termo": "Skydive",
       "posicao": 18,
-      "variacao": "-6",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=Nestha",
-      "ruido": false
-    },
-    {
-      "termo": "Chivas",
-      "posicao": 19,
       "variacao": "NOVO",
       "direcao": "novo",
-      "url": "https://x.com/search?q=Chivas",
+      "url": "https://x.com/search?q=Skydive",
       "ruido": false
     },
     {
-      "termo": "Silver Palace",
+      "termo": "Jardim Gramacho",
+      "posicao": 19,
+      "variacao": "+11",
+      "direcao": "sobe",
+      "url": "https://x.com/search?q=Jardim%20Gramacho",
+      "ruido": false
+    },
+    {
+      "termo": "Fernanda Torres",
       "posicao": 20,
-      "variacao": "-6",
+      "variacao": "-5",
       "direcao": "cai",
-      "url": "https://x.com/search?q=Silver%20Palace",
+      "url": "https://x.com/search?q=Fernanda%20Torres",
       "ruido": false
     }
   ],
@@ -167,158 +167,230 @@
     {
       "termo": "Pernambuco",
       "volume": "Últimas 12h",
-      "manchete": "Portal NE9: Alunas de escola pública de Pernambuco criam cadeira de rodas motorizada por R$ 900",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxbFB3S3VQMnV0a3hvVlFKMEFYc3V4RGF1R19wRGFJMEFvb0Z4blBFMEVpY2M0R3g4VE53U19Jb3c0ZjBLTWlUamdXUnVrcjhvTXljYnF5SXFvZEhzdnUzRDFWeDI1Z00xODNQZzcwdGNIMmht?oc=5"
+      "manchete": "Qconcursos Folha Dirigida: Concursos Pernambuco: secretária confirma prazos e novo edital",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wcmFMYW1kb0IzV2xPQ2Q3WXQ0aDJJdkZiSHJUaEE4MEpESXJtYV9wRDZvcDlRS3pjN01ucUlxWXhXS3Z3MjJEeTczd09iQ3JrZEdKSDc3a1NvcHFCUWZIZEN2QWRhdkpFYkRJaHB2OGhEVFI5elE?oc=5"
+    },
+    {
+      "termo": "Pernambuco",
+      "volume": "Últimas 12h",
+      "manchete": "Governo Federal: Acordo entre AGU e Pernambuco encerra litígio sobre censo escolar — Advocacia-Geral da União",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSTJfTmVSbGlCYjBZYWUzZ0tJSFR4SEdhX2ZCcEYyLUtaRmJYSGhMcDM4QWFOS255S2RqOWdjSEpKcnhvZVV5OUZCNzlqaVRuRFRmOTVrME9xRGoySENnOUFUNXE4Rl9oUlBnSFAzQjIzaUJJLTdiRmFMamxQdDFmLXRJaGV2SXFMcGdJNDF6RXNpVjFMZ1VoQUdjTzBPTmFfTnZGMWNXM1dZME9yc3Z4Ujd4RThIQQ?oc=5"
+    },
+    {
+      "termo": "Pernambuco",
+      "volume": "Últimas 12h",
+      "manchete": "TJPE: TJPE e TCE-PE discutem atuação conjunta no acompanhamento do Plano Pena Justa em Pernambuco",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQdEc1TnhjWHRnc0ZhVi03blRPbi1wODBnMVpFQ09CekRIdE4wbF9Vanp0V3NJY3ZCMnBsN2YzaWkzS2h5Wk9Oc29EaEZNQ3Jvb0dsWDBoU0NJVU0yZEZlNkxxV3pnMF9GelN1YURobDJ5Tks0akVOeF82R0ZObVNnSmtvc25uUUdfVUpBMHRwcExDWnlCaUpwaFZFNy13N2Z1ZzR0R3d1SDlfYnM5NlNGTlFrZ1NjWFl2aDM3WkhPVWJFMFlnbXlqOHJoYTdHNmNESVhzWGlSSlQ?oc=5"
+    },
+    {
+      "termo": "Pernambuco",
+      "volume": "Últimas 12h",
+      "manchete": "Portal do Comércio: Sesc-AL anuncia excursão de Carnaval para Sirinhaém, em Pernambuco",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUWhJdm1STERMRDV2MmFvMjBlZTZsbFdpbWNFbEhnMXF2QVlzNU52Y0xnSDZMX1NFWnBDMXV6VVI4Y3dpMnF6NmxhcGc3M3VSN3BZRlMtSTdrM1VSZjYyT19NQnVwd0t3OFZrd29OUnB5Z3p5MlB0WnRZQ0Jvd0dDZVdULWZiSGxEWlRIYWw2Zlk4dU01aG50bnRBN2xMS2t0NEgzalRjSDBTaHZIdnhSMGg0YURZZw?oc=5"
+    },
+    {
+      "termo": "Pernambuco",
+      "volume": "Últimas 12h",
+      "manchete": "Tribunal de Contas do Estado de Pernambuco: Procurador-geral do MPC-PE debate autonomia municipal e impactos no controle externo pelo país",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWG9acVpubUVuNURNR0Y5d1NEX1Q0elFNbnA2WE8ydzRtZURBRVFIUU9yZTUyM2VDX0pHOHhFSnBlcnNBaXZ4bmwwcC1OOU9tdGNQN1ZxQTdaZHdUWXhlUE1ibnRnb21iR1BJbi03OUxMeV9tWElMel9TOXN6SlBYem14ZDVRbjhPVXJWR0tuZVVrMXdUZDdLbzJGS2hYTUpSTGswWlVBb1Q4cW9jdHN5MjV3aENZUVpTQ3NOdWJZWko3eWtDUmhCeVZMU3dzVXVpZU9pQmVyWEdreEJ2OVNkQjZQQkcySUNBR09SUw?oc=5"
     },
     {
       "termo": "Recife",
       "volume": "Últimas 12h",
-      "manchete": "Folha PE: Natal Alumiado reúne tradição popular e atrações culturais no Bairro do Recife",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQREQwNnJMaUdpOXJUc2RuVVFia3A3ZFRHRW9hV08waGtsRFAxQWRsWkRJU1g2WTN4am9TdkhveGhUMEFtVzJ0MXJoNW14Z05UVmJYbU5RdEpnemxlZ3BTY1p1dDhoNjRNV1o5STVaQVpBY2QxMGJ5RnlFU1dCWDc0TlY5Mmw4Y0xVODVpajhOd3pYS3JMZmx3UzJsN2ZzM0NIYXR2Ty1XYVdGbHVOdkhqQWhR0gG2AUFVX3lxTE1aVm9TV1NGX1ZLTjB1LVZUcTdub1hCR0VJenFORmlxVEFaWlQtZTBLOHg3Yks4Qm1aQ2paQnFld3NISXBuWmJJeG9tcFl1QjVnalE4UnZPQXFuTmtHdFVVbndJcnZPS1VwajAtcVVTUXVNUHpWR0ZhX1hSX1hnb1dVa3dOY1ZiZnpvZjhRcVAyb1l2WmJta0VVYW9KYnB5aDdhZmNHQ1NLMm4wczl2MTFGYkpTS3lR?oc=5"
+      "manchete": "Agência Brasil: Instituto Nacional de IA começa a funcionar em janeiro no Recife",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbENPTHJvSUFMLW94TThqQXMyVnBIVGxuMmZQTTdLaXJvOWlQckprZ0FjUVJyejd4OTNNTnZXNWJCQnpZb095MGlqVTgxVVBSOFdZZnEwY0hrN25mT0t2RTFEbXYyNGNaOVR4VWdYdFBoNVoyZzAydWdhZWw4bGlVZFQyOEtuVjVxWV9ydXhOdW4ybGlTTGFRdm8xVkE1d0lXbmFpSjF5NGhsbjNEZnhOVjJnWExRVHFDUHRnRw?oc=5"
     },
     {
       "termo": "Recife",
       "volume": "Últimas 12h",
-      "manchete": "Monster Concursos: Concurso Guarda Recife: banca AOCP escolhida",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUG9NenVLTVFIdUt3UmNYSEZGempZRkZSSC1ZYmY2WGVELU1wcVlEeDhnNmNmbE9zY2RJVVFSc0tyNE5YQ09lVlBQQW9QSHVQX0p2VmFNdUYycFFHVHFjcjNZRDNQRTJrVl9aejgweV9fU2s3OVVycmpSOXBoNjhPaWktOVk?oc=5"
+      "manchete": "G1: Caminhão com carga de tijolos tomba e interdita alça sul do viaduto do Aeroporto do Recife",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTmloOWFnU0hBTlNpYTJjYjBUZnA4ZlJtVUZBYnZRR3ptZmlqM0ZXczY4eVg5bjJCTTVrcVlfVHJmQWxDa3lRRzhaYWZ5dWNmbXBTdkVOdFlraVJIQ2JESnVjcFhrQXI2X3l4dXJOUTFabGxGbU5uYjB1OThzQWdoaEFLeDRiek9LVFVwTHFkMG1MaHhtUXRvbWs2VklhalpUS0dZOTFDN2I2SVB1MUMxa0Fuc1gwYUdXdW5aWGtOMVp0T0lwNk5lX1FqclphUlpvOWFYSGVFaVZIVElVbEx4NU54QWPSAfMBQVVfeXFMT2h3VVptcVpSYlFmYmR0MmdRQjhRcEVfUnZmZUlVYlAxYXVXdng5Y3h5dGpyMWpaZnJMa3AzNm9pRFJuYy1sa3RBNm1FcmFIelBXTmpDX3R0V3QyZ3lkbEI2SzZrUnZjQUpCN2dncHg1WDFKZ3B3SXlJcm5uLTRIZGFJQUFsZW9BTFc0MW5aSDY0N1pZcDlRTG10R2dVMk9KamItenZsOUNzZHllWUc4MjBYOWZNWlowZmdLSlVmY0plMzFIRW8wOXlESDZUV3hGZTF2UWlwUVpvRlVQc253STNWaXpJanlOVm5XdXI0cEFJcldr?oc=5"
     },
     {
       "termo": "Recife",
       "volume": "Últimas 12h",
-      "manchete": "WebTV Paracatu: Ministério da Saúde inaugura no Recife base da Força Nacional do SUS para emergências climáticas",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaTdXYnItZ0RxbHNyX3MyNnVVX1NUU2Rvb0xIMjFKeEVaVld1X0dYeUdUQlhpeWJaRXpEamZ5aFU2NWZzZnhtdkdHQVRmUTN6WTJtRmlySHRzMG1SenZlVHpfM3I4V1VGXzJyM0ZEYXREdW5kc25VWFJQQ2NqYXF3SUltbENjUG1EVkk5eFk4a0ZDenpBS0ZNSHdndFAyX0hJR0tqRFJUOTV5a0lDQ21rMnFzaTE5UlRKTU5PbWF5dGYyQkFUTGE5dlJkR0JBX0V3b3dfeA?oc=5"
+      "manchete": "Prefeitura de Tubarão: Obras de pavimentação nos bairros Passagem e Recife terão investimento de R$ 2,2 milhões",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONUJOWGFaZlNuQUJTaXc3ekw0YWNLVTNpdlFEeHhuTVhpSzRzUlBpV2xOVTUtU3BYOXhKNE5kSy1Mdk9DQ2c5aVdrTHMwNzVUVllib2tEQ01WYXA5cWVhLXlDX3RSczVOSW9KaVpGZk43WXBlZW1TdkszV2phcWJNTXJBUS1RbnFiYTdyUkxHd1NtOUNHNm9fOVpqMmVyVlY5V1FETnNJR1kwV1pHbU1rODk5MA?oc=5"
     },
     {
       "termo": "Recife",
       "volume": "Últimas 12h",
-      "manchete": "Blog Edmar Lyra: Recife 60+ ocupa as ruas: corrida pioneira reúne mais de 500 pessoas idosas no Recife Antigo",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSWtTN1VpMDFzdEFoYUgxQVV0OU1QSjU1ODYxaThHT0xrakNwVGpGbXBZdEQtTUwycUVDZkktNEFGX1VMb0xlOERSYjdaOEFfdVM3eGlyTzh3eUJFX3J5bFhYWmt1cENIOHdON3Z6SVVKVWR0X3FZemtRMVh5dmRUaXVPRnVLdElXWGJ5Q001enNTb1ZuLWFGM0xQUll2bmxOYWVnRnpGQXVLSmRxSG5jSGJzeU9WNUoy?oc=5"
+      "manchete": "Vermelho: MCTI lança Instituto Nacional de Inteligência Artificial no Recife com aporte de R$ 120,65 milhões",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOblNOTEE4bGlSakstWTlYcVpweEdreEczYVRNdmZCOFBRQVdVdjdKakNIVEtUeUJZV3k2Zjdia3RBUjA3OWlFMnozRVNrZHBpaWlKMUZ5ZGktU2g5YnlEZTFPOFBGYUxvR3hWdUV2TU15OEZEUFBjLUdSdndpLXRBb2xWSEFLZUd5TkVBbXBnS0tMMC1PTVg4S193bTJoN3N1aWxkSHJSdWJiSFBZT1E2WE5fVk5fZw?oc=5"
+    },
+    {
+      "termo": "Recife",
+      "volume": "Últimas 12h",
+      "manchete": "OAB-PE: OAB-PE inaugura Sala da JUCEPE na sede da instituição, no Recife - Notícias - OAB-PE - OAB-PE",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYXRLSWd1NDI1aHZreGFrd01rUE9OaGJfTHJuYjBsRW4ySkZCQjNVMERKNnZ3OEoxb1ZkMUhadlc4YXRvNDE1VVdDR3FIeHo1NWNibzk3WDdHTDEzeEhUdERjVVdqbEtaakhMbV9uUWd1TFk3UWtITDgxVnN6ZWhVR0IteHc0YUE1VXgybUZlano1MHpTN3RxNVNRVF9YUQ?oc=5"
     },
     {
       "termo": "Região Metropolitana do Recife",
       "volume": "Últimas 12h",
-      "manchete": "Revista Amazônia: Tubarão é flagrado no Rio Capibaribe, em pleno Centro do Recife",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB4a2liUVFrWUF5MGw0UTVSSUFEZm5Xcmo0ZjNsNkNEdy14Y0xlYTJGajZQcTZHbUpIdy12QUp1dWctR3FXRVJtb3lSUUJNQ0FPc1M3QUFKSzVWWDk5dTZITURpbHp1dHZXbUlOUHE0Q2dzRURtQU1Z?oc=5"
+      "manchete": "FalaPE: Manutenção de galerias melhora escoamento das águas em Gravatá",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQTBWUWprUFVxelNEUTVqTEJKTWwzQWx3dTdhdjNwRmljemNSVEtzTGxRQ2pkTDR1QVZHZnFhNVNJNlVia1hZMXkxREdjdzh6UmdvMU4yNnZkWDNfZmF6d0xRRGZ1WHJFSHJtZXRGX2JIVy1FdHppdVd5YXVNT05pQUNCSFRpNGotYmc?oc=5"
+    },
+    {
+      "termo": "Região Metropolitana do Recife",
+      "volume": "Últimas 12h",
+      "manchete": "TV Guararapes: PRF recupera veículos e cumpre mandado no Grande Recife",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcmxkaTZsWDljOFhXckxjZnZUUzZBemNfdF94a0JKRmZuN1A0cy1mUDFLUFJkdW1mOHJEUlU0N29hZDlHWC1hUlA5NU5OWjNFQ1lWWHg2a0V1V0FHLXFRYVZVdWNhQ3ZGbW9MOFNmX1pxTldDYVlweDRjbWhjWlRpVTBoVFFKX09JQmhpLVVZZUFHbWRWOGFZamZqYkt4SE54UUNPTGVqNVF2UW5fYnY4TlV3?oc=5"
+    },
+    {
+      "termo": "Região Metropolitana do Recife",
+      "volume": "Últimas 12h",
+      "manchete": "LeiaJá: Grande Recife precisará de 765 novos pedagogos em 2036, aponta estudo",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVnRhLUlYUlJ0TWVmcTcyM3IxSFUzMG1QbHlVTU9TM09xUlRVbFJzRXV1U2ZxU1RTVHdIVUhGUkxNekZOTmZTX3FqSmRRMkN5SFhaU2x3X2ZZQnd3Umk1S1ljODBqQ1R4ekpEY29DNTBDNS1peXJKZ2hQUHVLVHQ4bVdjSDV0SVFZU2FfTTRyQzVvcXpyaWxTelBxOF9rdWdQeUtxbDBoZE04VFV6a25xbjdKTQ?oc=5"
+    },
+    {
+      "termo": "Região Metropolitana do Recife",
+      "volume": "Últimas 12h",
+      "manchete": "Metrópoles: Homem mata irmã de 18 anos com tiro na cabeça dentro de padaria e foge",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQb294NXI4V2wtVDFXc0hwT3ptbjFPaEdSN1BzNVVYMF82V1dqNVVVdzM4YlJJcmxMSFE3d2Z0UFVicDktY1pnR21KNS1YcU0yNS1Wc3VwZjJCRzhZWHk0Z2paUjNiQko1aFVMbm1LUDNjS2JodXM3aUZ4WkNiQTZsQ2owR2M5d3lOeWVmTnMyQmM4clFQdnhLYXZwbEctcEJwVDdxcS01bHFmWlIyVWNHZFdIX1pUalRLb3VySzdQdw?oc=5"
     },
     {
       "termo": "Alepe",
       "volume": "Últimas 12h",
-      "manchete": "Blog do Mário Flávio: Raquel sanciona pacote de leis com partilha do IBS, R$ 220 milhões do TJPE e novo subsídio de R$ 35 mil",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbm9hcm1oZG16cjlkSV8wN3lzQjJnajNZX1JSQzBnOHlHWHVaMjFXTU50RWdVOE1XMEJ5Z3lZNW1JNTJ6NGQ4TkF0UFhhOThwS2VncmdocUw4ZDVuYUw5dXlydEtURnV6R0JPSE5qc0hwVkdxSzV1WTJ6M21waS1JV09qM0pWdHpWdmpzY2R0UTNzZlRBOFdaRlI3WjFHQTRRWDlYRGw1WkZiQ3RhcmtYbVRCaVJVM0hGRVdSVndzMmJVWmNSYVZKVnBJOVczTHphXy01Zw?oc=5"
+      "manchete": "Assembleia Legislativa do Estado de Pernambuco: Confira ao vivo a reunião desta segunda (14)",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPb3JRakVlOGZBTWZWbjRLc2NkeThUdE5JV2tOR0NnUGdsMUgwd293cXE2dmx6T1NBYlluZ3BlZHQzSkx3SkN2bnNIQ2RpYkJ3ZTJIcFE0djAyeGNCQ0ZnSmFIMFFEZ0VmVGRlU2o1N3JDVzlscnZLY0MwZEtyNUVtUkhDTHdzZFJCVlE?oc=5"
     },
     {
       "termo": "Alepe",
       "volume": "Últimas 12h",
-      "manchete": "Blog Edmar Lyra: Coluna desta segunda-feira",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVVTZJeldOVkRVbjRfY0tEbENWbWhEd0tkUFlxYU45UWVFbEVYX2xtbDlvLU1rcTNPeGxWVEttZktfbVZRREt5aU9nYzhhM3MxWEF0U2hBZkxQSUJCZUpyM1BqZ0VIWFpS?oc=5"
+      "manchete": "Blog Cenário: Os três legados de Álvaro Porto na presidência da Alepe",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdnBlQVZ3TE14Q0h6U2dMMDJLN1VWZlQ5aTJYNGlsQk5zanRYODB4V1NPT3A5djhscGNZSENDbzgzb1YzRE9FWGpHY2Jfdm9WYU5LV254WUJrQVpIOVU2WXBoMG05dlZsQTVKaDBlbk5xQV96RGt6YnRaUF9HTGhlVDJFc3ZXX3NnYmNNeXB6elh1UUZNVVlGXw?oc=5"
     },
     {
       "termo": "Alepe",
       "volume": "Últimas 12h",
-      "manchete": "Blog do Mário Flávio: Semana decisiva para eleição de Assembleia Legislativa de Pernambuco",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZHg1TFlaR2JUemxLdF9uNEFGOElPRUh4OXZpNzdQY2lLNjFtM2MtOGE0alVjODEzejc0bDZ3SkwxUEJzZ00zamJ4Y0lxSDVobGo2c0UyeUZDRTRuWjB0clBtV3Ywc1poWVdLZjFKX3ptdlRra1RJNmxsYTdoSE5kUTBORXFkTDh3ZjlVSFlabzNZLTZVa1A2a1B1TGhpemx2SFpzNA?oc=5"
+      "manchete": "Assembleia Legislativa do Estado de Pernambuco: Plenário: deputados trazem demandas de vigilantes e canavieiros",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTUI5TWxrdUgxeHRUTlM2d2h3NnRTbTJFZ2lwVWNkZ1pjSkZUcUMybS1NOUVJVVV4WVJLd3lLbFZPdFVGRTBONDhTRXVHZy10bW9DRFExcnFKOFM0WkRheS1xV0llMXhDNDFLcWFzV2xOR0huR0RUcnV6OXY2TFQ1ZGNuQWg3NXFCbW1hTGFLUzg0NHJCOXJ5Vk9Wblo2VTV3alR2dg?oc=5"
     },
     {
       "termo": "Governo de Pernambuco",
       "volume": "Últimas 12h",
-      "manchete": "Blog do Alberes Xavier: Violência de colonos israelenses na Cisjordânia amplia desafios para governo Eisenkot",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUE55TGdYZ1Bucmc5SDdfM3dJeHdla2FxcTRMZjZ5VVpGX1pCMFBFejlSRlF4WUF2Qk55eGYycUFXaHF5M0UzTl9yMTZzZjBvYXZaT2p6cWtmRExDZ2ppajJzdnVQb3lDN24tNGlsakNrV0pFMlJnQjVldVFuS283aTVNb205eVNkaHVEa1pGeGhxUWZXNjVoWGdxX3FLVXdXMmYzQ3Z5WFBmYVptbHJmVzltX2F3TjJJbWtWVk1ZQ2xVQzdncDMxdHZlVXlVeVk0Y3c?oc=5"
+      "manchete": "Jamildo: Governo de Pernambuco fixa regras de pagamento para advocacia dativa; entenda",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTTg2MnE3YmF0b2VtTkxHTUdLV0JEM0poSHg4dG1LdkhHcVdjc09JSlNWNEE3OC1XQ3BLTHgxN24xRlFiUnZQRS1qM3pGbGMxRW1EV3RNUDhtOXZ6T1hZYWY3UHh1TXZRaDBFTEZfNUV0ZzVtbWg2aUZLRDJ5N20xQWpFS3kzT0s5Zkp4Tko2c3BXSXVacWFoaGw2Z21fLTJybXh4WXBzSjBSbXJWZmfSAbMBQVVfeXFMTnJPN3ZOMlZraGNaekxxMzV3alRBSEF2aEZfYnJGWndtQ3RzTkpaODcxWmluYkZQLW8zbUNtdTNJOXNZUlBnWUE0ZDVrbkk1eE83aXFORlJLYVNWMVY0cUhHaUpsdUFCMF9GT3BDTHFvNko4V1UwSGc3bV94bUZ2R0ttcllFM09IeUU0c3A1YjRCUHNPUnM4eU1GX1Z2QnVSSXpGaHQzR0M1NVNmWEtBTkg2eFE?oc=5"
+    },
+    {
+      "termo": "Governo de Pernambuco",
+      "volume": "Últimas 12h",
+      "manchete": "Blog do Mário Flávio: Governo de Pernambuco define regras para destravar emendas Pix dos municípios",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbF93MjRNbHBCaXVOTWVBZVBfZFVEOXdyMGJ3d1hJMTN1Mk5zNVFCeVJMSVNsTTQ5dUpBaHY1VDJ4RllETVcweVZsVVQtU0VtRURpXzJZN0VlT0lpZ1hXdU85aVJYUEdMejhIOF9hOWZaV1RHQmRTdzVCbG1sSjRKbmFPaU9wQWNaRzhDajVIMjlxaUYzaXhRYWtoaUtmTVdHeXRyWHFaeFhUNHpaY1o1aA?oc=5"
+    },
+    {
+      "termo": "Governo de Pernambuco",
+      "volume": "Últimas 12h",
+      "manchete": "Mercado e Eventos: Pernambuco e Cabo Verde Airlines inauguram rota direta entre o Recife e a Ilha do Sal",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbW5BTGpNTXNPT1BpMnNwbkFMOVpsSGRJV0ZGZ0twWFp5YVh1VFB4VkpjYmlCcFY2ZFRiT2NKRW1icmtkZG5LZXU3eVdqOFhnY3VHVWxCcm0wNnZSRnpDLUVHbE5BRGMzaGo2ME53M3gzRHdYRG5YdGNnYjhYNGsxV3N1RkpGQS11amt4SVBFQW5QdFMxbUtkSEE0SmFzNkFMdDJoMWpHdGhCMnFlSnlpb3FhZHFWeW40R0tySmxOYjV1QUFYVnNPdHNsdmtndUdJM29xWQ?oc=5"
+    },
+    {
+      "termo": "Governo de Pernambuco",
+      "volume": "Últimas 12h",
+      "manchete": "Blog Edmar Lyra: Juliana de Chaparral descarta assumir secretaria no governo Raquel Lyra e confirma foco no mandato federal",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPb3dMVXBJNkl6V2RpUWx1U09MWVZkWmlzSktZTWdlNDF1aHdoMEdINi1JLVVQdHgwcXptS25mRTQ3cy1lNVF4WGliZEYwai10OXR4eFRvbnVjNGkzaFlnd3pYV2xHQ19ySzJZVzNkbGxaYlVsclFZaHB0X3dwdmZYVnZsYnhOemQzb2FZLXg1Y3lSTWdBbmRWbWNHa2hIeWFMRldZMHBRVWNubWRBNHE4UTFocFJXRl9lRllOYkVTV19lSjBVSWNoc2ZyZzlZdw?oc=5"
+    },
+    {
+      "termo": "Governo de Pernambuco",
+      "volume": "Últimas 12h",
+      "manchete": "PÁGINA DE POLÍCIA: Carretas da Mulher Pernambucana já realizaram mais de 168 mil atendimentos em Pernambuco",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVVF3QzVvQVVFZmtNb29FTERXWlRGbU55dkJSXzk1Vy16VEFjRS1iaWU0RVBwWmJValNDZVZOVVU1SG4xazBvLXdNTk5aS1pqVHk2MEl4b2h5S3V5VzVsOXJkVVc5Q0xKclM3WUpLclBwWDVabGxSYUR2R2MzQU4xRHU5Zi1QM09VVHU2QUx0QUxhTFdJU3RyZnU1bUVuU0xCeW5lXzRETVdlSmxJcHN6YVQxRzhGZ0ZEZldMdDJLMzJUaGtnU3BycXVHOTJBSGZsUVh2OQ?oc=5"
     }
   ],
   "picos": [
     {
-      "termo": "Lula chega",
-      "razao_aumento": 125.0,
+      "termo": "TRE PE",
+      "razao_aumento": 86.2,
       "gatilho": {
         "rede": "Imprensa",
-        "fonte": "CNN Brasil",
-        "hora": "2026-12-13T21:22:31Z",
-        "titulo": "Lula chega a Miami para Cúpula do G20 e prevê reuniões com rivais de Trump",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZHVZV1VxV21VUkN3UnlPMHRtX2daaUVXeGU4TFlCNm5uelRiczZvaDJuczJEdU9zQlQ1MExEY2MyZzNsTGZSMmtYVTdFeEtueXZDdWhHX3A4ckk1a3dGcm8tZFJROXpQdDdsMHB3NlRLZnhqSjJKaGlvVzJ2anRNSE1vdXhHeVF6ZlVCbzR0ZTZxX1VNNkF6ZGxPSUNMR2RITmN4bHN6bl9tMHZCcjFsWjR5bk5jdkVyd0E?oc=5",
+        "fonte": "CBN Recife",
+        "hora": "2026-12-14T16:20:06Z",
+        "titulo": "TRE-PE aprova contas de campanha de Raquel Lyra e Priscila Krause sem devolução de recursos",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORGU1UFRIU2ZOUWhHcGlRbUFyRVlCOXFJUnB3Y3Y1RmV2REJlNHFrbmlmaks2RkZtSHo5SVBhSHdvMy1yZ1czMW1DVWJlcjJ4MWZ2V3VFbmNITHdrMWk1ci0yaEt3UzJ1dUI0NkoxN1E3V1R3aHFoUEdqd1ZOY2FjbzdJRWliWVNkdVllbElLeS1hbkJLdGREWG5NeXdDSlVMMktqVjR4MEE1aHpvRlJ3Q19ZVko1U3g3eVZDYWQxOERkOGtWV2I3dEU4TnJ6SWhxUGQ0OENmZ2NyNUc2?oc=5",
         "peso": 1.0
       }
     },
     {
-      "termo": "cúpula do G20",
-      "razao_aumento": 125.0,
+      "termo": "Michelle e questiona",
+      "razao_aumento": 62.5,
       "gatilho": {
         "rede": "Imprensa",
-        "fonte": "CNN Brasil",
-        "hora": "2026-12-13T21:22:31Z",
-        "titulo": "Lula chega a Miami para Cúpula do G20 e prevê reuniões com rivais de Trump",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZHVZV1VxV21VUkN3UnlPMHRtX2daaUVXeGU4TFlCNm5uelRiczZvaDJuczJEdU9zQlQ1MExEY2MyZzNsTGZSMmtYVTdFeEtueXZDdWhHX3A4ckk1a3dGcm8tZFJROXpQdDdsMHB3NlRLZnhqSjJKaGlvVzJ2anRNSE1vdXhHeVF6ZlVCbzR0ZTZxX1VNNkF6ZGxPSUNMR2RITmN4bHN6bl9tMHZCcjFsWjR5bk5jdkVyd0E?oc=5",
+        "fonte": "082noticias.com",
+        "hora": "2026-12-14T15:21:44Z",
+        "titulo": "Flávio Bolsonaro rompe diálogo com Michelle e questiona lealdade política da madrasta",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSTYyMkV3SWZwZl9ERDhFUzM2YkJKZlB3TVVNN3J2YlUyajh1OVlka1h5QUQwVnVrV19mSGRwbUtfblFMWmhvU25qNGFFZW5RaXhieXNsOEoxQUlhaTFINFVvTW1CTXlkRFFYcjg3alpZbU1fcDdmZ3JDTXR1aWtsZ00teld2a3QxdEl6a25yTkZKX2c1a096VktEenRBMEFKaUFfWGhLSUdDdjV0UDNqQnI2a2RXX25pN0dF?oc=5",
         "peso": 1.0
       }
     },
     {
-      "termo": "Miami",
-      "razao_aumento": 104.2,
+      "termo": "identidade visual",
+      "razao_aumento": 57.1,
       "gatilho": {
         "rede": "Imprensa",
-        "fonte": "Agência Brasil",
-        "hora": "2026-12-13T14:50:00Z",
-        "titulo": "Presidente Lula viaja para Miami",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNWtERU5kc2V4clQyYnVmVDFpT3MzZ1lkNmYxbGNGaFhqdG1hMG1yVGNXRDdMWXh2X05KY2ZfX1hUQ2RHQ1FycFhJWEFhdnZmZ3F2czRTbV9uREY0QUh5Vkl6amgtcXh6Y1dFTlJPMHRHSTQzZTk1dUdPaVRJclc3am1tSEpvcUlCbHFuVUxMdmlweVpvcDNnaTRn?oc=5",
+        "fonte": "Taís Paranhos",
+        "hora": "2026-12-14T18:49:00Z",
+        "titulo": "Carnaval do Recife 2027 aposta no surrealismo mágico e nos encontros culturais em sua nova identidade visual",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNUU5VkpZOExJS2Y1TGo4cDBfUEd4WTh2RVVmVHR3a2dPbm95LXVBZ1A1LTVpZXdaTldpaTFHV3lLWlctZkhWeGhCWmpYeDlqb1Q5TDJHdFlBWVZHVlloUUNCX1c0YTZqZThyZHd4czNjZDZuN0NLWC1ja1BRSk1qcW9ETXk?oc=5",
         "peso": 1.0
       }
     },
     {
-      "termo": "Tereza",
-      "razao_aumento": 100.0,
+      "termo": "Raoni",
+      "razao_aumento": 44.2,
+      "gatilho": {
+        "rede": "X",
+        "fonte": "Recife",
+        "hora": "2026-12-14T22:40:10Z",
+        "titulo": "Raoni",
+        "url": "https://x.com/search?q=Raoni",
+        "peso": 5.1
+      }
+    },
+    {
+      "termo": "Recife apresenta",
+      "razao_aumento": 42.9,
       "gatilho": {
         "rede": "Imprensa",
-        "fonte": "Times Brasil | CNBC",
-        "hora": "2026-12-13T16:09:00Z",
-        "titulo": "Tereza Cristina defende diálogo com Lula e diz que Flávio Bolsonaro dificilmente liderará oposição à distância",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMGFHQWZ2WDljdmVtVHJyLVJ0dWJtNkJQZlgxSnVSdE9kSk9VNVRxYmVuQU94VnoxajNSc1lwZ3lIRDlBWTl5RWo1NWZyM0FQZ3pQTkNJLUVzVVZ3NTMyMWF2bVNSRXFtMjZvZXBYM0xtU2lTbUNXVUQwamJEZVIxc1hpSEx4UmtHQW9OTm9jZEw1Tm80U0tCVTFJMHItRGVpWnE4SU1SSGhfOHV2TXpyRUdFcXd3ejRRLUxIQ0FLUlRlaXVjVHpXYXN1dUNjTUc0VXU5aW9iMEtVd1habEE?oc=5",
+        "fonte": "TV Guararapes",
+        "hora": "2026-12-14T18:55:00Z",
+        "titulo": "Recife apresenta identidade visual do Carnaval 2027 inspirada no surrealismo mágico",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdFc2dDRQQ0M0Q1Rja211cGVaVkx6QnM1bUZIM3RTa3NmSkdTcThQV2F3SnhOU3ZIa09qai0xSnRTLVVnbTJNc2RmbFJ6UEFOVzdtYWE3Y3JaZ2F3ZVpWdzFtdW1vNV9zSXFHWktRZ096aW5zWWFWU3A0STVmc3FLZnMzTEFzWng4ejdacEU3V01pajI0Z1dHenpwY0NmbTFCUmRlcEVCUlU3Y28xYnhrUUtfNEo0Z19kTTBsZGkwRlEtXzBvTDlMbGhtQjRJNEhoZ2pOS0ZuRWRsQQ?oc=5",
         "peso": 1.0
       }
     },
     {
-      "termo": "Cristina",
-      "razao_aumento": 100.0,
+      "termo": "apresenta identidade",
+      "razao_aumento": 42.9,
       "gatilho": {
         "rede": "Imprensa",
-        "fonte": "Times Brasil | CNBC",
-        "hora": "2026-12-13T16:09:00Z",
-        "titulo": "Tereza Cristina defende diálogo com Lula e diz que Flávio Bolsonaro dificilmente liderará oposição à distância",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMGFHQWZ2WDljdmVtVHJyLVJ0dWJtNkJQZlgxSnVSdE9kSk9VNVRxYmVuQU94VnoxajNSc1lwZ3lIRDlBWTl5RWo1NWZyM0FQZ3pQTkNJLUVzVVZ3NTMyMWF2bVNSRXFtMjZvZXBYM0xtU2lTbUNXVUQwamJEZVIxc1hpSEx4UmtHQW9OTm9jZEw1Tm80U0tCVTFJMHItRGVpWnE4SU1SSGhfOHV2TXpyRUdFcXd3ejRRLUxIQ0FLUlRlaXVjVHpXYXN1dUNjTUc0VXU5aW9iMEtVd1habEE?oc=5",
+        "fonte": "TV Guararapes",
+        "hora": "2026-12-14T18:55:00Z",
+        "titulo": "Recife apresenta identidade visual do Carnaval 2027 inspirada no surrealismo mágico",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdFc2dDRQQ0M0Q1Rja211cGVaVkx6QnM1bUZIM3RTa3NmSkdTcThQV2F3SnhOU3ZIa09qai0xSnRTLVVnbTJNc2RmbFJ6UEFOVzdtYWE3Y3JaZ2F3ZVpWdzFtdW1vNV9zSXFHWktRZ096aW5zWWFWU3A0STVmc3FLZnMzTEFzWng4ejdacEU3V01pajI0Z1dHenpwY0NmbTFCUmRlcEVCUlU3Y28xYnhrUUtfNEo0Z19kTTBsZGkwRlEtXzBvTDlMbGhtQjRJNEhoZ2pOS0ZuRWRsQQ?oc=5",
         "peso": 1.0
       }
     },
     {
-      "termo": "Tereza Cristina",
-      "razao_aumento": 100.0,
+      "termo": "Recife apresenta identidade",
+      "razao_aumento": 42.9,
       "gatilho": {
         "rede": "Imprensa",
-        "fonte": "Times Brasil | CNBC",
-        "hora": "2026-12-13T16:09:00Z",
-        "titulo": "Tereza Cristina defende diálogo com Lula e diz que Flávio Bolsonaro dificilmente liderará oposição à distância",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMGFHQWZ2WDljdmVtVHJyLVJ0dWJtNkJQZlgxSnVSdE9kSk9VNVRxYmVuQU94VnoxajNSc1lwZ3lIRDlBWTl5RWo1NWZyM0FQZ3pQTkNJLUVzVVZ3NTMyMWF2bVNSRXFtMjZvZXBYM0xtU2lTbUNXVUQwamJEZVIxc1hpSEx4UmtHQW9OTm9jZEw1Tm80U0tCVTFJMHItRGVpWnE4SU1SSGhfOHV2TXpyRUdFcXd3ejRRLUxIQ0FLUlRlaXVjVHpXYXN1dUNjTUc0VXU5aW9iMEtVd1habEE?oc=5",
+        "fonte": "TV Guararapes",
+        "hora": "2026-12-14T18:55:00Z",
+        "titulo": "Recife apresenta identidade visual do Carnaval 2027 inspirada no surrealismo mágico",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdFc2dDRQQ0M0Q1Rja211cGVaVkx6QnM1bUZIM3RTa3NmSkdTcThQV2F3SnhOU3ZIa09qai0xSnRTLVVnbTJNc2RmbFJ6UEFOVzdtYWE3Y3JaZ2F3ZVpWdzFtdW1vNV9zSXFHWktRZ096aW5zWWFWU3A0STVmc3FLZnMzTEFzWng4ejdacEU3V01pajI0Z1dHenpwY0NmbTFCUmRlcEVCUlU3Y28xYnhrUUtfNEo0Z19kTTBsZGkwRlEtXzBvTDlMbGhtQjRJNEhoZ2pOS0ZuRWRsQQ?oc=5",
         "peso": 1.0
       }
     },
     {
-      "termo": "Trump",
-      "razao_aumento": 93.8,
+      "termo": "apresenta identidade visual",
+      "razao_aumento": 42.9,
       "gatilho": {
         "rede": "Imprensa",
-        "fonte": "Poder360",
-        "hora": "2026-12-13T21:01:40Z",
-        "titulo": "Aval a embaixador dos EUA pode depender de reunião Lula-Trump no G20",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVk83bTdVcVZhOGpWeWFUQ1RDWFNXLUhOLVVYbmFybUo0X2R6MlpYdEIyOGJXa2ZTWTBrOGlIU3dQX05STUNaWmVnekFpM1QtVWNRSkpuZndBV3VNam01RXRfOGE1M2I5SGVhQ3FMdlJMMUpwcjFPTEdvY0FWalAxTUdsc3BXZnlweTBxa1BDcFhpZVhaRVUzVFdGZ0ZVMEFMMFFNYU5adVlGRXRsQmtSak1wdVZZdHA3?oc=5",
-        "peso": 1.0
-      }
-    },
-    {
-      "termo": "México",
-      "razao_aumento": 90.9,
-      "gatilho": {
-        "rede": "Imprensa",
-        "fonte": "Agência Brasil",
-        "hora": "2026-12-13T14:07:00Z",
-        "titulo": "Lula viaja para o G20 e prevê reuniões com China, México e Canadá",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSHVJeXNLX2F0OGlwcGFVbVJpRVZPYVJleGI4eDV2Uk9IaThibFpIOWFfU2luMG9JMWVFV3lyZlVDWmJQT25xZmFaXy1TVkR5NEVSUVJxVUY1UTM4MFl1SFFKekV4TlFiWElaSGoyaEVOaEpHcW9qSVQtaWdjVGNsbXJGdkJNX1JQOFJ3N0JmWkZRRjZORGgxZ25jSVJtMTg5cGF1czBpeWltZEdXenE3T09ja2k2Q1RFT190Z0tPQl9uODVaUGc?oc=5",
+        "fonte": "TV Guararapes",
+        "hora": "2026-12-14T18:55:00Z",
+        "titulo": "Recife apresenta identidade visual do Carnaval 2027 inspirada no surrealismo mágico",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdFc2dDRQQ0M0Q1Rja211cGVaVkx6QnM1bUZIM3RTa3NmSkdTcThQV2F3SnhOU3ZIa09qai0xSnRTLVVnbTJNc2RmbFJ6UEFOVzdtYWE3Y3JaZ2F3ZVpWdzFtdW1vNV9zSXFHWktRZ096aW5zWWFWU3A0STVmc3FLZnMzTEFzWng4ejdacEU3V01pajI0Z1dHenpwY0NmbTFCUmRlcEVCUlU3Y28xYnhrUUtfNEo0Z19kTTBsZGkwRlEtXzBvTDlMbGhtQjRJNEhoZ2pOS0ZuRWRsQQ?oc=5",
         "peso": 1.0
       }
     }
@@ -327,271 +399,271 @@
     {
       "termo": "Bolsonaro",
       "peso_relativo": 100.0,
-      "fatia_pct": 19.5,
-      "fontes_distintas": 24
+      "fatia_pct": 19.15,
+      "fontes_distintas": 29
     },
     {
       "termo": "Lula",
-      "peso_relativo": 96.8,
-      "fatia_pct": 18.87,
-      "fontes_distintas": 21
+      "peso_relativo": 77.8,
+      "fatia_pct": 14.89,
+      "fontes_distintas": 17
     },
     {
       "termo": "Flávio",
-      "peso_relativo": 77.4,
-      "fatia_pct": 15.09,
-      "fontes_distintas": 21
+      "peso_relativo": 69.4,
+      "fatia_pct": 13.3,
+      "fontes_distintas": 23
     },
     {
       "termo": "Flávio Bolsonaro",
-      "peso_relativo": 48.4,
-      "fatia_pct": 9.43,
-      "fontes_distintas": 14
-    },
-    {
-      "termo": "Michelle",
-      "peso_relativo": 32.3,
-      "fatia_pct": 6.29,
-      "fontes_distintas": 10
-    },
-    {
-      "termo": "Miami",
-      "peso_relativo": 29.0,
-      "fatia_pct": 5.66,
-      "fontes_distintas": 7
-    },
-    {
-      "termo": "Eduardo",
-      "peso_relativo": 25.8,
-      "fatia_pct": 5.03,
-      "fontes_distintas": 7
-    },
-    {
-      "termo": "Lula chega",
-      "peso_relativo": 22.6,
-      "fatia_pct": 4.4,
-      "fontes_distintas": 6
-    },
-    {
-      "termo": "cúpula do G20",
-      "peso_relativo": 22.6,
-      "fatia_pct": 4.4,
-      "fontes_distintas": 6
-    },
-    {
-      "termo": "WhatsApp",
-      "peso_relativo": 22.6,
-      "fatia_pct": 4.4,
-      "fontes_distintas": 2
-    },
-    {
-      "termo": "Michelle rebate",
-      "peso_relativo": 22.6,
-      "fatia_pct": 4.4,
-      "fontes_distintas": 7
-    },
-    {
-      "termo": "Eduardo Bolsonaro",
-      "peso_relativo": 19.4,
-      "fatia_pct": 3.77,
-      "fontes_distintas": 5
-    },
-    {
-      "termo": "Alfredo",
-      "peso_relativo": 18.4,
-      "fatia_pct": 3.58,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "Duda",
-      "peso_relativo": 16.5,
-      "fatia_pct": 3.21,
-      "fontes_distintas": 1
+      "peso_relativo": 61.1,
+      "fatia_pct": 11.7,
+      "fontes_distintas": 21
     },
     {
       "termo": "Raquel",
-      "peso_relativo": 16.1,
-      "fatia_pct": 3.14,
-      "fontes_distintas": 4
+      "peso_relativo": 30.6,
+      "fatia_pct": 5.85,
+      "fontes_distintas": 10
     },
     {
-      "termo": "Trump",
-      "peso_relativo": 16.1,
-      "fatia_pct": 3.14,
-      "fontes_distintas": 5
+      "termo": "Lyra",
+      "peso_relativo": 30.6,
+      "fatia_pct": 5.85,
+      "fontes_distintas": 10
     },
     {
-      "termo": "Jair",
-      "peso_relativo": 16.1,
-      "fatia_pct": 3.14,
-      "fontes_distintas": 5
+      "termo": "Raquel Lyra",
+      "peso_relativo": 30.6,
+      "fatia_pct": 5.85,
+      "fontes_distintas": 10
     },
     {
-      "termo": "rebate críticas",
-      "peso_relativo": 16.1,
-      "fatia_pct": 3.14,
-      "fontes_distintas": 5
+      "termo": "Raoni",
+      "peso_relativo": 28.1,
+      "fatia_pct": 5.37,
+      "fontes_distintas": 6
     },
     {
-      "termo": "Michelle rebate críticas",
-      "peso_relativo": 16.1,
-      "fatia_pct": 3.14,
-      "fontes_distintas": 5
+      "termo": "Marques",
+      "peso_relativo": 25.0,
+      "fatia_pct": 4.79,
+      "fontes_distintas": 9
     },
     {
-      "termo": "críticas de Flávio",
-      "peso_relativo": 16.1,
-      "fatia_pct": 3.14,
-      "fontes_distintas": 5
+      "termo": "Alepe",
+      "peso_relativo": 22.2,
+      "fatia_pct": 4.26,
+      "fontes_distintas": 7
+    },
+    {
+      "termo": "WhatsApp",
+      "peso_relativo": 19.4,
+      "fatia_pct": 3.72,
+      "fontes_distintas": 2
+    },
+    {
+      "termo": "Moraes",
+      "peso_relativo": 19.4,
+      "fatia_pct": 3.72,
+      "fontes_distintas": 6
+    },
+    {
+      "termo": "TRE PE",
+      "peso_relativo": 16.7,
+      "fatia_pct": 3.19,
+      "fontes_distintas": 6
+    },
+    {
+      "termo": "Nunes",
+      "peso_relativo": 16.7,
+      "fatia_pct": 3.19,
+      "fontes_distintas": 6
+    },
+    {
+      "termo": "Nunes Marques",
+      "peso_relativo": 16.7,
+      "fatia_pct": 3.19,
+      "fontes_distintas": 6
     },
     {
       "termo": "PL",
-      "peso_relativo": 16.1,
-      "fatia_pct": 3.14,
+      "peso_relativo": 16.7,
+      "fatia_pct": 3.19,
       "fontes_distintas": 5
     },
     {
-      "termo": "Mark",
-      "peso_relativo": 15.5,
-      "fatia_pct": 3.02,
+      "termo": "Thyere",
+      "peso_relativo": 15.8,
+      "fatia_pct": 3.03,
       "fontes_distintas": 1
     },
     {
-      "termo": "Zuckerberg",
-      "peso_relativo": 15.5,
-      "fatia_pct": 3.02,
+      "termo": "recurso de Bolsonaro",
+      "peso_relativo": 13.9,
+      "fatia_pct": 2.66,
+      "fontes_distintas": 5
+    },
+    {
+      "termo": "Valdemar",
+      "peso_relativo": 13.9,
+      "fatia_pct": 2.66,
+      "fontes_distintas": 5
+    },
+    {
+      "termo": "Carnaval",
+      "peso_relativo": 13.9,
+      "fatia_pct": 2.66,
+      "fontes_distintas": 5
+    },
+    {
+      "termo": "Supla",
+      "peso_relativo": 13.3,
+      "fatia_pct": 2.55,
       "fontes_distintas": 1
     },
     {
-      "termo": "Mark Zuckerberg",
-      "peso_relativo": 15.5,
-      "fatia_pct": 3.02,
+      "termo": "Nobel",
+      "peso_relativo": 12.5,
+      "fatia_pct": 2.39,
       "fontes_distintas": 1
     },
     {
-      "termo": "Josh",
-      "peso_relativo": 14.5,
-      "fatia_pct": 2.83,
+      "termo": "FANS",
+      "peso_relativo": 11.7,
+      "fatia_pct": 2.23,
       "fontes_distintas": 1
     },
     {
-      "termo": "Allen",
-      "peso_relativo": 14.5,
-      "fatia_pct": 2.83,
+      "termo": "FAKE",
+      "peso_relativo": 11.7,
+      "fatia_pct": 2.23,
       "fontes_distintas": 1
     },
     {
-      "termo": "Josh Allen",
-      "peso_relativo": 14.5,
-      "fatia_pct": 2.83,
+      "termo": "FANS ARE",
+      "peso_relativo": 11.7,
+      "fatia_pct": 2.23,
       "fontes_distintas": 1
     },
     {
-      "termo": "Packers",
-      "peso_relativo": 13.5,
-      "fatia_pct": 2.64,
+      "termo": "ARE NOT",
+      "peso_relativo": 11.7,
+      "fatia_pct": 2.23,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "NOT FAKE",
+      "peso_relativo": 11.7,
+      "fatia_pct": 2.23,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "FANS ARE NOT",
+      "peso_relativo": 11.7,
+      "fatia_pct": 2.23,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "ARE NOT FAKE",
+      "peso_relativo": 11.7,
+      "fatia_pct": 2.23,
       "fontes_distintas": 1
     },
     {
       "termo": "PT",
-      "peso_relativo": 12.9,
-      "fatia_pct": 2.52,
+      "peso_relativo": 11.1,
+      "fatia_pct": 2.13,
       "fontes_distintas": 4
     },
     {
-      "termo": "prevê reuniões",
-      "peso_relativo": 12.9,
-      "fatia_pct": 2.52,
+      "termo": "cacique Raoni",
+      "peso_relativo": 11.1,
+      "fatia_pct": 2.13,
       "fontes_distintas": 4
     },
     {
-      "termo": "México",
-      "peso_relativo": 12.9,
-      "fatia_pct": 2.52,
+      "termo": "Michelle",
+      "peso_relativo": 11.1,
+      "fatia_pct": 2.13,
       "fontes_distintas": 4
     },
     {
-      "termo": "Canadá",
-      "peso_relativo": 12.9,
-      "fatia_pct": 2.52,
+      "termo": "Câmara",
+      "peso_relativo": 11.1,
+      "fatia_pct": 2.13,
       "fontes_distintas": 4
     },
     {
-      "termo": "Nunes",
-      "peso_relativo": 12.9,
-      "fatia_pct": 2.52,
+      "termo": "Câmara do Recife",
+      "peso_relativo": 11.1,
+      "fatia_pct": 2.13,
       "fontes_distintas": 4
     },
     {
-      "termo": "Nikolas",
-      "peso_relativo": 12.9,
-      "fatia_pct": 2.52,
-      "fontes_distintas": 3
-    },
-    {
-      "termo": "Tereza",
-      "peso_relativo": 12.9,
-      "fatia_pct": 2.52,
+      "termo": "identidade visual",
+      "peso_relativo": 11.1,
+      "fatia_pct": 2.13,
       "fontes_distintas": 4
     },
     {
-      "termo": "Cristina",
-      "peso_relativo": 12.9,
-      "fatia_pct": 2.52,
-      "fontes_distintas": 4
-    },
-    {
-      "termo": "Tereza Cristina",
-      "peso_relativo": 12.9,
-      "fatia_pct": 2.52,
-      "fontes_distintas": 4
-    },
-    {
-      "termo": "Instagram",
-      "peso_relativo": 12.6,
-      "fatia_pct": 2.45,
+      "termo": "Nescau",
+      "peso_relativo": 10.8,
+      "fatia_pct": 2.07,
       "fontes_distintas": 1
     },
     {
-      "termo": "Bills",
-      "peso_relativo": 10.6,
-      "fatia_pct": 2.08,
+      "termo": "Amazônia",
+      "peso_relativo": 10.0,
+      "fatia_pct": 1.91,
       "fontes_distintas": 1
     },
     {
-      "termo": "Lyra",
-      "peso_relativo": 9.7,
-      "fatia_pct": 1.89,
+      "termo": "Kayapó",
+      "peso_relativo": 9.4,
+      "fatia_pct": 1.81,
+      "fontes_distintas": 2
+    },
+    {
+      "termo": "Jardim",
+      "peso_relativo": 9.2,
+      "fatia_pct": 1.76,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "Catarina",
+      "peso_relativo": 9.2,
+      "fatia_pct": 1.76,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "Jardim Catarina",
+      "peso_relativo": 9.2,
+      "fatia_pct": 1.76,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "Victor",
+      "peso_relativo": 8.3,
+      "fatia_pct": 1.6,
       "fontes_distintas": 3
     },
     {
-      "termo": "Raquel Lyra",
-      "peso_relativo": 9.7,
-      "fatia_pct": 1.89,
+      "termo": "Victor Marques",
+      "peso_relativo": 8.3,
+      "fatia_pct": 1.6,
       "fontes_distintas": 3
     },
     {
-      "termo": "China",
-      "peso_relativo": 9.7,
-      "fatia_pct": 1.89,
+      "termo": "Priscila",
+      "peso_relativo": 8.3,
+      "fatia_pct": 1.6,
       "fontes_distintas": 3
     },
     {
-      "termo": "G20 e prevê",
-      "peso_relativo": 9.7,
-      "fatia_pct": 1.89,
-      "fontes_distintas": 3
-    },
-    {
-      "termo": "reunião do G20",
-      "peso_relativo": 9.7,
-      "fatia_pct": 1.89,
-      "fontes_distintas": 3
-    },
-    {
-      "termo": "governo Lula",
-      "peso_relativo": 9.7,
-      "fatia_pct": 1.89,
+      "termo": "Krause",
+      "peso_relativo": 8.3,
+      "fatia_pct": 1.6,
       "fontes_distintas": 3
     }
   ]
