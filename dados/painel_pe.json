@@ -1,169 +1,175 @@
 {
-  "atualizado_em": "2026-12-20T18:49:29Z",
-  "total_analisado": 115,
+  "atualizado_em": "2026-12-20T22:19:24Z",
+  "total_analisado": 110,
   "x_recife": [
     {
-      "termo": "Arsenal",
+      "termo": "#JUSTICEFORJIMIN",
       "posicao": 1,
       "variacao": "=",
       "direcao": "igual",
+      "url": "https://x.com/search?q=%23JUSTICEFORJIMIN",
+      "ruido": false
+    },
+    {
+      "termo": "#RESPECTJIMIN",
+      "posicao": 2,
+      "variacao": "=",
+      "direcao": "igual",
+      "url": "https://x.com/search?q=%23RESPECTJIMIN",
+      "ruido": false
+    },
+    {
+      "termo": "#FREEJIMINFROMHYBE",
+      "posicao": 3,
+      "variacao": "=",
+      "direcao": "igual",
+      "url": "https://x.com/search?q=%23FREEJIMINFROMHYBE",
+      "ruido": false
+    },
+    {
+      "termo": "#AcerteOuCaia",
+      "posicao": 4,
+      "variacao": "=",
+      "direcao": "igual",
+      "url": "https://x.com/search?q=%23AcerteOuCaia",
+      "ruido": false
+    },
+    {
+      "termo": "#WELOVEJIMIN",
+      "posicao": 5,
+      "variacao": "+1",
+      "direcao": "sobe",
+      "url": "https://x.com/search?q=%23WELOVEJIMIN",
+      "ruido": false
+    },
+    {
+      "termo": "Steelers",
+      "posicao": 6,
+      "variacao": "NOVO",
+      "direcao": "novo",
+      "url": "https://x.com/search?q=Steelers",
+      "ruido": false
+    },
+    {
+      "termo": "Arsenal",
+      "posicao": 7,
+      "variacao": "-2",
+      "direcao": "cai",
       "url": "https://x.com/search?q=Arsenal",
       "ruido": false
     },
     {
-      "termo": "Bruno Fernandes",
-      "posicao": 2,
-      "variacao": "+5",
+      "termo": "Courtois",
+      "posicao": 8,
+      "variacao": "+2",
       "direcao": "sobe",
-      "url": "https://x.com/search?q=Bruno%20Fernandes",
+      "url": "https://x.com/search?q=Courtois",
+      "ruido": false
+    },
+    {
+      "termo": "Ravens",
+      "posicao": 9,
+      "variacao": "NOVO",
+      "direcao": "novo",
+      "url": "https://x.com/search?q=Ravens",
+      "ruido": false
+    },
+    {
+      "termo": "Bengals",
+      "posicao": 10,
+      "variacao": "-2",
+      "direcao": "cai",
+      "url": "https://x.com/search?q=Bengals",
+      "ruido": false
+    },
+    {
+      "termo": "Giants",
+      "posicao": 11,
+      "variacao": "+4",
+      "direcao": "sobe",
+      "url": "https://x.com/search?q=Giants",
+      "ruido": false
+    },
+    {
+      "termo": "Diomande",
+      "posicao": 12,
+      "variacao": "NOVO",
+      "direcao": "novo",
+      "url": "https://x.com/search?q=Diomande",
+      "ruido": false
+    },
+    {
+      "termo": "Mbappe",
+      "posicao": 13,
+      "variacao": "NOVO",
+      "direcao": "novo",
+      "url": "https://x.com/search?q=Mbappe",
       "ruido": false
     },
     {
       "termo": "Manchester United",
-      "posicao": 3,
-      "variacao": "=",
-      "direcao": "igual",
+      "posicao": 14,
+      "variacao": "-7",
+      "direcao": "cai",
       "url": "https://x.com/search?q=Manchester%20United",
       "ruido": false
     },
     {
-      "termo": "#ExercitoDoLulaAoVivo",
-      "posicao": 4,
-      "variacao": "-2",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=%23ExercitoDoLulaAoVivo",
-      "ruido": false
-    },
-    {
-      "termo": "#PremierLeagueNaESPN",
-      "posicao": 5,
-      "variacao": "+1",
-      "direcao": "sobe",
-      "url": "https://x.com/search?q=%23PremierLeagueNaESPN",
-      "ruido": false
-    },
-    {
-      "termo": "Maguire",
-      "posicao": 6,
-      "variacao": "-2",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=Maguire",
-      "ruido": false
-    },
-    {
-      "termo": "Rashford",
-      "posicao": 7,
-      "variacao": "+7",
-      "direcao": "sobe",
-      "url": "https://x.com/search?q=Rashford",
-      "ruido": false
-    },
-    {
-      "termo": "Tzolis",
-      "posicao": 8,
+      "termo": "Panthers",
+      "posicao": 15,
       "variacao": "-3",
       "direcao": "cai",
-      "url": "https://x.com/search?q=Tzolis",
+      "url": "https://x.com/search?q=Panthers",
       "ruido": false
     },
     {
-      "termo": "#PrepareDoNotDelay",
-      "posicao": 9,
-      "variacao": "=",
-      "direcao": "igual",
-      "url": "https://x.com/search?q=%23PrepareDoNotDelay",
-      "ruido": false
-    },
-    {
-      "termo": "Konsa",
-      "posicao": 10,
-      "variacao": "NOVO",
-      "direcao": "novo",
-      "url": "https://x.com/search?q=Konsa",
-      "ruido": false
-    },
-    {
-      "termo": "Bruno Guimarães",
-      "posicao": 11,
-      "variacao": "+10",
-      "direcao": "sobe",
-      "url": "https://x.com/search?q=Bruno%20Guimar%C3%A3es",
-      "ruido": false
-    },
-    {
-      "termo": "Arteta",
-      "posicao": 12,
-      "variacao": "NOVO",
-      "direcao": "novo",
-      "url": "https://x.com/search?q=Arteta",
-      "ruido": false
-    },
-    {
-      "termo": "Ben White",
-      "posicao": 13,
-      "variacao": "NOVO",
-      "direcao": "novo",
-      "url": "https://x.com/search?q=Ben%20White",
-      "ruido": false
-    },
-    {
-      "termo": "Dalot",
-      "posicao": 14,
-      "variacao": "-2",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=Dalot",
-      "ruido": false
-    },
-    {
-      "termo": "#btsbestband",
-      "posicao": 15,
-      "variacao": "NOVO",
-      "direcao": "novo",
-      "url": "https://x.com/search?q=%23btsbestband",
-      "ruido": false
-    },
-    {
-      "termo": "Gabriel Magalhães",
+      "termo": "Xuxa",
       "posicao": 16,
-      "variacao": "+3",
+      "variacao": "+14",
       "direcao": "sobe",
-      "url": "https://x.com/search?q=Gabriel%20Magalh%C3%A3es",
+      "url": "https://x.com/search?q=Xuxa",
       "ruido": false
     },
     {
-      "termo": "#RenovaComAmuzu",
+      "termo": "Ed Motta",
       "posicao": 17,
-      "variacao": "-7",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=%23RenovaComAmuzu",
-      "ruido": false
-    },
-    {
-      "termo": "Ney Matogrosso",
-      "posicao": 18,
-      "variacao": "-2",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=Ney%20Matogrosso",
-      "ruido": false
-    },
-    {
-      "termo": "Madueke",
-      "posicao": 19,
-      "variacao": "-11",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=Madueke",
-      "ruido": false
-    },
-    {
-      "termo": "Pochettino",
-      "posicao": 20,
-      "variacao": "+6",
+      "variacao": "+16",
       "direcao": "sobe",
-      "url": "https://x.com/search?q=Pochettino",
+      "url": "https://x.com/search?q=Ed%20Motta",
+      "ruido": false
+    },
+    {
+      "termo": "Bruno Fernandes",
+      "posicao": 18,
+      "variacao": "-9",
+      "direcao": "cai",
+      "url": "https://x.com/search?q=Bruno%20Fernandes",
+      "ruido": false
+    },
+    {
+      "termo": "Bryce Young",
+      "posicao": 19,
+      "variacao": "-8",
+      "direcao": "cai",
+      "url": "https://x.com/search?q=Bryce%20Young",
+      "ruido": false
+    },
+    {
+      "termo": "Ferroviária",
+      "posicao": 20,
+      "variacao": "-1",
+      "direcao": "cai",
+      "url": "https://x.com/search?q=Ferrovi%C3%A1ria",
       "ruido": false
     }
   ],
   "google_trends": [
+    {
+      "termo": "previsão do tempo campos dos goytacazes",
+      "volume": "▲ 100+",
+      "manchete": "Previsão do tempo hoje para Carapebus (RJ): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
+      "url": "https://g1.globo.com/rj/norte-fluminense/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-carapebus-rj-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml"
+    },
     {
       "termo": "Pernambuco",
       "volume": "Últimas 12h",
@@ -179,20 +185,20 @@
     {
       "termo": "Pernambuco",
       "volume": "Últimas 12h",
-      "manchete": "Jornal Primeira Página: Condenado por tentativa de homicídio em Pernambuco é localizado em Palmas após oito dias de investigação",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMTNRMVVFeV9UXzRqODlLMzBpZ2pDTHlTS09qb3dqNFY3Y0ZjbjhvVm1YWW1tUGVlR1g0WlNEZVJHUEhMSkNobzdBdmsxb19xVkJ1TDZudUZKN3paZ18tTGRfdXJqT2RBNnNCcnR1WGc4VjY3a0NPa3Q1bWVhLXc2ZGpLcUZEZEo5TkRtbnBKWXVBRlNHcXFnUEFZY2xLbXNEd1BtbDI4c2QxSHA5OGk0U3dqRmlUR2NMNEo0S0drVVE2cUx3Z09nSzg0UWJDaU02cXlzbGZGVdIB3AFBVV95cUxOUzFLTzRMZmRJZ3hQc1Y5NFlOWlZSbFZqQmstQWNrMTR4UDgwTUduajRWYzB4T3hydUJ3YUdRbjY2WEdwcThKLS1FRmM1ZXF3cmhENzlUa0JhX1BuNVNfMU1xMTZKUnU5UTJoU083WUxKdWRRMWVoN0hPV1ZtekhpTGhoR1RYVnFGNHBaSVlLSEpMdTdpaUJGeE5OdG1VSENHTjlhUnRzQXZvcjJpeWpEd2Nlc1VkSkhIYmtHbV82MHJGTnhNYzUxNmp5OExnejVGYVZEVUlXdU1RRDZu?oc=5"
-    },
-    {
-      "termo": "Pernambuco",
-      "volume": "Últimas 12h",
       "manchete": "A Crítica de Campo Grande: Trecho da Rua Pernambuco, no centro de Campo Grande, fica interditado por oito horas nesta segunda",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNclA1MXNOVkRMdnI3UUJaa0kySUlacmJpcGtkRjhDTWFnV3dSbGRhS1RfcEJZVlFLV2JOMVlxYW9sZjBPRTAzQzl3S1I4TWY1VEhFYWdES2VFREdXZkdxb3l1cjFnLXp6M3VCMXEyQy1GM0Nkem5wTnktcnJWSG1menY0ZE1rX2I2RHlXR0pLaWVJUGVidURpQVNQdmRlVk1qWTJaN2J6SGhpckFuNVl2Qg?oc=5"
     },
     {
       "termo": "Pernambuco",
       "volume": "Últimas 12h",
-      "manchete": "Edenevaldo Alves: Verão começa nesta segunda (21) e Pernambuco tem previsão de temperaturas mais de 2 °C acima da média sob influência do El Niño",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOYXNXREZkWGZiOGlkM05XSzhNRFo1c1RaT0xZdDJ0a0pWQkpGdy1RU1B3Wk1DdTZ5WXRtOUQzZG1XVV9RT1BTOHZrV1NuN3pVckJCSHo1eWFoNUpPaFNfY1ZtTzFNUVFoUmZkSnQwbEZPNEJYcW9CRC0wM0FzUUJyNVVvWVo3UTdQOXp1anJzay16QlBLaUYwSVBqR1pDZ0xsUVFMc3NaeVg4YU9JZVdyb2FVNHVPLS1yaGp3Q0lvbDdZSUJjQktuSnJfS2MxY05JY2k4QzJlTjdETEhTTE1QTno2UkNpeGVtN2RsRQ?oc=5"
+      "manchete": "Jornal Primeira Página: Condenado por tentativa de homicídio em Pernambuco é localizado em Palmas após oito dias de investigação",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMTNRMVVFeV9UXzRqODlLMzBpZ2pDTHlTS09qb3dqNFY3Y0ZjbjhvVm1YWW1tUGVlR1g0WlNEZVJHUEhMSkNobzdBdmsxb19xVkJ1TDZudUZKN3paZ18tTGRfdXJqT2RBNnNCcnR1WGc4VjY3a0NPa3Q1bWVhLXc2ZGpLcUZEZEo5TkRtbnBKWXVBRlNHcXFnUEFZY2xLbXNEd1BtbDI4c2QxSHA5OGk0U3dqRmlUR2NMNEo0S0drVVE2cUx3Z09nSzg0UWJDaU02cXlzbGZGVdIB3AFBVV95cUxOUzFLTzRMZmRJZ3hQc1Y5NFlOWlZSbFZqQmstQWNrMTR4UDgwTUduajRWYzB4T3hydUJ3YUdRbjY2WEdwcThKLS1FRmM1ZXF3cmhENzlUa0JhX1BuNVNfMU1xMTZKUnU5UTJoU083WUxKdWRRMWVoN0hPV1ZtekhpTGhoR1RYVnFGNHBaSVlLSEpMdTdpaUJGeE5OdG1VSENHTjlhUnRzQXZvcjJpeWpEd2Nlc1VkSkhIYmtHbV82MHJGTnhNYzUxNmp5OExnejVGYVZEVUlXdU1RRDZu?oc=5"
+    },
+    {
+      "termo": "Pernambuco",
+      "volume": "Últimas 12h",
+      "manchete": "Folha PE: Deputado estadual de Pernambuco será submetido a júri popular por acusação de homicídio na Paraíba",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcnZYX3EyREFSNExPbW5WbXNqX256TGllaGNHZGFMS0VPWGZEN0xxRTFyM0hScHh4MjNSUXNtaWcxRXhoOEkwX2RlSkhJTFplWjJCdmdZMUpDZjZZN2ZVTHl1dURGWEhrUnI3WEZPNGs0RzVrLU5TMnJfNnlac3Z6STJ1TU8wVkxqMkx6SXQ4SUY5d1BfazlJR1hYcnZRckFib05Vd2U2Zzh1OVF6SkR2T1pteXNjNnNxVnNfOUpGd1R0VXFrRnJ1UGdLd3NEblBNMmtYbXVQcEhRLUt6ckdkb2pJMVM0OVU3SkVz?oc=5"
     },
     {
       "termo": "Recife",
@@ -209,8 +215,8 @@
     {
       "termo": "Recife",
       "volume": "Últimas 12h",
-      "manchete": "Clima ao vivo: Clima ao Vivo em Recife | Câmera do tempo - veja agora - Clima ao Vivo",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5QVk01b05lbHMxdzJqT0hsWHN4emlLZzVuX0QwbmIta1FHVWRMQUx1N3RLUE5lQm91bEpBYWNuYnRvR294Uk9UbVdjNzVVMHZUSXlnZHBMdVh4MjkyT2x1Ty10YWdwVXpqXzlOeHVDdVl1alM5VFRRWTNxX1I?oc=5"
+      "manchete": "Márcio Didier: Prefeitura do Recife entrega obra de pavimentação e drenagem na Várzea",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE93T3prSVhwNXVuRktWazZ0MUQtd2o0ZVYzOVQzMWo3ZE5qS3ZiWW5RRlF6cklCdF82TnNGYUpzTk9oQlN6THhGckk1cGFoZmN0NmtCLUF1SERsMy1IcmFOckVLcUo5cDZfRnN3dXVaX2huRmhQQXc?oc=5"
     },
     {
       "termo": "Recife",
@@ -219,10 +225,16 @@
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTmg2c3RHenBJWUltS2JkeTBBLV9ZRUlZck5oQ1d5VmNOcHpsUHRIN3BIa0JWNlpmNnhkUEdtMlpqelF6d21YVEF6TFlBTDQ3dFJIZVhkV3lSXzZ0RThpWTlHbUFVMTE2ZU1DVTg3M1VMOVRTOF9vS0o4b01wM0dqQWxKTV94V2ZkY1ZQVUlYY2ZmQ3NrYm9xWmNmd29JT2J0aTZnVzJVYw?oc=5"
     },
     {
+      "termo": "Recife",
+      "volume": "Últimas 12h",
+      "manchete": "Blog do Magno: Prefeito vistoria palco no Pina e convida para ‘Virada Recife 2027’",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUnJvMnpLT19hZmVSbTRLWm1mRFhQLUtFUzhFSW9CVFN6c013TkRSTjBIR2xKQWFLN2VyblFTMV9yam9fR2xPejllUzVwM3V5QU43TlkwTk5JUFI3anBvM0JXN3NNZm8wWE50ZldmQVpxdWpVRW1aZE1DazlPZ1p5c0lZdDFGSjFPVFhTLXZHRHZURTFNNFVtYg?oc=5"
+    },
+    {
       "termo": "Região Metropolitana do Recife",
       "volume": "Últimas 12h",
       "manchete": "Diario de Pernambuco: Bebê nasce em via pública e recebe primeiros socorros de bombeiros em Olinda, no Grande Recife",
-      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPdFB0Q1M2b1VhTHVqMk5LNVlEYnRsUlJaMnRJdDBVNVFUeFQ0UFk0V1RZbjlubGVkd2MzV1piTTVWd3VPdndWWTcyZXFUUHAyNjNrVzdrTzhmMzlGSUNtdXc2YlVlOGhoU282QmJBM1hXeXZ3NkRZYkNKdDhnRVQ4c0NyTVU1TU1jOTgyblh2Mjl2RnJlRVc3aVFIaHFYempDNnZVQi1Hd1dnMG5Nek9paXpLUWtBWnpIQkRNTGN2dDZSUG9DajFNN3ZKMGtlajZkMWJFOGkzWFBjQS1KMWZ5ZWtIVVFWazYxY05EaWVoVnF1c0Mtb25yY0pJcllvUzZnb0R3YWROUGtpalV6cnNhYlk0Yw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOMGRUY1hkVjVMV3RtN3phOUduNU9KS3Z1c0dmak41SThVenBHMTUxMl90NkJLeUtLaG1SdTVRZUZWaFMtMzlKNEJUVWRtak0ycUQzSjBMbEhndjJKMVl4bW9CRWpUZF95aE9icUtXRFppLUwtVFU3cW53MXQtNFBMZWdlT2FJc2pGTFRJak9kZnVuV196RXptUFNIWS16d0RYY1dxNVNROFB0eTFnNFN6VzNHWkEyOEVjOVMxbGZSSWpZeEViakQ3eGZkVUxBbjhqd1h3dGVVWERKX21TU0JlbjI5MnJVbWFuZTNlaVNvcGZJbW5tNzlGSS1MVkFLRFZiX3pxTXg3WFdiem1wMnc?oc=5"
     },
     {
       "termo": "Região Metropolitana do Recife",
@@ -235,6 +247,18 @@
       "volume": "Últimas 12h",
       "manchete": "FalaPE: FMO-Português conquista os títulos masculino e feminino da Liga Nacional de Handebol",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxON0FRRTZuSjlxcUVRdEFURHNsMEFhUlR6dWF6TzJhMzV4dE1KSW5LUzV1ZVdwSU1pakRBMFVtMGd2VFZkcGdLV1A0YlAzWE93VDlNR0VQSGR6SDZZN1JkZmMzRXUyTkh6a29ScG1JQnFBVDQ3OUhEeFhDdS1qa2lOalFZZlh3V09JQ19yOUJpMjQyeEg3c2pucHBCcXkyZTBMRzctV1lpMA?oc=5"
+    },
+    {
+      "termo": "Região Metropolitana do Recife",
+      "volume": "Últimas 12h",
+      "manchete": "Nill Junior: PRF recupera carro furtado há sete anos e detém motorista no Recife",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUzJZUHhVNFZ1amhVWDRHbzhweXh1WVp1b3NWRUlnWGFHOTRhaFdsd2prNDBLNkhfdXJLMmxSNlZNSzNtQjNqbDlxYlRpci1GTm8xc1ZyRjBIaXlieS14NUxac2NYbzNqdzJmLVdnWGZhVkF6TDd3R2trSEhaOEMxY1BRa0Y2M1FXZ2dpMk16cm1TaE53djF6Z0VR?oc=5"
+    },
+    {
+      "termo": "Região Metropolitana do Recife",
+      "volume": "Últimas 12h",
+      "manchete": "Pernambuco Notícias: Motorista morre e duas pessoas ficam feridas em acidente na BR-101, no Cabo de Santo Agostinho",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRWdfM3pMWmJQWm16WFRBdFpZSkJIRUhHaS1rQW4xM2d3QjZuWi02TkFaQjRWUzJzcGwtR1pLQzJ5UTdXTEJka05lcGkweWVoR3hqQ0tfd0hPektzS2ZFXzk2d190V25RbnA0VW0wRkh6Q1BJSGxMMEZwSS03ZlRQYnQ1RTdVbG1jZ0MwN2xmbHJoeTlpYXM5a2xFcHBSbUlyUHJMM0xVakxpU0lPMF9jSmNqaVpENXpsOTEzZEJGMENtSHR0akh3?oc=5"
     },
     {
       "termo": "Alepe",
@@ -257,44 +281,20 @@
     {
       "termo": "Governo de Pernambuco",
       "volume": "Últimas 12h",
-      "manchete": "Blog Edmar Lyra: Governo aceita prorrogar período de testes da reforma tributária até 1º de março, diz Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbGRoVnZUTUJYNzhsank2Umx3aEZBRmYzWXhfcnZ1aDYxbnpQQzk4V3gySVBJQTR0U3lQTzcwa1R0M0ZfcWZuejVCWjAzQ045aGcxeG5jYTlFVDB4YlZuYmlEc1BaY1UyZHpOSVNWbGFwVkJpQm93eWF4d21JU0g4dXBLSmprZXlHMC1lLUw2cTU2SWxaa0tNc1BoZDZoR3VIQ2ctNTdNOHVZTjNBWTZVMHdvVjZvMFVPeUl3TWtid2NOTkIw?oc=5"
+      "manchete": "Blog Edmar Lyra: Simão Durando prestigia diplomação de Fernando Filho e Antonio Coelho e ressalta parceria para Petrolina",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNDNfclVrQ2VXdks3VDU1QUJYb28xWkY4cjI1SlRLUThEYVhhTWtQQW96NHFsdTFLc0puSnp0cFhPSGh6a2RZaGdCdEdNTFF6b1dQbUg0cFRzWkRBYjZQNEtRdlFIbXZ6Z2xUNmxnckpqVXB6bHM3emRqdkhFajNuaHlkUkxOWTRCSzluV1Ftb1d3Yi1uNmM3NmRRa3VGU0h0UWtjU0o5NmtsUk5YSDRwWjFudW9TVVAyUUZVUGlEYmtVbnJEa2t2QTEyYw?oc=5"
     },
     {
       "termo": "Governo de Pernambuco",
       "volume": "Últimas 12h",
-      "manchete": "Blog do Alberes Xavier: Bom Jardim inicia obras de complexo de R$ 16 milhões em Umari",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNN195TmVPOXF0Sm1UVFA5SnQ2Z3diNl94ckpJVE1oQTBJY0ZLdVF4aVp1TWo4bnR5d1V0WW5iUmxtdlV1YWczUHYtQm5iSlRYX1BRQXpEbWNCRjNld0c5bTk1dVdrekpsRTMtYTBydHB6cGdndkRjQXdBVFBINzItRXlOcTY5UndvOUZSaWVtdGtlZ2RWcERkdlhKYVdnb0dFMDY5THZEUnNtMy01TEpVbw?oc=5"
+      "manchete": "Blog do Bruno Muniz: Pernambuco reúne mais de 1,3 mil vagas em concursos e seleções com salários de até R$ 8,5 mil",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOU0VMY2hQVXUxMEN2eldPZHZLLTFqWWM0alRpYy02OTlLNF9PeEt2UmVtTElqQUxncFowMVZubW51Zi1TdXRHdmd2Q1RVT1VMOGxmcy0xRGRCWW4wXzZnMnRBX1Y0REVzd3EzSUVLdUE1b2dFYk9IbHdvREU1RzBkZ1pGWkdmZ2RKcGR1QWlsbw?oc=5"
     }
   ],
   "picos": [
     {
-      "termo": "Bolsonaro e prefeito",
-      "razao_aumento": 76.9,
-      "gatilho": {
-        "rede": "Imprensa",
-        "fonte": "Vero Notícias",
-        "hora": "2026-12-20T10:30:02Z",
-        "titulo": "TSE admite ação contra Flávio Bolsonaro e prefeito de Salvador por redução de ônibus",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcnp3NVBkU19vb0JlWXNzQkxYUi05akJqZVBXUWo1aHdDV0piWVMtQndjRzBNbTgyUHB0YWFMdG15OWJ2Vjk2VVZsREFZTkowa3E5RUJieHZGUFpaTnNkZFlhaERIRlNaU3hycFZscDhyYTd4TzFOWmt6Z2tMTkI5UFUxU3loalo1bFNjZTFFc3ptUGdyUjM3MzRkRndqb3JSaVdlenVEeHpnS1I1U21QLVlFNmlxbUxDOURR?oc=5",
-        "peso": 1.0
-      }
-    },
-    {
-      "termo": "Reis",
-      "razao_aumento": 76.9,
-      "gatilho": {
-        "rede": "Imprensa",
-        "fonte": "Acesse Política",
-        "hora": "2026-12-20T09:57:43Z",
-        "titulo": "TSE admite ação contra Bruno Reis e Flávio Bolsonaro por redução de ônibus em Salvador no 2º turno",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcUh2R3RRVmczcVM1bjd0aWNJUDVKZVlVa1FjanNjNGlSY2xlQ29YZTNyYVF4eUlXSkRHR3dkRTRyejZqRWQ3OWdPUEpQaGNOdzRqVWs2SXdPVXFnOVlwZnBkTHVwNWFSVTZ0QVBiSTZYRnFORXJUZU5tNkNUUDZDMnJFcTJlV0w3Q0dpWkx1UGxhX19EcDdEMTZXRzZPQnlBaDU2clFzN0VIeGtfMHRMRllwWlF1T0RBVmJXOUJBb29DdFM0ZF85aGlBUjN3OTlRajg2clUycDdHR3M?oc=5",
-        "peso": 1.0
-      }
-    },
-    {
       "termo": "Salvador por redução",
-      "razao_aumento": 76.9,
+      "razao_aumento": 71.6,
       "gatilho": {
         "rede": "Imprensa",
         "fonte": "Vero Notícias",
@@ -305,44 +305,44 @@
       }
     },
     {
-      "termo": "Bruno Reis",
-      "razao_aumento": 76.9,
+      "termo": "Marco",
+      "razao_aumento": 52.6,
       "gatilho": {
         "rede": "Imprensa",
-        "fonte": "Acesse Política",
-        "hora": "2026-12-20T09:57:43Z",
-        "titulo": "TSE admite ação contra Bruno Reis e Flávio Bolsonaro por redução de ônibus em Salvador no 2º turno",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcUh2R3RRVmczcVM1bjd0aWNJUDVKZVlVa1FjanNjNGlSY2xlQ29YZTNyYVF4eUlXSkRHR3dkRTRyejZqRWQ3OWdPUEpQaGNOdzRqVWs2SXdPVXFnOVlwZnBkTHVwNWFSVTZ0QVBiSTZYRnFORXJUZU5tNkNUUDZDMnJFcTJlV0w3Q0dpWkx1UGxhX19EcDdEMTZXRzZPQnlBaDU2clFzN0VIeGtfMHRMRllwWlF1T0RBVmJXOUJBb29DdFM0ZF85aGlBUjN3OTlRajg2clUycDdHR3M?oc=5",
+        "fonte": "Tribuna do Sertão",
+        "hora": "2026-12-20T14:08:00Z",
+        "titulo": "Baile do Menino Deus terá três noites gratuitas no Marco Zero do Recife",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMlVpbEFCMjktQjd4bmREdWtQekpmbjlfM2ZWTjRJWS0zdzBpODVRb1ZEVkRJTXZ3anphbi1Vekx6N1hZMElaNVg3bjg5dVZsNnlhVXRZZVNvUDIxTGlMM1BNVnJVdHA4UmJqSVVNMHdxUGg4amZ4alJ1el84TUVOQ2tyWDAyZGRyU3dtVUtndVp0bmFoa2VXNTNOYmtVX3FmVGdwdng5eExna2pLZVp2dVZEdjFweE05cW1pU29tb1lPdHFBQldBR2VnZ1R0ZkhtaHZn?oc=5",
         "peso": 1.0
       }
     },
     {
-      "termo": "Reis e Flávio",
-      "razao_aumento": 76.9,
+      "termo": "Zero",
+      "razao_aumento": 52.6,
       "gatilho": {
         "rede": "Imprensa",
-        "fonte": "Acesse Política",
-        "hora": "2026-12-20T09:57:43Z",
-        "titulo": "TSE admite ação contra Bruno Reis e Flávio Bolsonaro por redução de ônibus em Salvador no 2º turno",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcUh2R3RRVmczcVM1bjd0aWNJUDVKZVlVa1FjanNjNGlSY2xlQ29YZTNyYVF4eUlXSkRHR3dkRTRyejZqRWQ3OWdPUEpQaGNOdzRqVWs2SXdPVXFnOVlwZnBkTHVwNWFSVTZ0QVBiSTZYRnFORXJUZU5tNkNUUDZDMnJFcTJlV0w3Q0dpWkx1UGxhX19EcDdEMTZXRzZPQnlBaDU2clFzN0VIeGtfMHRMRllwWlF1T0RBVmJXOUJBb29DdFM0ZF85aGlBUjN3OTlRajg2clUycDdHR3M?oc=5",
+        "fonte": "Tribuna do Sertão",
+        "hora": "2026-12-20T14:08:00Z",
+        "titulo": "Baile do Menino Deus terá três noites gratuitas no Marco Zero do Recife",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMlVpbEFCMjktQjd4bmREdWtQekpmbjlfM2ZWTjRJWS0zdzBpODVRb1ZEVkRJTXZ3anphbi1Vekx6N1hZMElaNVg3bjg5dVZsNnlhVXRZZVNvUDIxTGlMM1BNVnJVdHA4UmJqSVVNMHdxUGg4amZ4alJ1el84TUVOQ2tyWDAyZGRyU3dtVUtndVp0bmFoa2VXNTNOYmtVX3FmVGdwdng5eExna2pLZVp2dVZEdjFweE05cW1pU29tb1lPdHFBQldBR2VnZ1R0ZkhtaHZn?oc=5",
         "peso": 1.0
       }
     },
     {
-      "termo": "ação contra Flávio",
-      "razao_aumento": 76.3,
+      "termo": "Marco Zero",
+      "razao_aumento": 52.6,
       "gatilho": {
         "rede": "Imprensa",
-        "fonte": "TV Sim Brasil",
-        "hora": "2026-12-20T03:04:36Z",
-        "titulo": "TSE admite ação contra Flávio Bolsonaro por ônibus em Salvador",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVXR4Q3B4VlN0Mk5JQlltNFJydnFHeHFvcVRmci1qcWs2V2lmRllsT1NMY0ZBbTdGTDNPeTJ4N0NEVmRUZGFmcWlvd2JyQXVfWkNuaHVIaTJraWM3ZmNya1RsUVBNVEUzUzBZakh0R3RINGtEMmxRQnhGVVNLZW4xaUI5WmN0aFVxWE15Q3EwZXRfNHIxa2J5RFNIaHF3YVFBb3ZsVWM2QTA2RVU4NlhiTnM0Z01mNlF6dkV6bQ?oc=5",
+        "fonte": "Tribuna do Sertão",
+        "hora": "2026-12-20T14:08:00Z",
+        "titulo": "Baile do Menino Deus terá três noites gratuitas no Marco Zero do Recife",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMlVpbEFCMjktQjd4bmREdWtQekpmbjlfM2ZWTjRJWS0zdzBpODVRb1ZEVkRJTXZ3anphbi1Vekx6N1hZMElaNVg3bjg5dVZsNnlhVXRZZVNvUDIxTGlMM1BNVnJVdHA4UmJqSVVNMHdxUGg4amZ4alJ1el84TUVOQ2tyWDAyZGRyU3dtVUtndVp0bmFoa2VXNTNOYmtVX3FmVGdwdng5eExna2pLZVp2dVZEdjFweE05cW1pU29tb1lPdHFBQldBR2VnZ1R0ZkhtaHZn?oc=5",
         "peso": 1.0
       }
     },
     {
-      "termo": "Dweck",
-      "razao_aumento": 64.5,
+      "termo": "Faleiro no Itamaraty",
+      "razao_aumento": 52.6,
       "gatilho": {
         "rede": "Imprensa",
         "fonte": "G1",
@@ -353,14 +353,38 @@
       }
     },
     {
-      "termo": "Margareth",
-      "razao_aumento": 64.5,
+      "termo": "Baile",
+      "razao_aumento": 52.6,
       "gatilho": {
         "rede": "Imprensa",
-        "fonte": "G1",
-        "hora": "2026-12-20T15:19:24Z",
-        "titulo": "Lula confirma Esther Dweck na Gestão, Luiz Marinho no Trabalho, Margareth Menezes na Cultura e Audo Faleiro no Itamaraty",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYmNDX21DN3pYWHdHZ2xISnVSRVNzbjhueHF6ZUg3Zk1jNEtMbzY5S1FiTFJWMDBmdVdMOUpZcUJUVmtIOUc3LWlIeVBJd3NkdFJBdlhUczdVbVhOcmF2S1BqU0VFTkhJSEZTeUttTzhtYWZjTldHQXM1eTd2VUlEbDVHOVV2NVh4ajc3SFhOMzYwSjhBb2RvNDNhWUo4RHUwQjNOWkVsVDEta3FpSTRNOVpaZC02V1EtN3fSAcgBQVVfeXFMT0huWEdXOHJHOEdvWGhaQTgwbUp0bXNpNW9TaHExNUJsUjFOaVZqcWVsN2ZIc2J1d3AwNlNKM2pEMzFHSUZzUXFHRHZUb0JUMDJmRVRPWFdyYmxGWlhVdkx1V2lvRTB4U25tUXhnRHJKSThhRDNETmJfVTVMWERyTnRZaFdYdk1mSE1aOVd3Rml3Ul9BU0Jaa0lOZnJtME1YSVVPUmlOYkJxWE1BT3owb285UFNqQlJvdGVSOG12ZHhDakJDNDZ3QlQ?oc=5",
+        "fonte": "Tribuna do Sertão",
+        "hora": "2026-12-20T14:08:00Z",
+        "titulo": "Baile do Menino Deus terá três noites gratuitas no Marco Zero do Recife",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMlVpbEFCMjktQjd4bmREdWtQekpmbjlfM2ZWTjRJWS0zdzBpODVRb1ZEVkRJTXZ3anphbi1Vekx6N1hZMElaNVg3bjg5dVZsNnlhVXRZZVNvUDIxTGlMM1BNVnJVdHA4UmJqSVVNMHdxUGg4amZ4alJ1el84TUVOQ2tyWDAyZGRyU3dtVUtndVp0bmFoa2VXNTNOYmtVX3FmVGdwdng5eExna2pLZVp2dVZEdjFweE05cW1pU29tb1lPdHFBQldBR2VnZ1R0ZkhtaHZn?oc=5",
+        "peso": 1.0
+      }
+    },
+    {
+      "termo": "Menino",
+      "razao_aumento": 52.6,
+      "gatilho": {
+        "rede": "Imprensa",
+        "fonte": "Tribuna do Sertão",
+        "hora": "2026-12-20T14:08:00Z",
+        "titulo": "Baile do Menino Deus terá três noites gratuitas no Marco Zero do Recife",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMlVpbEFCMjktQjd4bmREdWtQekpmbjlfM2ZWTjRJWS0zdzBpODVRb1ZEVkRJTXZ3anphbi1Vekx6N1hZMElaNVg3bjg5dVZsNnlhVXRZZVNvUDIxTGlMM1BNVnJVdHA4UmJqSVVNMHdxUGg4amZ4alJ1el84TUVOQ2tyWDAyZGRyU3dtVUtndVp0bmFoa2VXNTNOYmtVX3FmVGdwdng5eExna2pLZVp2dVZEdjFweE05cW1pU29tb1lPdHFBQldBR2VnZ1R0ZkhtaHZn?oc=5",
+        "peso": 1.0
+      }
+    },
+    {
+      "termo": "Deus",
+      "razao_aumento": 52.6,
+      "gatilho": {
+        "rede": "Imprensa",
+        "fonte": "Tribuna do Sertão",
+        "hora": "2026-12-20T14:08:00Z",
+        "titulo": "Baile do Menino Deus terá três noites gratuitas no Marco Zero do Recife",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMlVpbEFCMjktQjd4bmREdWtQekpmbjlfM2ZWTjRJWS0zdzBpODVRb1ZEVkRJTXZ3anphbi1Vekx6N1hZMElaNVg3bjg5dVZsNnlhVXRZZVNvUDIxTGlMM1BNVnJVdHA4UmJqSVVNMHdxUGg4amZ4alJ1el84TUVOQ2tyWDAyZGRyU3dtVUtndVp0bmFoa2VXNTNOYmtVX3FmVGdwdng5eExna2pLZVp2dVZEdjFweE05cW1pU29tb1lPdHFBQldBR2VnZ1R0ZkhtaHZn?oc=5",
         "peso": 1.0
       }
     }
@@ -369,272 +393,272 @@
     {
       "termo": "Bolsonaro",
       "peso_relativo": 100.0,
-      "fatia_pct": 24.05,
-      "fontes_distintas": 28
-    },
-    {
-      "termo": "Lula",
-      "peso_relativo": 68.7,
-      "fatia_pct": 16.52,
-      "fontes_distintas": 13
+      "fatia_pct": 25.0,
+      "fontes_distintas": 31
     },
     {
       "termo": "Flávio",
-      "peso_relativo": 65.8,
-      "fatia_pct": 15.82,
-      "fontes_distintas": 21
+      "peso_relativo": 68.4,
+      "fatia_pct": 17.11,
+      "fontes_distintas": 23
     },
     {
       "termo": "Flávio Bolsonaro",
       "peso_relativo": 65.8,
-      "fatia_pct": 15.82,
-      "fontes_distintas": 21
+      "fatia_pct": 16.45,
+      "fontes_distintas": 22
+    },
+    {
+      "termo": "Lula",
+      "peso_relativo": 63.2,
+      "fatia_pct": 15.79,
+      "fontes_distintas": 13
     },
     {
       "termo": "TSE",
-      "peso_relativo": 39.5,
-      "fatia_pct": 9.49,
-      "fontes_distintas": 15
+      "peso_relativo": 44.7,
+      "fatia_pct": 11.18,
+      "fontes_distintas": 17
     },
     {
       "termo": "Salvador",
-      "peso_relativo": 28.9,
-      "fatia_pct": 6.96,
-      "fontes_distintas": 11
-    },
-    {
-      "termo": "Bruno",
-      "peso_relativo": 25.5,
-      "fatia_pct": 6.14,
-      "fontes_distintas": 5
-    },
-    {
-      "termo": "TSE admite",
-      "peso_relativo": 21.1,
-      "fatia_pct": 5.06,
-      "fontes_distintas": 8
-    },
-    {
-      "termo": "admite ação",
-      "peso_relativo": 21.1,
-      "fatia_pct": 5.06,
-      "fontes_distintas": 8
-    },
-    {
-      "termo": "TSE admite ação",
-      "peso_relativo": 21.1,
-      "fatia_pct": 5.06,
-      "fontes_distintas": 8
-    },
-    {
-      "termo": "ação contra Flávio",
-      "peso_relativo": 21.1,
-      "fatia_pct": 5.06,
-      "fontes_distintas": 8
+      "peso_relativo": 34.2,
+      "fatia_pct": 8.55,
+      "fontes_distintas": 13
     },
     {
       "termo": "Bolsonaro e prefeito",
-      "peso_relativo": 21.1,
-      "fatia_pct": 5.06,
-      "fontes_distintas": 8
+      "peso_relativo": 28.9,
+      "fatia_pct": 7.24,
+      "fontes_distintas": 11
     },
     {
       "termo": "prefeito de Salvador",
-      "peso_relativo": 21.1,
-      "fatia_pct": 5.06,
-      "fontes_distintas": 8
+      "peso_relativo": 26.3,
+      "fatia_pct": 6.58,
+      "fontes_distintas": 10
     },
     {
       "termo": "Natal",
+      "peso_relativo": 21.1,
+      "fatia_pct": 5.26,
+      "fontes_distintas": 8
+    },
+    {
+      "termo": "TSE admite",
       "peso_relativo": 18.4,
-      "fatia_pct": 4.43,
-      "fontes_distintas": 6
+      "fatia_pct": 4.61,
+      "fontes_distintas": 7
     },
     {
-      "termo": "Lula confirma",
-      "peso_relativo": 15.8,
-      "fatia_pct": 3.8,
-      "fontes_distintas": 6
+      "termo": "admite ação",
+      "peso_relativo": 18.4,
+      "fatia_pct": 4.61,
+      "fontes_distintas": 7
     },
     {
-      "termo": "redução de ônibus",
-      "peso_relativo": 15.8,
-      "fatia_pct": 3.8,
-      "fontes_distintas": 6
+      "termo": "TSE admite ação",
+      "peso_relativo": 18.4,
+      "fatia_pct": 4.61,
+      "fontes_distintas": 7
     },
     {
-      "termo": "Moraes",
+      "termo": "ação contra Flávio",
+      "peso_relativo": 18.4,
+      "fatia_pct": 4.61,
+      "fontes_distintas": 7
+    },
+    {
+      "termo": "JUSTICEFORJIMIN",
       "peso_relativo": 15.8,
-      "fatia_pct": 3.8,
+      "fatia_pct": 3.95,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "RESPECTJIMIN",
+      "peso_relativo": 15.0,
+      "fatia_pct": 3.75,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "FREEJIMINFROMHYBE",
+      "peso_relativo": 14.2,
+      "fatia_pct": 3.55,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "Acerte",
+      "peso_relativo": 13.4,
+      "fatia_pct": 3.36,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "Caia",
+      "peso_relativo": 13.4,
+      "fatia_pct": 3.36,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "Acerte Ou Caia",
+      "peso_relativo": 13.4,
+      "fatia_pct": 3.36,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "Menezes",
+      "peso_relativo": 13.2,
+      "fatia_pct": 3.29,
       "fontes_distintas": 5
+    },
+    {
+      "termo": "Brasil",
+      "peso_relativo": 13.2,
+      "fatia_pct": 3.29,
+      "fontes_distintas": 5
+    },
+    {
+      "termo": "Salvador por redução",
+      "peso_relativo": 13.2,
+      "fatia_pct": 3.29,
+      "fontes_distintas": 5
+    },
+    {
+      "termo": "Bruno",
+      "peso_relativo": 12.9,
+      "fatia_pct": 3.22,
+      "fontes_distintas": 5
+    },
+    {
+      "termo": "WELOVEJIMIN",
+      "peso_relativo": 12.6,
+      "fatia_pct": 3.16,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "Steelers",
+      "peso_relativo": 11.8,
+      "fatia_pct": 2.96,
+      "fontes_distintas": 1
     },
     {
       "termo": "Arsenal",
-      "peso_relativo": 15.8,
-      "fatia_pct": 3.8,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "Fernandes",
-      "peso_relativo": 15.0,
-      "fatia_pct": 3.61,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "Bruno Fernandes",
-      "peso_relativo": 15.0,
-      "fatia_pct": 3.61,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "Manchester",
-      "peso_relativo": 14.2,
-      "fatia_pct": 3.42,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "United",
-      "peso_relativo": 14.2,
-      "fatia_pct": 3.42,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "Manchester United",
-      "peso_relativo": 14.2,
-      "fatia_pct": 3.42,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "Exercito",
-      "peso_relativo": 13.4,
-      "fatia_pct": 3.23,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "Vivo",
-      "peso_relativo": 13.4,
-      "fatia_pct": 3.23,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "Exercito Do Lula",
-      "peso_relativo": 13.4,
-      "fatia_pct": 3.23,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "Lula Ao Vivo",
-      "peso_relativo": 13.4,
-      "fatia_pct": 3.23,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "Reis",
-      "peso_relativo": 13.2,
-      "fatia_pct": 3.16,
-      "fontes_distintas": 5
-    },
-    {
-      "termo": "Premier",
-      "peso_relativo": 12.6,
-      "fatia_pct": 3.04,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "League",
-      "peso_relativo": 12.6,
-      "fatia_pct": 3.04,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "ESPN",
-      "peso_relativo": 12.6,
-      "fatia_pct": 3.04,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "Premier League",
-      "peso_relativo": 12.6,
-      "fatia_pct": 3.04,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "League Na ESPN",
-      "peso_relativo": 12.6,
-      "fatia_pct": 3.04,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "Maguire",
-      "peso_relativo": 11.8,
-      "fatia_pct": 2.85,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "Rashford",
       "peso_relativo": 11.1,
-      "fatia_pct": 2.66,
+      "fatia_pct": 2.76,
       "fontes_distintas": 1
     },
     {
       "termo": "Audo",
       "peso_relativo": 10.5,
-      "fatia_pct": 2.53,
+      "fatia_pct": 2.63,
       "fontes_distintas": 4
     },
     {
       "termo": "Faleiro",
       "peso_relativo": 10.5,
-      "fatia_pct": 2.53,
+      "fatia_pct": 2.63,
       "fontes_distintas": 4
     },
     {
       "termo": "Audo Faleiro",
       "peso_relativo": 10.5,
-      "fatia_pct": 2.53,
+      "fatia_pct": 2.63,
       "fontes_distintas": 4
     },
     {
-      "termo": "Dweck",
+      "termo": "posse de Lula",
       "peso_relativo": 10.5,
-      "fatia_pct": 2.53,
+      "fatia_pct": 2.63,
+      "fontes_distintas": 3
+    },
+    {
+      "termo": "Lula confirma",
+      "peso_relativo": 10.5,
+      "fatia_pct": 2.63,
       "fontes_distintas": 4
     },
     {
-      "termo": "Marinho",
+      "termo": "Itamaraty",
       "peso_relativo": 10.5,
-      "fatia_pct": 2.53,
-      "fontes_distintas": 4
+      "fatia_pct": 2.63,
+      "fontes_distintas": 3
     },
     {
       "termo": "Margareth",
       "peso_relativo": 10.5,
-      "fatia_pct": 2.53,
+      "fatia_pct": 2.63,
       "fontes_distintas": 4
     },
     {
-      "termo": "Palácio",
+      "termo": "Margareth Menezes",
       "peso_relativo": 10.5,
-      "fatia_pct": 2.53,
-      "fontes_distintas": 3
+      "fatia_pct": 2.63,
+      "fontes_distintas": 4
     },
     {
-      "termo": "Salvador por redução",
+      "termo": "Carlos",
       "peso_relativo": 10.5,
-      "fatia_pct": 2.53,
+      "fatia_pct": 2.63,
+      "fontes_distintas": 4
+    },
+    {
+      "termo": "redução de ônibus",
+      "peso_relativo": 10.5,
+      "fatia_pct": 2.63,
+      "fontes_distintas": 4
+    },
+    {
+      "termo": "Moraes",
+      "peso_relativo": 10.5,
+      "fatia_pct": 2.63,
+      "fontes_distintas": 4
+    },
+    {
+      "termo": "frota de ônibus",
+      "peso_relativo": 10.5,
+      "fatia_pct": 2.63,
+      "fontes_distintas": 4
+    },
+    {
+      "termo": "Reis",
+      "peso_relativo": 10.5,
+      "fatia_pct": 2.63,
       "fontes_distintas": 4
     },
     {
       "termo": "Bruno Reis",
       "peso_relativo": 10.5,
-      "fatia_pct": 2.53,
+      "fatia_pct": 2.63,
       "fontes_distintas": 4
     },
     {
-      "termo": "Tzolis",
+      "termo": "Courtois",
       "peso_relativo": 10.3,
-      "fatia_pct": 2.47,
+      "fatia_pct": 2.57,
       "fontes_distintas": 1
+    },
+    {
+      "termo": "Ravens",
+      "peso_relativo": 9.5,
+      "fatia_pct": 2.37,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "Bengals",
+      "peso_relativo": 8.7,
+      "fatia_pct": 2.17,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "Esther",
+      "peso_relativo": 7.9,
+      "fatia_pct": 1.97,
+      "fontes_distintas": 3
+    },
+    {
+      "termo": "Dweck",
+      "peso_relativo": 7.9,
+      "fatia_pct": 1.97,
+      "fontes_distintas": 3
     }
   ]
 }
