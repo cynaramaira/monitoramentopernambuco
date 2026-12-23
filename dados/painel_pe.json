@@ -1,165 +1,165 @@
 {
-  "atualizado_em": "2026-12-23T01:20:20Z",
-  "total_analisado": 159,
+  "atualizado_em": "2026-12-23T07:50:25Z",
+  "total_analisado": 165,
   "x_recife": [
     {
-      "termo": "#CorridaDasBlogueiras8",
+      "termo": "Clint Eastwood",
       "posicao": 1,
-      "variacao": "NOVO",
-      "direcao": "novo",
-      "url": "https://x.com/search?q=%23CorridaDasBlogueiras8",
+      "variacao": "=",
+      "direcao": "igual",
+      "url": "https://x.com/search?q=Clint%20Eastwood",
       "ruido": false
     },
     {
       "termo": "#btsbestband",
       "posicao": 2,
-      "variacao": "-1",
-      "direcao": "cai",
+      "variacao": "+1",
+      "direcao": "sobe",
       "url": "https://x.com/search?q=%23btsbestband",
       "ruido": false
     },
     {
-      "termo": "Aysha",
+      "termo": "#MasterChefBR",
       "posicao": 3,
-      "variacao": "NOVO",
-      "direcao": "novo",
-      "url": "https://x.com/search?q=Aysha",
-      "ruido": false
-    },
-    {
-      "termo": "sky ferreira",
-      "posicao": 4,
-      "variacao": "-2",
+      "variacao": "-1",
       "direcao": "cai",
-      "url": "https://x.com/search?q=sky%20ferreira",
+      "url": "https://x.com/search?q=%23MasterChefBR",
       "ruido": false
     },
     {
       "termo": "#btsdisband",
-      "posicao": 5,
-      "variacao": "+1",
-      "direcao": "sobe",
+      "posicao": 4,
+      "variacao": "=",
+      "direcao": "igual",
       "url": "https://x.com/search?q=%23btsdisband",
       "ruido": false
     },
     {
-      "termo": "samanta",
+      "termo": "#CorridaDasBlogueiras8",
+      "posicao": 5,
+      "variacao": "=",
+      "direcao": "igual",
+      "url": "https://x.com/search?q=%23CorridaDasBlogueiras8",
+      "ruido": false
+    },
+    {
+      "termo": "Team Cherry",
       "posicao": 6,
       "variacao": "+2",
       "direcao": "sobe",
-      "url": "https://x.com/search?q=samanta",
+      "url": "https://x.com/search?q=Team%20Cherry",
       "ruido": false
     },
     {
-      "termo": "Charli",
+      "termo": "AMIGAS NA GLOBO",
       "posicao": 7,
-      "variacao": "-2",
+      "variacao": "-1",
       "direcao": "cai",
-      "url": "https://x.com/search?q=Charli",
-      "ruido": false
-    },
-    {
-      "termo": "#BTSPavedTheWay",
-      "posicao": 8,
-      "variacao": "-4",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=%23BTSPavedTheWay",
+      "url": "https://x.com/search?q=AMIGAS%20NA%20GLOBO",
       "ruido": false
     },
     {
       "termo": "felipe neto",
-      "posicao": 9,
-      "variacao": "-2",
-      "direcao": "cai",
+      "posicao": 8,
+      "variacao": "+2",
+      "direcao": "sobe",
       "url": "https://x.com/search?q=felipe%20neto",
       "ruido": false
     },
     {
-      "termo": "Lazio",
-      "posicao": 10,
-      "variacao": "-7",
+      "termo": "barbara",
+      "posicao": 9,
+      "variacao": "-2",
       "direcao": "cai",
-      "url": "https://x.com/search?q=Lazio",
+      "url": "https://x.com/search?q=barbara",
       "ruido": false
     },
     {
-      "termo": "SEMPRE COM VOCÊ ANA",
+      "termo": "samanta",
+      "posicao": 10,
+      "variacao": "NOVO",
+      "direcao": "novo",
+      "url": "https://x.com/search?q=samanta",
+      "ruido": false
+    },
+    {
+      "termo": "Gran Torino",
       "posicao": 11,
-      "variacao": "NOVO",
-      "direcao": "novo",
-      "url": "https://x.com/search?q=SEMPRE%20COM%20VOC%C3%8A%20ANA",
+      "variacao": "+1",
+      "direcao": "sobe",
+      "url": "https://x.com/search?q=Gran%20Torino",
       "ruido": false
     },
     {
-      "termo": "#CDB8",
+      "termo": "As Pontes de Madison",
       "posicao": 12,
-      "variacao": "NOVO",
-      "direcao": "novo",
-      "url": "https://x.com/search?q=%23CDB8",
+      "variacao": "+1",
+      "direcao": "sobe",
+      "url": "https://x.com/search?q=As%20Pontes%20de%20Madison",
       "ruido": false
     },
     {
-      "termo": "Aroldo",
+      "termo": "Aysha",
       "posicao": 13,
-      "variacao": "NOVO",
-      "direcao": "novo",
-      "url": "https://x.com/search?q=Aroldo",
+      "variacao": "+1",
+      "direcao": "sobe",
+      "url": "https://x.com/search?q=Aysha",
       "ruido": false
     },
     {
-      "termo": "Chains of Love",
+      "termo": "Sky Ferreira",
       "posicao": 14,
+      "variacao": "+1",
+      "direcao": "sobe",
+      "url": "https://x.com/search?q=Sky%20Ferreira",
+      "ruido": false
+    },
+    {
+      "termo": "Paula Fernandes",
+      "posicao": 15,
+      "variacao": "+1",
+      "direcao": "sobe",
+      "url": "https://x.com/search?q=Paula%20Fernandes",
+      "ruido": false
+    },
+    {
+      "termo": "kali uchis",
+      "posicao": 16,
+      "variacao": "+2",
+      "direcao": "sobe",
+      "url": "https://x.com/search?q=kali%20uchis",
+      "ruido": false
+    },
+    {
+      "termo": "Dirty Harry",
+      "posicao": 17,
       "variacao": "=",
       "direcao": "igual",
-      "url": "https://x.com/search?q=Chains%20of%20Love",
+      "url": "https://x.com/search?q=Dirty%20Harry",
       "ruido": false
     },
     {
-      "termo": "twenty one pilots",
-      "posicao": 15,
-      "variacao": "NOVO",
-      "direcao": "novo",
-      "url": "https://x.com/search?q=twenty%20one%20pilots",
-      "ruido": false
-    },
-    {
-      "termo": "Laura Carvalho",
-      "posicao": 16,
-      "variacao": "NOVO",
-      "direcao": "novo",
-      "url": "https://x.com/search?q=Laura%20Carvalho",
-      "ruido": false
-    },
-    {
-      "termo": "Katia",
-      "posicao": 17,
-      "variacao": "NOVO",
-      "direcao": "novo",
-      "url": "https://x.com/search?q=Katia",
-      "ruido": false
-    },
-    {
-      "termo": "Samuel Pessoa",
+      "termo": "Charli",
       "posicao": 18,
-      "variacao": "-5",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=Samuel%20Pessoa",
+      "variacao": "+1",
+      "direcao": "sobe",
+      "url": "https://x.com/search?q=Charli",
       "ruido": false
     },
     {
-      "termo": "louis tomlinson",
+      "termo": "Menina de Ouro",
       "posicao": 19,
-      "variacao": "+14",
+      "variacao": "+2",
       "direcao": "sobe",
-      "url": "https://x.com/search?q=louis%20tomlinson",
+      "url": "https://x.com/search?q=Menina%20de%20Ouro",
       "ruido": false
     },
     {
-      "termo": "Juliane",
+      "termo": "Pascal",
       "posicao": 20,
-      "variacao": "+3",
+      "variacao": "+2",
       "direcao": "sobe",
-      "url": "https://x.com/search?q=Juliane",
+      "url": "https://x.com/search?q=Pascal",
       "ruido": false
     }
   ],
@@ -167,14 +167,8 @@
     {
       "termo": "Pernambuco",
       "volume": "Últimas 12h",
-      "manchete": "IFPE: Inscrição para vagas de professor do Pronasci Juventude Pernambuco segue até 27 de dezembro",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOY3ZrVnNYM1M0eERodDNaNnoxbjdTSC1JVmhSM3pXckRjX3RFbVFZNzZfVEhyYnJtbHlaWEVYOTJYdTkzdkZ5dENsc29GZHVRWW1jbVhtb21IWGFzOVl1YlRWYndoTTQzLUlpRk5Xb00zMW9ibElzdmZqQ3FWMUQ1ejJFVmxXdnhZUnYwRW9KS1ZLMnQwamM4bkFSN1QzU3E5SzJGZm0zdDl2Zk15YU1aRllabnRhOThIREV6dVRmOW40WC1TTzVZ?oc=5"
-    },
-    {
-      "termo": "Pernambuco",
-      "volume": "Últimas 12h",
-      "manchete": "Polícia Civil: Cearense condenado por roubo e tráfico de drogas é preso em Pernambuco",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYVJaeXhmd0xTZFo2bjJtXzM2SWp6aTNqX2k4aFFTbmNHRFo4SHNhNnRtRXdHSml2eEU0OUlHbXJRTnRFNGx5b3JVS1NUNTB2YUJ2UnBOSHB2d3QweXRCNXdHb19ISEFTMkwwdDQzN0w4dVdjUmlKWmFkM0NjLXpHYjBoU1JWWXA1LUVGUmc2TTEwRGpEVmh0bWdwbkpSZ2xQdWRsX2NzbnRNZVA5Ympxb3dYNjF3bXlS?oc=5"
+      "manchete": "G1: Universidade de Pernambuco divulga resultado do SSA3",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUFpuRHBCbmw2SzEtMnlsanQ0SWZ1QWdKWmJCM1A2ODRZZ0tZMVliLVFMMDhoem5TSGhYV1d1RkNwN2s0ZlhKTGw4UzFEWFRTd1U2UFBkMV9kVjduTkdsa0pQS2pVZjJqVFpLZHRnY2JGZFJiNVNhNGpuRVdiNkE2a1FhU0M3QXdVOEUyckRHNXJwZUQ1MGNkNUltU3lFcVRHQjFaNVdOSGhkajZweDV1UmZ30gHAAUFVX3lxTE1xYmhLR1BDVjlIRFpETk1fVElnWmJTakN4QlgwRklER1NxQ0hlZHpJQ3lzN2NQLWNfaV9uOG84MHZHQnUzRlpDNUVQb0gtQlQ5dk05ZXFQOE82cGtaandGSFV3NmxBaFl1R2dHSGZjZkpSRTZHUV9iSGdDTmJSdDNYald5SmwyblhTTzBuQ2lISTU1cEU1bWJ2OHZWMjhra3M5dnV5MXVqZGtxNU1jUkItVFVGd283YkctdFhSaVU4aA?oc=5"
     },
     {
       "termo": "Pernambuco",
@@ -183,34 +177,22 @@
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOT2ZYOXlTaEY0RFNFejVOUFRSQjdWMU5oNDlfdnNZaV9LN09Eam9TeFM2SVhzOGpoaGJUWjdEZlIyeVR5UVNLQWhNcTliOXdTMk54ZzRfcjJvM2h1NGZ0TDhWblZIXzZZNlNXS0FHUk9tczB3d1hMX0VJMWdmX1NoQ3o3THNEcGpkbGp0TE9UUEFCMFE0Qy1oVXpKVTBxclpJdnIzWWFRaw?oc=5"
     },
     {
-      "termo": "Pernambuco",
+      "termo": "Recife",
       "volume": "Últimas 12h",
-      "manchete": "G1: Foguete da SpaceX é visto no céu cidades do interior de Pernambuco; VÍDEO",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNUIwUDI2cXh1TnQzOVhfUlpBYzJWTU1FRFJzQXEzWVNRRTZTVjc4SDE5bndnX29sdDNTb3cyN0VSb05mRE1qUHRqZG5UdWNMeU96Q3RSUDY5M3N3MFZWQVpueW8wQUZiUE1qblZscHppb0FoNldCNG5PbFZCU3FNN1F1UlRfX0Y5a0ZwQ09jZEFLZ2FpLXA4c2NodTFtSERzWFdJbFhSbWFFcGgydzdIakg0SUpaTnRSSUNOQm1lZ2Z1dklyRzRqb3c5a1daeHZGRWfSAeABQVVfeXFMT3FIRjBNMjRFUnhUVEhCWi02OGhKanAzdWVHTUpoTzhqandibEFvVjlDdk1OMlgzdmFUeElMR1ctVkJvNjFEQ2l4Z0pZb3lGczR2OHhfVWNkYWxVWk9FY2NKM0liUUt6OUtvOW11azJoUEVSYl9NQVY5dVZ4TTJINmVmakYyaHpjS1RBM2RDU200Sm1UVFg4T0l2LVk3T0N3cThTY2U3dXFkWndWYk1id1c4N3RyOGRKTDZodzg5bVE0LW9PRzJNLWM4cTlxODlDS3ZfeS1uRC1ieDhfa0JSRmk?oc=5"
+      "manchete": "IFPE: Seleção da Pós em Sustentabilidade Urbana divulga errata no Cronograma – Campus Recife",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbFhnQTNPWE9ReGdiV09Oa3hJOThBUmZmVFlrQXhFWlRqMnhoU2FvWVplLTlkN3VSdzRMWjZLS1k5U2o4OWM2azZiakhic2hCRVdWRVFlaG5TMnVqUjkyNGFiMVVZbVBnM3lwb0s0Mkg5NGgyd0xja3laVVRVSUxELURjb09KTnRYM0Y2Z1hSU21JTWVSYW1ya0dYX1VPYk9tbjVGT1E0V2VWMDUxU2U0NUh5QTM?oc=5"
     },
     {
       "termo": "Recife",
       "volume": "Últimas 12h",
-      "manchete": "G1: Virada Recife 2027 terá ônibus expresso, bloqueios no trânsito e plantão de saúde; confira serviços e programação do réveillon",
-      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPUjJGOUlyWUpkbC12TGt2VGRqNko3X0FheEF1TzM1aXVNY29FSno3dW9jb01McERzUk0zS2dMWEtoUVZHeE13cENZMkZCVkJkU2tub3ZXLXVQbXFJU2duQTVPLTA0dFhmZm56SHdwRVBEWWFpQ2Yyb182ZlZyYVFWTXRPSkswX0UzUEl4WWlJRVZ3UEVhd2V3cms2TC15MmktZWNFeVhGVWdLZkRBWDk2T3RxZzd1eV9ON1dsN3VPUzNyR0RqVzNodHpMeVN6N1d3cW9BcmY0eGM3R2IwUWlYYUhYeDM0OXRCV2pmTXFPQWlxYjF4STdOb2stQkZoNHY2VVlIY0tlaDdtbzM1OG00d0930gGgAkFVX3lxTFAxSEduZWUxN2RqS3ZVeGVWZE1xMlRZOTA0eG1vYkZNWEJhd1B2WWRNdHhqWmRqT0stdVEzUXNRMllMd3REOTJSYnduRGJzOGJnOXpYVjhzM3hpal82WXBWYWItTGZhRldDQklGbU5tVm9uVkVyRUQwZFVTSGVERENISWdVMmlrd0ViZVZmTThRb3ZtVDZtZHJ6NkR0R2tPR3N6ZndPTzF0QTR3NTV3d01xZ3dVV2x3RlRoWTFNRnJHMVJYbkN6NDNNNGszZ181Z1pJel8xaXJGbTl3ajNGV1pNNTdDV0lZVUsxR0poS1pBOGZNRFlVNkk1SXpzejNadEg2YzdJNm10anVTRHZZeXBMZzlvdXFDZnFNMFlZM1dVdg?oc=5"
-    },
-    {
-      "termo": "Recife",
-      "volume": "Últimas 12h",
-      "manchete": "IFPE: IFPE Recife tem projeto selecionado pelo Ministério da Saúde com previsão de investimento de R$ 552 mil para enfrentamento da hanseníase – Campus Recife",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPcUNUVFN6VXdEdG1BWHZxdDhWRV9GZExxYnMxMDBFRTR2cTF5NWViRXdoTFptRG9UeE9SU1FBMTVWeXBNeGlJUHpLZzNIejZMcW9DRjFXTEk3TXBBcHpPemUwTlJPVzU4UFlPcUpSQmNjazQ3dTV4RVFFZW40a3R4aUtSR1dJdUpJRU1FSWlGSWxJcC1jOTZEZjlqNzdFTnNEZDV4REQwMTdQMEhLUzgybS1yTTZyZGRKT3p2cWVnSnVJWk5kSFk0UHBuZENPTDUyU0lUWHhwV3FNcTBYTnBfNEdzbndrekhNZ09VQy1oX3kycV9hdkNkNmxoUlJZcXF2VUVVS1FNaHpsekE?oc=5"
+      "manchete": "Revista Continente: 2027: um ano inteiro para celebrar o frevo no Recife",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNlJaalp2TFhPdFRDNUdrbHI2R2ZoWV92OHVjUk9vRHI1MDVpajU0U3pnSFJ5NG5reFoxVS1mb0VTVnZsRkVxSWpFQUloTzI2UHRLU1VDLVdlSnNuU196YjhHcXpKcWV0RHZpbVpUcnNmS3hCcDl4SVdibDRDekdaMUNWTFF5UnAwQmo1clhWTHdkX0ZVTS1VejZnb0NhYkk?oc=5"
     },
     {
       "termo": "Recife",
       "volume": "Últimas 12h",
       "manchete": "Folha PE: Com cadastro para idosos e interdição no trânsito, Virada Recife divulga esquema de serviços",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVURuUlNTeFRVbC1Gek8xU1JKekZfV3R0b1ByXzlCeWx6QTc0c3ZwaXJ2cWJTelBiLTNUV2JyUUh0WnVZZjgyUUpWQkVkWlNKbjU2U0hTN0E2T1RyTnJEZVlOYmp5cTlmdWJEWWs0ek5ZUnA3MkFSNFA5aFo5cXYxQWdpVUw5VHRQQ0ZkUDVZY0hqMkt3MzE0NUJTM09iLXNwQmtlTDZFeDNlak3SAa8BQVVfeXFMTzljdUMtYkVmRVd4Tl9wR0FYNk5LdjBuSUhnUFN2aEZoM2N6a0o0UnpQQURQdHZKclFkUWRNYnFtOWw2WnJRdUlqNmZEcW92X0ZsRm8tMnN0MkZQNE9hUXdOSlJjNjR5RGZTVnVsSkFrS2dUUU42UWFuRlhkUmgwTEJnYlBaTnF6OTlEN1JBb2RhWW56ZXFGeTdYQkJ4cTEwWldVZkZpU21jNzdkNTlfRQ?oc=5"
-    },
-    {
-      "termo": "Recife",
-      "volume": "Últimas 12h",
-      "manchete": "G1: Agente da PF reage a tentativa de assalto e é baleado na frente da esposa e dos filhos no Recife; VÍDEO",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNX0E3clNRSlYta2J5SURvd0dPb25lYm1lVWlBN1pSZy02eHpQUTNhNHRiMnJseFpSVW1lUTZFTzRWazlCNlo2Q0tSdF9DZEJ0Smg3cHZuYnhaZ3ktQmdBRC13U2N2dm45NDJlRjV6R09WVjVoUl9DNi04MEpuSDJtSzNuTUxxV09uLWItOUdMZFVucVFoSlJBWTJiZXo2SmdMNE1NX1BEMVBkcnNyMnc1MNIBvwFBVV95cUxNZFM5TUhLa2lEWG5zaWRIbmFFSU9uYXdrR04yTWhvQUE1ZDF3OHJoRmZMWDhvTnllcHpxZTZ2WUJoNjhQanIxc1VsUGJHYTBvdUpkZmdYSzI4enRxM0Q4MFdsdUI1bGY2bGo0MFpXU29fZXJtYWNUcDlvYTdJSEJYZEExUGRuUFkzblJLOExDd2FQcWZDS0JMVHkzdnIyX2pfVkFEbEpNZ2VjMEZrX2dEdFoxTlNFMFFISnZzN0Q0Yw?oc=5"
     },
     {
       "termo": "Região Metropolitana do Recife",
@@ -221,8 +203,14 @@
     {
       "termo": "Região Metropolitana do Recife",
       "volume": "Últimas 12h",
-      "manchete": "Movimento Econômico: Pernambuco atrai R$ 1,7 bi em investimentos em 2026 com geração de 3 mil empregos",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPd1dfZkI3NC1kTnhYcF85Nm9kaXFvTFllcHBDS25wcTFyT0ptY1NUZnNRa3pqN1ZvZ2JIclFzQ3VMYUhZdHo1cEl3OTJrV3JGTW9XLVJnMDl4Qlp3VEdWeGR2bV84UHZ0SzdwZUVDVmVpVW5wbXNKbmxqamdod2YzZFZJellUcHh4cEc5QW5BUzZ1dm9EOXpyRzRnNjJfQ2ZIenJVdGFKZDA5Q1hQa1dYTTlNbXZtb0duZGFWanVveXZ4ZFJCTjZfZDZBZ2t3bmlJa0V1cGRiMEpSVEZn?oc=5"
+      "manchete": "Folha PE: Solidariedade no Natal: Papai Noel desce de rapel em prédios do Grande Recife para arrecadar doações",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcWlCTXFYdm1DdDJPM1c4TkptZ0dReWY0SkFpNzdBX3lsVGsyb2dpaTJLbFhubUNzbllfM0ZqNDhtUUtETTMwYXBWVTFyVzJmMzBaQW5uUWhodVpDd3FMUjNBdTIxOENUWjFZZThua3RGN185TUdnMWpKeDRHU09UVktfZEdBRUwwbktSWTdvandvNFBWTkdmS2RVbHVnTGw4MEhBZ2pBUkNlNVNrYS1DaHJRVdIBtwFBVV95cUxPU2VDR2RWVE9ldUVYaThkRi1RRnpoZzBtd3h0ZTBRMU8wVmxsMWljSDBrdUNuUTJOSzBQazJSRVdGa0tVS3pjemZuYnBmdWFZQVlWVzB0NGtidFNWdGxQbmhSWnNEeDV1T05XTWJYRnQxREkyWkY5LWcwQldXSi1uQm5RN1RGSUxMZnRDSXhGMHBaaS1BNWt0Slo3OGNPdnpaRVVNeG0yM1ZCalNDckZORkQzVzZDQ2M?oc=5"
+    },
+    {
+      "termo": "Região Metropolitana do Recife",
+      "volume": "Últimas 12h",
+      "manchete": "Márcio Didier: Governo inicia climatização de estações de BRT",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4xWjBSbVJWNjNfMFFXbE92YlJ5U181SG5tV25QVFhOOTJVR1I5NGhiUHNTSzBkdWlobW9zbFdqWkxEQm1McWg0UGJQemUtTWJ5S0ZUc0lIVXd0a2I3VjhRTzVDUzVuNmd6WXUxN3NYM1JWQjY1Q19R?oc=5"
     },
     {
       "termo": "Região Metropolitana do Recife",
@@ -233,26 +221,20 @@
     {
       "termo": "Região Metropolitana do Recife",
       "volume": "Últimas 12h",
-      "manchete": "Terra: Monitoramento captura oito tubarões e quatro raias no litoral da Região Metropolitana do Recife",
-      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNN2tDT0ludC0zSzJzcXA1eV9RN091bUhVMy04T04xVUljUi1VVTN4TnJpMVhoRy1ZRlJ3NzBnbDBLR2hOSEc2RkJDdWF2SDFlQW51dVpINl92M0ZKOGFxazNmMUhIaEN2eGswNENqZFRkSVBNaklsOHc3dnRGc3I1NUozY0RzMVhxQW1FYnR1N01qbEVHcDdNRnlsSEw2RTRYRzdwb2VmOExEVTI3RWxISVFxcWdhRk51bWhsSVRSeVNDaV9EU0VnbFRKMnRELURpeHBUeXR3Sm9TaC1BZXhwc2pOV0Y3b08xYzg4cldKX0daU2hJaVFVYmc3b1ZXZ3dHTXY1QldtelJhZTM2T0hzNzhzQ3p4NVJsZ1E?oc=5"
+      "manchete": "Movimento Econômico: Pernambuco atrai R$ 1,7 bi em investimentos em 2026 com geração de 3 mil empregos",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPd1dfZkI3NC1kTnhYcF85Nm9kaXFvTFllcHBDS25wcTFyT0ptY1NUZnNRa3pqN1ZvZ2JIclFzQ3VMYUhZdHo1cEl3OTJrV3JGTW9XLVJnMDl4Qlp3VEdWeGR2bV84UHZ0SzdwZUVDVmVpVW5wbXNKbmxqamdod2YzZFZJellUcHh4cEc5QW5BUzZ1dm9EOXpyRzRnNjJfQ2ZIenJVdGFKZDA5Q1hQa1dYTTlNbXZtb0duZGFWanVveXZ4ZFJCTjZfZDZBZ2t3bmlJa0V1cGRiMEpSVEZn?oc=5"
     },
     {
       "termo": "Alepe",
       "volume": "Últimas 12h",
-      "manchete": "Folha PE: Romerinho Jatobá elogia trabalho da oposição e da situação na Câmara do Recife em 2026",
+      "manchete": "G1: Nova lei prevê multa de até R$ 20 mil para quem usar bebê reborn para 'furar' fila ou receber benefícios",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQbHlfMlpuYnVWMUQtbTJmZXQwN2R4VjlQRVZrVFVMLUUzMHAydHZUSkdSSEV2b0R2S1JkZkFNdGhTR2R1RUlHeVdEXzdtOWFYYTM4Snc2VWt5RHdUdXJJV0hPOVpLZWlTS2ZucjRSU3dRX1NvY3hZc0FRbThWNTNRdVZ4Sm5aZ0paSGpCbGtNWnBSOGUzNXRzbXRhZi1lejVIMjA3dzhMbGdHVXRZNkwtSE9oaEJ1RlVad2gwbjQxNjdRSWEzX21JU2Z6aEs1TG82YWpTbnUxUTBEMDFxTmJpYXdKbEV3b0N0QXRIbjV5ZHVsTkXSAYICQVVfeXFMUE9jLV9hbmh5VkYtcC1hNmxPUmhHcC1EN00tTkVmVkIyUUo3bUttLUExdDBZMDJleDNldUxab2ZBRHZNWkNUc3l6cnZpbmpjWDAza25aMV81MndCZ3JyeEJPZUs0N2tEbEtzUTdtMUg2dE9HU0ZZa1pQcE1jVm8yajZENngzUGVleUpReDU1dmppRV9vcEc1dTR5VTRQaGgzWTNndUpQeHR3MlNqWkk0YlpDYUFyblowWkF6Z0o3T0lVbXczc1d4RUZNMGJZVWRnc255ZGhQS3JoRWdiT3Bid0xveUNwSkJoWHZBaFdqRGhDbWtCTHZXSUhkbzJvNUFUMGVn?oc=5"
+    },
+    {
+      "termo": "Alepe",
+      "volume": "Últimas 12h",
+      "manchete": "Folha de Pernambuco: Romerinho Jatobá elogia trabalho da oposição e da situação na Câmara do Recife em 2026",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNeGd4cmxYbDZZeFdsSjBWdHNKWXdKbW14SFh1NHBYNlBkekJkajQtX216Q2NXSE9VSGEwaGxOcnFuX1Fqb0pMZDdyWlJsWWRzalBpRk9jdTVjQTMxcmFWS2hUV0k0bU9ZQWpZR1I2X0xwVEdyQWFTTkZEdzNqaGpRT1ktV3pONlJJTi1rc2xSZTR1WUdRbnRYMVkxMHB4NjlUTmJOOUdmQmQ0bU9OQW5TZ09IQkJFcEh2UHNCVjNOWTAyanljVEZPUExqbTJuSGtXUHBHUmFMOTNxbkE?oc=5"
-    },
-    {
-      "termo": "Alepe",
-      "volume": "Últimas 12h",
-      "manchete": "PE Notícias: Sem dinheiro para honrar prazo do 13º salário, Prefeitura do Recife banca shows para confraternização de deputados na Alepe",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQzVRR1N6cllqWGZ6aWpkUnFIZXJFdWxyQTBQNFowUEZ2RXJnSFZzZkJNT0tTb3dITmdhNVJJUnRvVC1NXzBjNzFEZUpydTgzMFZzUllnSEo1eU1TcUhmWHVkSjRQb2thc2ktY0Rmbk80TEJFSmRSNnc2b3psbWM0eGZfOFczejR6aVB1bWhzWkJjSGtOa2tuWGdRZ2VFZnpEdkc3S2RwRUVORHJVS3AyWXRKQmJOc3RFd21hSklFWGpoSHhjX2lfd2lWbWZMZDRLWU9JbUpQS0ZzUDJOY2hoS2VlS05IazZxb1E?oc=5"
-    },
-    {
-      "termo": "Alepe",
-      "volume": "Últimas 12h",
-      "manchete": "Portal Fala News: UPAE Escada divulga calendário de funcionamento para o Natal e Ano Novo",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeU9hQnJDV2lDalF6aW1Md3pPdkRzb0NUUUQ3c1V3MHBaNFh4MTI5VHltOXdpcEdxMEJBRWhYLUdQWTJ3UXFtUVNWeEtVWEZsaUtUcUJVcmhxRzZDR20tLWhhUVp3M1piTFVQaThuMl9Bb2l6SjhHc1l3MFhIVWVmZXZMX0RTV3lYXzZUWWFzNA?oc=5"
     },
     {
       "termo": "Alepe",
@@ -263,26 +245,14 @@
     {
       "termo": "Governo de Pernambuco",
       "volume": "Últimas 12h",
-      "manchete": "Folha PE: Governo de Pernambuco premia destaques dos Jogos Escolares de 2026; 128 estudantes foram homenagedos",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVWpQWnNETFNGd3F3Snk1OWszaTBEeUN0cmxCQk9Ec2EwVk5Ta2xQZWREdnVFR0p0UUdGUlltZ3BsOWpRektoNmxlQWJTczR2VU1helJCTFBhOW1MY0lqbEpaRWp2bi1aTW1ISWpoQi1PcWdEdG4tdzRMQkJ4TVZKZERlUGxWd2tGVDhOZ0tQcjhTRmNPc3JQaHV3OXd5bFhWbHUzcnFvX2M4MmdRVm9B0gGzAUFVX3lxTE52S3ZDWTN6WFk2UVY3c1p1RDdldXctRjI2VXNpSVJGOE1pRVE5bzg5NW00N194c1BWcklKZG1nLXZBVko5azVxSUhIQkpwUVBKQjBDaTNlSWRaNkdGM2R3WDczTWJ5TUF6aTNIQTFrYzVkQWhIN3dqbzJCR0NnZ2xNLUZRSmREa0VNbEFjRzM4bDlsQUNkT2xaMk95R1hOLXI0NDNaOGNNMFVKX1BEYm9MTXJR?oc=5"
-    },
-    {
-      "termo": "Governo de Pernambuco",
-      "volume": "Últimas 12h",
-      "manchete": "Blog do Magno: Governo de Pernambuco repassa mais R$ 317 milhões da outorga da água aos municípios",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQUNPUFNBS0stY0h6OWstMUxRSll1YlE2UUtnWmxnOGZNTnRib0Y3a2k5bUJHeVNuOHZZWHp4MUtVZFpHSnhhY2dKVHR1MlpoMTMxdmxoTEJGZ0c1ZDBXNzhxRm43b3ExQWxhVUNHVnEwcWdSTHJadU40czNpeEd2OGFINlJzS2V6N0VxRm01eC1DV19ISllpd21wRVhJUFJDVU1SU0w5Z2hBM1hlTFhR?oc=5"
-    },
-    {
-      "termo": "Governo de Pernambuco",
-      "volume": "Últimas 12h",
-      "manchete": "Jornal do Commercio: Governo de Pernambuco repassa R$ 317 milhões para 176 municípios na 2ª parcela da outorga da Compesa",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVVhZOVRLdUU2bktOVE1IM1V1RnZqUEdZTGJ2S3cxYzJkUUVURC11b3hzeDdCZS1GSE1ZcVVxM1Nnc3VPUnA3WVFmbFRwZVUzaGMtd3JZd0lUZkl5Z21reV90M1BLYnJvczFpbktickVrNnRVZm5Wc0hJSklGQlZmQmRnS3BfcDJvVGh0Y3dscnBwblVJaUNNUEdBR05kT3BSWng5blR4UGV1U3JIWkhsLTdYaTZSLS1ySmhLejJTTGRlbTR4UmlWazY5Wm5henhBc3BZOURCYmV4VGV1WS1z?oc=5"
+      "manchete": "Blog do Finfa: Governo de Pernambuco inicia obras de climatização das estações de BRT",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUWJrRFFxX1I2TFptZ1lnYkhhc2NlSHNxeEhrTm81X3Z6VEJTSWphX2RZSkNWVy1PZWFOQjlmbUpJMkxGM3NualFNUk9jQ29EZkwzWVhudXgxZmY2alJsT1cwQlJ2dTE2S3FPY3FEWW9QSS1TMkptZ09TNDBnTzZ3cFBSMGJJcXkybjlQblpULU9qWTI4Z3pLWW5SejBUT0lYMU52Smc0VmVrY21XMEhJ?oc=5"
     }
   ],
   "picos": [
     {
       "termo": "escritório de Flávio",
-      "razao_aumento": 83.3,
+      "razao_aumento": 75.3,
       "gatilho": {
         "rede": "Imprensa",
         "fonte": "G1",
@@ -293,8 +263,80 @@
       }
     },
     {
-      "termo": "Alckmin",
-      "razao_aumento": 76.9,
+      "termo": "MCTI",
+      "razao_aumento": 71.4,
+      "gatilho": {
+        "rede": "Imprensa",
+        "fonte": "Metrópoles",
+        "hora": "2026-12-22T14:08:00Z",
+        "titulo": "Lula deve oferecer Meio Ambiente a Luciana Santos e dar MCTI a João Campos",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQV1JyeTMwWHAzUEpNZnhpbWFsd096RXFVcnBYVlZENjdmZktUUC1BY0ZIOGVSRVJSdEJGdHh4RkNlcEhvcDN5WTZWRkVVXzdOR2M5azRwanBJZzNjRFZaSks1ZXZEdWY4SnpjNzN4TmU2bGJzRGUyamxPQ000T25idmx1ZERSRXUzTjkweGE5S0FscVh0RXhMeVQtMW9fWlZnR2xBZXA0bnpzQ25S?oc=5",
+        "peso": 1.0
+      }
+    },
+    {
+      "termo": "Ambiente a Luciana",
+      "razao_aumento": 71.4,
+      "gatilho": {
+        "rede": "Imprensa",
+        "fonte": "Metrópoles",
+        "hora": "2026-12-22T14:08:00Z",
+        "titulo": "Lula deve oferecer Meio Ambiente a Luciana Santos e dar MCTI a João Campos",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQV1JyeTMwWHAzUEpNZnhpbWFsd096RXFVcnBYVlZENjdmZktUUC1BY0ZIOGVSRVJSdEJGdHh4RkNlcEhvcDN5WTZWRkVVXzdOR2M5azRwanBJZzNjRFZaSks1ZXZEdWY4SnpjNzN4TmU2bGJzRGUyamxPQ000T25idmx1ZERSRXUzTjkweGE5S0FscVh0RXhMeVQtMW9fWlZnR2xBZXA0bnpzQ25S?oc=5",
+        "peso": 1.0
+      }
+    },
+    {
+      "termo": "MCTI a João",
+      "razao_aumento": 71.4,
+      "gatilho": {
+        "rede": "Imprensa",
+        "fonte": "Metrópoles",
+        "hora": "2026-12-22T14:08:00Z",
+        "titulo": "Lula deve oferecer Meio Ambiente a Luciana Santos e dar MCTI a João Campos",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQV1JyeTMwWHAzUEpNZnhpbWFsd096RXFVcnBYVlZENjdmZktUUC1BY0ZIOGVSRVJSdEJGdHh4RkNlcEhvcDN5WTZWRkVVXzdOR2M5azRwanBJZzNjRFZaSks1ZXZEdWY4SnpjNzN4TmU2bGJzRGUyamxPQ000T25idmx1ZERSRXUzTjkweGE5S0FscVh0RXhMeVQtMW9fWlZnR2xBZXA0bnpzQ25S?oc=5",
+        "peso": 1.0
+      }
+    },
+    {
+      "termo": "outorga da Compesa",
+      "razao_aumento": 65.2,
+      "gatilho": {
+        "rede": "Imprensa",
+        "fonte": "CBN Recife",
+        "hora": "2026-12-22T18:07:43Z",
+        "titulo": "Raquel Lyra repassa R$ 317 milhões da outorga da Compesa a 176 municípios",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcXpwXzU1WGE4VXQyclo0NU1KNkNGRWpFdkFjY3dncGNHRUlUMk5HeFJGX2pTblEtQUZmME5pcGNYR0Z1SW5VR3dZXzNaNXJSc092UHIwUDY1ZXlENmExcVdjVV9lOVpxMVV6R3FKc1FRNnZxSElOTmF5SndsY3llVVY1ZUM0ekgxMUY2dTVlejlNNGozNUF1b3JPX0lBTDhpZmtwZ0lWU2tLNElyYnd4VmRzTjVBcVM2dGlFUVRfOUpYZDQ?oc=5",
+        "peso": 1.0
+      }
+    },
+    {
+      "termo": "Comunicações",
+      "razao_aumento": 55.6,
+      "gatilho": {
+        "rede": "Imprensa",
+        "fonte": "Jornal do Commercio",
+        "hora": "2026-12-22T21:36:41Z",
+        "titulo": "Governadora Raquel Lyra e ministro das Comunicações Frederico Siqueira anunciam ampliação da cobertura de internet nas BRs 101 e 232",
+        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQS0dZSndLS3FkX0puczlVWHNNNVgzemsycFlZVnFYbWp4RVdwRGIzTFZCRHRuYmtxbmZDczFFcnpFVW5BRWdWS3FCdlA1cUttMUlYcVpjeDFkWF9BVjRHeThTcE5FTVJ3UnRlVlpxNnAyOG9WejNScVZNaWM1QXVGSHZBeHpJYW1KVWhid2dzUTRiUDBQakZKeFZLdWpwZ1RXZnZrRk1VUGFlclBvVk45WTFBWE5Ca2tjTmZNWWRkR2NscUlIcjFmUkNRV0s1WVIyMzF0bUJKaXlTSW1OWlBNM3pqTnhuOUVZa0NMZHgxZ09hT1VoOXRCZQ?oc=5",
+        "peso": 1.0
+      }
+    },
+    {
+      "termo": "milhões da outorga",
+      "razao_aumento": 55.6,
+      "gatilho": {
+        "rede": "Imprensa",
+        "fonte": "CBN Recife",
+        "hora": "2026-12-22T18:07:43Z",
+        "titulo": "Raquel Lyra repassa R$ 317 milhões da outorga da Compesa a 176 municípios",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcXpwXzU1WGE4VXQyclo0NU1KNkNGRWpFdkFjY3dncGNHRUlUMk5HeFJGX2pTblEtQUZmME5pcGNYR0Z1SW5VR3dZXzNaNXJSc092UHIwUDY1ZXlENmExcVdjVV9lOVpxMVV6R3FKc1FRNnZxSElOTmF5SndsY3llVVY1ZUM0ekgxMUY2dTVlejlNNGozNUF1b3JPX0lBTDhpZmtwZ0lWU2tLNElyYnd4VmRzTjVBcVM2dGlFUVRfOUpYZDQ?oc=5",
+        "peso": 1.0
+      }
+    },
+    {
+      "termo": "político e econômico",
+      "razao_aumento": 55.6,
       "gatilho": {
         "rede": "Imprensa",
         "fonte": "Tribunal Superior Eleitoral",
@@ -303,350 +345,278 @@
         "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNQ2JPQ2tEaG1UbHNjQnBKMnp4NmxjZmFobXZzUno3d2h6OUI1dXJPYlNGZWVfTHVRYWRpLWNWV0lKZ2h3NXNmWF91TmtDSFZVT2VESnZfMDd1TGE1cUhOeGhkNUt1S3U1TkhCN244eHh1akFQVTE5amF0RXpJdmlyTjUxUkpuYzZkSnRxQUtGVDEzODgtTi1DQzdndFhTUmVfcXdDQTJvUlB2Y0J0cnRIaUlmZEJ1a2hhdjdaSDVQTXlNTzdCekFJUnN5Mmxzc3lHY0tqbE5BbHZ6ZzVkQnJzenl6UTBvTnFqbjc0Y2RIaGlwQQ?oc=5",
         "peso": 1.0
       }
-    },
-    {
-      "termo": "Compesa",
-      "razao_aumento": 71.4,
-      "gatilho": {
-        "rede": "Imprensa",
-        "fonte": "Márcio Didier",
-        "hora": "2026-12-22T16:21:13Z",
-        "titulo": "Governo de Pernambuco repassa mais R$ 317 milhões da concessão da Compesa aos municípios",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE03V0pvRHFfR0ZwUkM2bzNKQllFaEl1NFpfalhhVkZtT3RiSWpfamxiMzhkclpNaFVNVUlrU3NUZkE1cWtpX0NIajB6a1JlZlFSRGpKTC1RbFJQOU8zUFdPdm9ObldsNXdQUmxwNDdnOTYwLThJ?oc=5",
-        "peso": 1.0
-      }
-    },
-    {
-      "termo": "Niño no Nordeste",
-      "razao_aumento": 64.8,
-      "gatilho": {
-        "rede": "Imprensa",
-        "fonte": "Portal Fala News",
-        "hora": "2026-12-22T09:23:00Z",
-        "titulo": "No Consórcio Nordeste, Raquel Lyra cobra mais recursos federais para enfrentar efeitos do El Niño no Nordeste",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQVBXcWduSnpPXy0td3RZTmk3WEtiN21id1RKX1VpOG5SVTdUbUFNMXZIZVE1YU5xYmFnWHZjTEtzQjFLRjEyUTQ2Y1RhQlEtTDFYYm1KOGRlbTRNU0JvRmYxa2tpNG9KakNHakhVbGRpNUtuQTJRR2JUNl9Kb245YnlqV2wwaGVpQjMyRDdBQzJCZw?oc=5",
-        "peso": 1.0
-      }
-    },
-    {
-      "termo": "Lyra cobra",
-      "razao_aumento": 61.2,
-      "gatilho": {
-        "rede": "Imprensa",
-        "fonte": "Portal Fala News",
-        "hora": "2026-12-22T09:23:00Z",
-        "titulo": "No Consórcio Nordeste, Raquel Lyra cobra mais recursos federais para enfrentar efeitos do El Niño no Nordeste",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQVBXcWduSnpPXy0td3RZTmk3WEtiN21id1RKX1VpOG5SVTdUbUFNMXZIZVE1YU5xYmFnWHZjTEtzQjFLRjEyUTQ2Y1RhQlEtTDFYYm1KOGRlbTRNU0JvRmYxa2tpNG9KakNHakhVbGRpNUtuQTJRR2JUNl9Kb245YnlqV2wwaGVpQjMyRDdBQzJCZw?oc=5",
-        "peso": 1.0
-      }
-    },
-    {
-      "termo": "Raquel Lyra cobra",
-      "razao_aumento": 61.2,
-      "gatilho": {
-        "rede": "Imprensa",
-        "fonte": "Portal Fala News",
-        "hora": "2026-12-22T09:23:00Z",
-        "titulo": "No Consórcio Nordeste, Raquel Lyra cobra mais recursos federais para enfrentar efeitos do El Niño no Nordeste",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQVBXcWduSnpPXy0td3RZTmk3WEtiN21id1RKX1VpOG5SVTdUbUFNMXZIZVE1YU5xYmFnWHZjTEtzQjFLRjEyUTQ2Y1RhQlEtTDFYYm1KOGRlbTRNU0JvRmYxa2tpNG9KakNHakhVbGRpNUtuQTJRR2JUNl9Kb245YnlqV2wwaGVpQjMyRDdBQzJCZw?oc=5",
-        "peso": 1.0
-      }
-    },
-    {
-      "termo": "Meio",
-      "razao_aumento": 61.0,
-      "gatilho": {
-        "rede": "Imprensa",
-        "fonte": "programa do rubão",
-        "hora": "2026-12-22T13:29:46Z",
-        "titulo": "Lula recebe Luciana Santos em meio a articulações para João Campos assumir Ciência e Tecnologia e PCdoB comandar Meio Ambiente",
-        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQUEh1T2xpaEUxZDlPRmw2SW5iUEUzX0ZFaFFYX0Rjdnk1d19rRHI3VlpJLVRxRFNPOHdFRy05ZFppUEl0Wl9zSXpORWQtNkRGNUFZT0RGdXZLTVpVLW9Qc0VXYXdZc0MyYi1XSE05b3RTOTg1cVNseEk1a0F5ZHhpRFZ0eVBFVTdnVVRkUERFLVN2R0ViLTRnUWVRVUFmcWRtaURfZ2xzUGUzbTZCYnRZTllBbVN2U0dGVmoxZzYtdGtnMm5QU3BSdmFNY3A3Vm05Wml2V3NxRzNVR2hBTVd4Um41RkNieWE1YjJfdndEN2w1NUR1?oc=5",
-        "peso": 1.0
-      }
-    },
-    {
-      "termo": "Ambiente",
-      "razao_aumento": 61.0,
-      "gatilho": {
-        "rede": "Imprensa",
-        "fonte": "programa do rubão",
-        "hora": "2026-12-22T13:29:46Z",
-        "titulo": "Lula recebe Luciana Santos em meio a articulações para João Campos assumir Ciência e Tecnologia e PCdoB comandar Meio Ambiente",
-        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQUEh1T2xpaEUxZDlPRmw2SW5iUEUzX0ZFaFFYX0Rjdnk1d19rRHI3VlpJLVRxRFNPOHdFRy05ZFppUEl0Wl9zSXpORWQtNkRGNUFZT0RGdXZLTVpVLW9Qc0VXYXdZc0MyYi1XSE05b3RTOTg1cVNseEk1a0F5ZHhpRFZ0eVBFVTdnVVRkUERFLVN2R0ViLTRnUWVRVUFmcWRtaURfZ2xzUGUzbTZCYnRZTllBbVN2U0dGVmoxZzYtdGtnMm5QU3BSdmFNY3A3Vm05Wml2V3NxRzNVR2hBTVd4Um41RkNieWE1YjJfdndEN2w1NUR1?oc=5",
-        "peso": 1.0
-      }
     }
   ],
   "nuvem": [
     {
       "termo": "Lula",
       "peso_relativo": 100.0,
-      "fatia_pct": 14.85,
-      "fontes_distintas": 26
+      "fatia_pct": 16.83,
+      "fontes_distintas": 29
     },
     {
       "termo": "Flávio",
-      "peso_relativo": 100.0,
-      "fatia_pct": 14.85,
-      "fontes_distintas": 20
+      "peso_relativo": 94.3,
+      "fatia_pct": 15.87,
+      "fontes_distintas": 19
     },
     {
       "termo": "Bolsonaro",
-      "peso_relativo": 90.0,
-      "fatia_pct": 13.37,
-      "fontes_distintas": 18
-    },
-    {
-      "termo": "Flávio Bolsonaro",
-      "peso_relativo": 83.3,
-      "fatia_pct": 12.38,
+      "peso_relativo": 80.0,
+      "fatia_pct": 13.46,
       "fontes_distintas": 17
     },
     {
       "termo": "Raquel",
-      "peso_relativo": 80.0,
-      "fatia_pct": 11.88,
-      "fontes_distintas": 14
+      "peso_relativo": 77.1,
+      "fatia_pct": 12.98,
+      "fontes_distintas": 17
     },
     {
       "termo": "Lyra",
-      "peso_relativo": 80.0,
-      "fatia_pct": 11.88,
-      "fontes_distintas": 14
+      "peso_relativo": 77.1,
+      "fatia_pct": 12.98,
+      "fontes_distintas": 17
     },
     {
       "termo": "Raquel Lyra",
-      "peso_relativo": 80.0,
-      "fatia_pct": 11.88,
-      "fontes_distintas": 14
+      "peso_relativo": 77.1,
+      "fatia_pct": 12.98,
+      "fontes_distintas": 17
+    },
+    {
+      "termo": "Flávio Bolsonaro",
+      "peso_relativo": 74.3,
+      "fatia_pct": 12.5,
+      "fontes_distintas": 16
     },
     {
       "termo": "Willer",
-      "peso_relativo": 56.7,
-      "fatia_pct": 8.42,
+      "peso_relativo": 51.4,
+      "fatia_pct": 8.65,
       "fontes_distintas": 12
     },
     {
       "termo": "Tomaz",
-      "peso_relativo": 50.0,
-      "fatia_pct": 7.43,
+      "peso_relativo": 45.7,
+      "fatia_pct": 7.69,
       "fontes_distintas": 11
     },
     {
       "termo": "Willer Tomaz",
-      "peso_relativo": 50.0,
-      "fatia_pct": 7.43,
+      "peso_relativo": 45.7,
+      "fatia_pct": 7.69,
       "fontes_distintas": 11
     },
     {
+      "termo": "João",
+      "peso_relativo": 37.1,
+      "fatia_pct": 6.25,
+      "fontes_distintas": 13
+    },
+    {
+      "termo": "Campos",
+      "peso_relativo": 37.1,
+      "fatia_pct": 6.25,
+      "fontes_distintas": 13
+    },
+    {
+      "termo": "João Campos",
+      "peso_relativo": 37.1,
+      "fatia_pct": 6.25,
+      "fontes_distintas": 13
+    },
+    {
       "termo": "Bolsonaro e Willer",
-      "peso_relativo": 40.0,
-      "fatia_pct": 5.94,
+      "peso_relativo": 37.1,
+      "fatia_pct": 6.25,
       "fontes_distintas": 10
     },
     {
       "termo": "lavagem de dinheiro",
-      "peso_relativo": 33.3,
-      "fatia_pct": 4.95,
-      "fontes_distintas": 7
-    },
-    {
-      "termo": "João",
-      "peso_relativo": 30.0,
-      "fatia_pct": 4.46,
-      "fontes_distintas": 9
-    },
-    {
-      "termo": "Campos",
-      "peso_relativo": 30.0,
-      "fatia_pct": 4.46,
-      "fontes_distintas": 9
-    },
-    {
-      "termo": "João Campos",
-      "peso_relativo": 30.0,
-      "fatia_pct": 4.46,
-      "fontes_distintas": 9
-    },
-    {
-      "termo": "Virada",
-      "peso_relativo": 26.7,
-      "fatia_pct": 3.96,
+      "peso_relativo": 31.4,
+      "fatia_pct": 5.29,
       "fontes_distintas": 8
     },
     {
+      "termo": "operação da PF",
+      "peso_relativo": 25.7,
+      "fatia_pct": 4.33,
+      "fontes_distintas": 6
+    },
+    {
+      "termo": "Virada",
+      "peso_relativo": 25.7,
+      "fatia_pct": 4.33,
+      "fontes_distintas": 9
+    },
+    {
       "termo": "Virada Recife",
-      "peso_relativo": 26.7,
-      "fatia_pct": 3.96,
+      "peso_relativo": 25.7,
+      "fatia_pct": 4.33,
+      "fontes_distintas": 9
+    },
+    {
+      "termo": "Meio",
+      "peso_relativo": 22.9,
+      "fatia_pct": 3.85,
+      "fontes_distintas": 8
+    },
+    {
+      "termo": "Ambiente",
+      "peso_relativo": 22.9,
+      "fatia_pct": 3.85,
+      "fontes_distintas": 8
+    },
+    {
+      "termo": "Meio Ambiente",
+      "peso_relativo": 22.9,
+      "fatia_pct": 3.85,
+      "fontes_distintas": 8
+    },
+    {
+      "termo": "TSE",
+      "peso_relativo": 22.9,
+      "fatia_pct": 3.85,
+      "fontes_distintas": 8
+    },
+    {
+      "termo": "Recife 2027",
+      "peso_relativo": 22.9,
+      "fatia_pct": 3.85,
+      "fontes_distintas": 8
+    },
+    {
+      "termo": "Virada Recife 2027",
+      "peso_relativo": 22.9,
+      "fatia_pct": 3.85,
       "fontes_distintas": 8
     },
     {
       "termo": "Quaest",
-      "peso_relativo": 23.3,
-      "fatia_pct": 3.47,
+      "peso_relativo": 20.0,
+      "fatia_pct": 3.37,
       "fontes_distintas": 7
-    },
-    {
-      "termo": "Meio",
-      "peso_relativo": 23.3,
-      "fatia_pct": 3.47,
-      "fontes_distintas": 7
-    },
-    {
-      "termo": "Ambiente",
-      "peso_relativo": 23.3,
-      "fatia_pct": 3.47,
-      "fontes_distintas": 7
-    },
-    {
-      "termo": "Meio Ambiente",
-      "peso_relativo": 23.3,
-      "fatia_pct": 3.47,
-      "fontes_distintas": 7
-    },
-    {
-      "termo": "operação da PF",
-      "peso_relativo": 23.3,
-      "fatia_pct": 3.47,
-      "fontes_distintas": 5
-    },
-    {
-      "termo": "Recife 2027",
-      "peso_relativo": 23.3,
-      "fatia_pct": 3.47,
-      "fontes_distintas": 7
-    },
-    {
-      "termo": "Virada Recife 2027",
-      "peso_relativo": 23.3,
-      "fatia_pct": 3.47,
-      "fontes_distintas": 7
-    },
-    {
-      "termo": "Victor",
-      "peso_relativo": 23.3,
-      "fatia_pct": 3.47,
-      "fontes_distintas": 5
-    },
-    {
-      "termo": "Marques",
-      "peso_relativo": 23.3,
-      "fatia_pct": 3.47,
-      "fontes_distintas": 5
-    },
-    {
-      "termo": "Victor Marques",
-      "peso_relativo": 23.3,
-      "fatia_pct": 3.47,
-      "fontes_distintas": 5
     },
     {
       "termo": "Alckmin",
       "peso_relativo": 20.0,
-      "fatia_pct": 2.97,
+      "fatia_pct": 3.37,
+      "fontes_distintas": 7
+    },
+    {
+      "termo": "Luciana",
+      "peso_relativo": 17.1,
+      "fatia_pct": 2.88,
       "fontes_distintas": 6
     },
     {
-      "termo": "TSE",
-      "peso_relativo": 20.0,
-      "fatia_pct": 2.97,
+      "termo": "Santos",
+      "peso_relativo": 17.1,
+      "fatia_pct": 2.88,
+      "fontes_distintas": 6
+    },
+    {
+      "termo": "Luciana Santos",
+      "peso_relativo": 17.1,
+      "fatia_pct": 2.88,
       "fontes_distintas": 6
     },
     {
       "termo": "PF mira",
-      "peso_relativo": 20.0,
-      "fatia_pct": 2.97,
+      "peso_relativo": 17.1,
+      "fatia_pct": 2.88,
       "fontes_distintas": 6
     },
     {
-      "termo": "Natal",
-      "peso_relativo": 20.0,
-      "fatia_pct": 2.97,
-      "fontes_distintas": 4
+      "termo": "Victor",
+      "peso_relativo": 17.1,
+      "fatia_pct": 2.88,
+      "fontes_distintas": 5
     },
     {
-      "termo": "Corrida",
-      "peso_relativo": 20.0,
-      "fatia_pct": 2.97,
+      "termo": "Marques",
+      "peso_relativo": 17.1,
+      "fatia_pct": 2.88,
+      "fontes_distintas": 5
+    },
+    {
+      "termo": "Victor Marques",
+      "peso_relativo": 17.1,
+      "fatia_pct": 2.88,
+      "fontes_distintas": 5
+    },
+    {
+      "termo": "Clint",
+      "peso_relativo": 17.1,
+      "fatia_pct": 2.88,
       "fontes_distintas": 1
     },
     {
-      "termo": "Blogueiras8",
-      "peso_relativo": 20.0,
-      "fatia_pct": 2.97,
+      "termo": "Eastwood",
+      "peso_relativo": 17.1,
+      "fatia_pct": 2.88,
       "fontes_distintas": 1
     },
     {
-      "termo": "Corrida Das Blogueiras8",
-      "peso_relativo": 20.0,
-      "fatia_pct": 2.97,
+      "termo": "Clint Eastwood",
+      "peso_relativo": 17.1,
+      "fatia_pct": 2.88,
       "fontes_distintas": 1
     },
     {
-      "termo": "Aysha",
-      "peso_relativo": 18.0,
-      "fatia_pct": 2.67,
+      "termo": "Master",
+      "peso_relativo": 15.4,
+      "fatia_pct": 2.6,
       "fontes_distintas": 1
     },
     {
-      "termo": "sky ferreira",
-      "peso_relativo": 17.0,
-      "fatia_pct": 2.52,
+      "termo": "Chef",
+      "peso_relativo": 15.4,
+      "fatia_pct": 2.6,
       "fontes_distintas": 1
     },
     {
-      "termo": "Brasil",
-      "peso_relativo": 16.7,
-      "fatia_pct": 2.48,
-      "fontes_distintas": 4
+      "termo": "Master Chef",
+      "peso_relativo": 15.4,
+      "fatia_pct": 2.6,
+      "fontes_distintas": 1
     },
     {
-      "termo": "Compesa",
-      "peso_relativo": 16.7,
-      "fatia_pct": 2.48,
+      "termo": "Chef BR",
+      "peso_relativo": 15.4,
+      "fatia_pct": 2.6,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "Master Chef BR",
+      "peso_relativo": 15.4,
+      "fatia_pct": 2.6,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "MCTI",
+      "peso_relativo": 14.3,
+      "fatia_pct": 2.4,
       "fontes_distintas": 5
     },
     {
       "termo": "Ciência",
-      "peso_relativo": 16.7,
-      "fatia_pct": 2.48,
+      "peso_relativo": 14.3,
+      "fatia_pct": 2.4,
       "fontes_distintas": 5
     },
     {
-      "termo": "Luciana",
-      "peso_relativo": 16.7,
-      "fatia_pct": 2.48,
+      "termo": "Ministério",
+      "peso_relativo": 14.3,
+      "fatia_pct": 2.4,
       "fontes_distintas": 5
     },
     {
-      "termo": "Santos",
-      "peso_relativo": 16.7,
-      "fatia_pct": 2.48,
+      "termo": "admite ação",
+      "peso_relativo": 14.3,
+      "fatia_pct": 2.4,
       "fontes_distintas": 5
-    },
-    {
-      "termo": "Luciana Santos",
-      "peso_relativo": 16.7,
-      "fatia_pct": 2.48,
-      "fontes_distintas": 5
-    },
-    {
-      "termo": "Charli",
-      "peso_relativo": 14.0,
-      "fatia_pct": 2.08,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "repassa R",
-      "peso_relativo": 13.3,
-      "fatia_pct": 1.98,
-      "fontes_distintas": 4
-    },
-    {
-      "termo": "Câmara",
-      "peso_relativo": 13.3,
-      "fatia_pct": 1.98,
-      "fontes_distintas": 4
     }
   ]
 }
