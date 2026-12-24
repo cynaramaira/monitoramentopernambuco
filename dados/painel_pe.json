@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-24T01:54:29Z",
-  "total_analisado": 185,
+  "atualizado_em": "2026-12-24T08:47:09Z",
+  "total_analisado": 179,
   "x_recife": [
     {
       "termo": "#btsbestband",
@@ -11,155 +11,155 @@
       "ruido": false
     },
     {
-      "termo": "#BTSPavedTheWay",
-      "posicao": 2,
-      "variacao": "=",
-      "direcao": "igual",
-      "url": "https://x.com/search?q=%23BTSPavedTheWay",
-      "ruido": false
-    },
-    {
       "termo": "#btsdisband",
-      "posicao": 3,
+      "posicao": 2,
       "variacao": "=",
       "direcao": "igual",
       "url": "https://x.com/search?q=%23btsdisband",
       "ruido": false
     },
     {
-      "termo": "#baixadasantistatwt",
+      "termo": "Natal",
+      "posicao": 3,
+      "variacao": "=",
+      "direcao": "igual",
+      "url": "https://x.com/search?q=Natal",
+      "ruido": false
+    },
+    {
+      "termo": "#BTSPavedTheWay",
       "posicao": 4,
       "variacao": "=",
       "direcao": "igual",
+      "url": "https://x.com/search?q=%23BTSPavedTheWay",
+      "ruido": false
+    },
+    {
+      "termo": "Clint Eastwood",
+      "posicao": 5,
+      "variacao": "=",
+      "direcao": "igual",
+      "url": "https://x.com/search?q=Clint%20Eastwood",
+      "ruido": false
+    },
+    {
+      "termo": "#RobertoCarlosNaGlobo",
+      "posicao": 6,
+      "variacao": "=",
+      "direcao": "igual",
+      "url": "https://x.com/search?q=%23RobertoCarlosNaGlobo",
+      "ruido": false
+    },
+    {
+      "termo": "Christmas",
+      "posicao": 7,
+      "variacao": "+1",
+      "direcao": "sobe",
+      "url": "https://x.com/search?q=Christmas",
+      "ruido": false
+    },
+    {
+      "termo": "Noel",
+      "posicao": 8,
+      "variacao": "-1",
+      "direcao": "cai",
+      "url": "https://x.com/search?q=Noel",
+      "ruido": false
+    },
+    {
+      "termo": "felipe neto",
+      "posicao": 9,
+      "variacao": "=",
+      "direcao": "igual",
+      "url": "https://x.com/search?q=felipe%20neto",
+      "ruido": false
+    },
+    {
+      "termo": "Rio de Janeiro",
+      "posicao": 10,
+      "variacao": "=",
+      "direcao": "igual",
+      "url": "https://x.com/search?q=Rio%20de%20Janeiro",
+      "ruido": false
+    },
+    {
+      "termo": "#baixadasantistatwt",
+      "posicao": 11,
+      "variacao": "+1",
+      "direcao": "sobe",
       "url": "https://x.com/search?q=%23baixadasantistatwt",
       "ruido": false
     },
     {
-      "termo": "Chay Suede",
-      "posicao": 5,
+      "termo": "Samanta",
+      "posicao": 12,
       "variacao": "NOVO",
       "direcao": "novo",
-      "url": "https://x.com/search?q=Chay%20Suede",
+      "url": "https://x.com/search?q=Samanta",
+      "ruido": false
+    },
+    {
+      "termo": "sky ferreira",
+      "posicao": 13,
+      "variacao": "NOVO",
+      "direcao": "novo",
+      "url": "https://x.com/search?q=sky%20ferreira",
       "ruido": false
     },
     {
       "termo": "Kanu",
-      "posicao": 6,
-      "variacao": "NOVO",
-      "direcao": "novo",
+      "posicao": 14,
+      "variacao": "-1",
+      "direcao": "cai",
       "url": "https://x.com/search?q=Kanu",
       "ruido": false
     },
     {
       "termo": "Goiás",
-      "posicao": 7,
-      "variacao": "-2",
-      "direcao": "cai",
+      "posicao": 15,
+      "variacao": "=",
+      "direcao": "igual",
       "url": "https://x.com/search?q=Goi%C3%A1s",
       "ruido": false
     },
     {
-      "termo": "Marco Aurélio de Carvalho",
-      "posicao": 8,
-      "variacao": "NOVO",
-      "direcao": "novo",
-      "url": "https://x.com/search?q=Marco%20Aur%C3%A9lio%20de%20Carvalho",
-      "ruido": false
-    },
-    {
-      "termo": "Ademir",
-      "posicao": 9,
-      "variacao": "NOVO",
-      "direcao": "novo",
-      "url": "https://x.com/search?q=Ademir",
-      "ruido": false
-    },
-    {
-      "termo": "Feliz Natal",
-      "posicao": 10,
-      "variacao": "-2",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=Feliz%20Natal",
-      "ruido": false
-    },
-    {
-      "termo": "Rio de Janeiro",
-      "posicao": 11,
-      "variacao": "-4",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=Rio%20de%20Janeiro",
-      "ruido": false
-    },
-    {
-      "termo": "#MarinaSilvaNoMMA",
-      "posicao": 12,
-      "variacao": "-2",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=%23MarinaSilvaNoMMA",
-      "ruido": false
-    },
-    {
-      "termo": "Ministério da Justiça",
-      "posicao": 13,
-      "variacao": "NOVO",
-      "direcao": "novo",
-      "url": "https://x.com/search?q=Minist%C3%A9rio%20da%20Justi%C3%A7a",
-      "ruido": false
-    },
-    {
-      "termo": "Cambridge",
-      "posicao": 14,
-      "variacao": "-3",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=Cambridge",
-      "ruido": false
-    },
-    {
       "termo": "Calor 5",
-      "posicao": 15,
-      "variacao": "-9",
-      "direcao": "cai",
+      "posicao": 16,
+      "variacao": "=",
+      "direcao": "igual",
       "url": "https://x.com/search?q=Calor%205",
       "ruido": false
     },
     {
-      "termo": "Samuel Xavier",
-      "posicao": 16,
-      "variacao": "NOVO",
-      "direcao": "novo",
-      "url": "https://x.com/search?q=Samuel%20Xavier",
-      "ruido": false
-    },
-    {
-      "termo": "Paramount",
-      "posicao": 17,
-      "variacao": "-5",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=Paramount",
-      "ruido": false
-    },
-    {
       "termo": "Listing ID",
-      "posicao": 18,
-      "variacao": "-9",
-      "direcao": "cai",
+      "posicao": 17,
+      "variacao": "+1",
+      "direcao": "sobe",
       "url": "https://x.com/search?q=Listing%20ID",
       "ruido": false
     },
     {
-      "termo": "Lali",
-      "posicao": 19,
-      "variacao": "=",
-      "direcao": "igual",
-      "url": "https://x.com/search?q=Lali",
+      "termo": "Dia 23",
+      "posicao": 18,
+      "variacao": "+3",
+      "direcao": "sobe",
+      "url": "https://x.com/search?q=Dia%2023",
       "ruido": false
     },
     {
-      "termo": "Core",
+      "termo": "Charli",
+      "posicao": 19,
+      "variacao": "+3",
+      "direcao": "sobe",
+      "url": "https://x.com/search?q=Charli",
+      "ruido": false
+    },
+    {
+      "termo": "louis tomlinson",
       "posicao": 20,
-      "variacao": "-7",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=Core",
+      "variacao": "=",
+      "direcao": "igual",
+      "url": "https://x.com/search?q=louis%20tomlinson",
       "ruido": false
     }
   ],
@@ -167,26 +167,14 @@
     {
       "termo": "Pernambuco",
       "volume": "Últimas 12h",
-      "manchete": "G1: Onda de calor classificada como ‘grande perigo’ pode atingir 24 municípios do interior de Pernambuco",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNOUR5NkU3TVJhRVFfazJZbG40eXd5cnc2VU9pZXEyelBlOEU5M0RwR0ZNd2pYVVVtaFFWc3ZxdmxuaWNwdVlKMGVOeTlxMlFZZlI4TE9rVjFjTDh3R2hVa05zWnhyLWZuXzBXdjJ1Y3QxQllNa3c4WVI5SkFmX2F0R2hESlozZk9ReVh0Qk5MVnBzb1VLM1ZRcC1yTW5taU5oT1Q4ZlF4T09NdVFIbGVFenNFWHlrSTJuZWcwa2pJWlQxZ21iQmVaNmJ3U3VxZzV1amVNY09fWHhwdnFodWdSM1hvekQtWlo0b1AzODlJSy1WQdIBgAJBVV95cUxQcS1USWpNNE5TbFFLZFZtTzVZNTVtZDVHcEo3dUhmdnR0akFaOVdaZG1oVmg2dmxMeTg5WUdEMmZGc1g1aFRVTUdKSWFXZ3U4RUNpVEV0ejZnVG1Vc01fZFQwOHhoYmkwb2NLUjVMTVFLTUV1S3NlZFNpdE9WTXJQNHNuTndFU2trek5fS2tlcFVOd1BnbGVmbmJRMGh4eXAwRUlTMnI1cWdzWjBWSEhrRGhCQUhQVTRDMEdZRlRjRzJ3OEYydlpkOTZqTUw3alFwLU1lMnZ5aFIybUFFZ3pmX1FRUEtIUUJJN3VxbnNlOTFpS1ROVHlaUUpVRWQ5Zmkt?oc=5"
+      "manchete": "G1: Pernambuco proíbe ligações de telemarketing fora do horário comercial; entenda lei e saiba como denunciar",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWXpSM09DOHB0R0JWNUZpbTJhaGlVZjd4OW5EcDU2UXBWNDM4bHFQdzY4ZkZQUDVjblVKb2xzNkdKbkRLRnpwZlk4Z2RRZXF1NDBSYzNManhqTkNCbGlaTmxrdzJaS2dRLTc0bnVScGNLbE1wOWxpVFI2anNtNHNoRkhreXpVNll3NDkxLS01QWNnWDdVTUhEc3hrU2xuZHpyMG9ybk5VdUtRTmw0SkdjeHpXOWhNZ1hHNTRHOFdIaXJCNzk1RFRxSNIB1wFBVV95cUxQNTBJRkFySjVZQVdyRUFOMWJtVXc2bzNsNTBUWDFGbTZWcTJtYXJWVlhuaVNjcjZwdFNRXzZ4dDM5V3Z5R0tPaERlTE1DUGRkYld2V1lpdlB4M2JyaUtYT0FVejdQQ05ZN1R0TmhtdHZNTUZBQ2NRbFhwX1J3U2dDZWg4VWRlaEx1Wmg0LXlVcGp3VFExaGVLbW5Vd3lKUTZfUlMyN0dpZVBySWlTTWdOeEdWamRNdkRCMXJpQjdtbWtQck03bGs4Ymg3SnUzbDFDQkU4UW5wQQ?oc=5"
     },
     {
       "termo": "Pernambuco",
       "volume": "Últimas 12h",
-      "manchete": "Folha de Pernambuco: Pernambuco amplia apoio a atletas e investimentos na formação esportiva em 2026",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWFJCaXpnNVpLenl1MFNwbDlkeXdpd2M0Z2wzWlpfdnhIQ0U2dE5JMjEydElNNkZLb1dKdVZ0Ni1LeV9naTFGT1JoazdIM2xvVV9hU2xWcWdIdFpIWHdnN3dSdnJ2UEJqbzg5ZnQ1cTBHazY5bzNidjZaaDRIaVYzcjJIZzgyWlNwa1g1RmtRUjR3NDh2VWFjY1pWY1U1Q0ZiTjN4U255YVFNQTJ0TUhFQW4wUQ?oc=5"
-    },
-    {
-      "termo": "Pernambuco",
-      "volume": "Últimas 12h",
-      "manchete": "PSD - Partido Social Democrático: Pernambuco: cidades recebem recursos para saneamento - PSD",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbmcxSHJDdC1QYk85NWVFTDlSVTZoOE0ydzlUOWdYNTQzdGROQURUdkprMlJna3lwRlZYNWQ2a1BsdGFQS3JMNDZfcjdaU3UzcTlJWVNyTTk3eE93QXcwcTlnRF9UWnlvcE8zaDdQUWVOZGY0TUxUYWNsbjlJZ01tTTlNc195X1E?oc=5"
-    },
-    {
-      "termo": "Pernambuco",
-      "volume": "Últimas 12h",
-      "manchete": "Brasil 61: PERNAMBUCO: programa de inclusão digital soma 11.055 formações em cursos gratuitos de tecnologia",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWUJUT0p4LTNnaHRReFhOQWh3cWtSR0x3RDdJMlFBWWJvdFVTeHgyc1VkYm9BN25OT1hDTDZ2WUZUYVQ5allWVDZ6d0NwVnVENURZZ0xrVVo3c2MxRXV4LWNIWGxmMDREV1dCdzVPRndBd29uUFBHSmE1RVJIekpSQW4xaXhCT0dpZHZ2dVFRcHMydldDb2pRbTRxSWw4RWRET0VfV21ZWXpvemFRR3loTVdESGk2c25ONlg5R0RQdTdYZHMtazdEa9IBzgFBVV95cUxNUnBZTXJTRmRyeWhhMWpKQWhLNEhoMndNS212WG5wRXdxa25rX0o4TExpR0VtYVpoX0FnSm4xWF9pcVk0WExvak5nQlBERVNSSXFKTGlndF9yREFvZGVqN0w5YmRYaGlobVBhbDBNOFl1cHo0eHVwLWU0V2dUQW1IaVZWcVFnRGw0QV92SEp3Z0VBdVYxVW1nQjFjTXU4aEtJeDEwaUhUSzc3cUZvU0c3MENGSFFzcFA4aDlBVC1rUnotNFc1WlBCR0h4bUNDZw?oc=5"
+      "manchete": "Folha PE: Pernambuco amplia apoio a atletas e investimentos na formação esportiva em 2026",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWFJCaXpnNVpLenl1MFNwbDlkeXdpd2M0Z2wzWlpfdnhIQ0U2dE5JMjEydElNNkZLb1dKdVZ0Ni1LeV9naTFGT1JoazdIM2xvVV9hU2xWcWdIdFpIWHdnN3dSdnJ2UEJqbzg5ZnQ1cTBHazY5bzNidjZaaDRIaVYzcjJIZzgyWlNwa1g1RmtRUjR3NDh2VWFjY1pWY1U1Q0ZiTjN4U255YVFNQTJ0TUhFQW4wUdIBtwFBVV95cUxNMmZtUmhkTFhKemctcEs4Z2pTNVZ2VFBIRHZTbXFvUmJrM0J4T21PV3hjTkdwYTBIVFZHQ3hRQVp3MFV5dnFLSWlsRmFGaTZLYm91bUVRLU9zM0VqMnVPWWo0a0lHTTVQc2J5WURDcW9TM1RRb1VGb0N2WUk3bFNKcHNsZVNsczRra2FLUDdKelNtb3lpdGFhSGRHZ0NKNnpkRWtPaWdiSUpGVFVWNEEtVE1IWnFHRjQ?oc=5"
     },
     {
       "termo": "Pernambuco",
@@ -195,82 +183,64 @@
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOU1FaemlESWxWWGt2a2xzZEtGSXBMX0FpYWhfUU95elBIMGtUYmh2R00ycUFvd2phWU1wTzNmeGJJaVAzSXdRTkNES0tmM1IxaklZTFF4RWtCTWc4OWRQaHpfZmU4d1lSTVRFem40UTB3bUtzY0pwTjh6SnpVYTlwYVNHWENJMHlqQlE0SDRwY2RZcXlCbWJsZ1ZWTFVzeWdVdW9lMUhCY3B3R3pkU0dnZnNhbnBvemdFWjhtNU5RRTN5NXJXT0pr?oc=5"
     },
     {
-      "termo": "Recife",
+      "termo": "Pernambuco",
       "volume": "Últimas 12h",
-      "manchete": "Agência Brasil: Espetáculo Baile do Menino Deus estreia temporada no Recife | Radioagência Nacional",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQeHBqdVZ0VFN0T2hJWE5ybVVWN3NTeDVGRHpSQ21GWTlRMVpqQXROOXdUMmNGYzVqbnphcVp2c0lhUGRiRG9rVV9PWElkZ2MzSkdGUE5KV1M1Y3F6MEFjeTVDZkRVTUV4bmNwM3dwaHZZX3JMVzhuQVpyTU9iWkFIcjN3c1FESDVmM0ZLdnZOMVNhN19ybTZneWszcXJha3Z3czVwakk5VWZ0Uzd5aFI4eGh0TEJoVXhab1pRQV9kTnpvdVM5VVU4VVZmUWpIRHd6MWc?oc=5"
+      "manchete": "Brasil 61: PERNAMBUCO: programa de inclusão digital soma 11.055 formações em cursos gratuitos de tecnologia",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWUJUT0p4LTNnaHRReFhOQWh3cWtSR0x3RDdJMlFBWWJvdFVTeHgyc1VkYm9BN25OT1hDTDZ2WUZUYVQ5allWVDZ6d0NwVnVENURZZ0xrVVo3c2MxRXV4LWNIWGxmMDREV1dCdzVPRndBd29uUFBHSmE1RVJIekpSQW4xaXhCT0dpZHZ2dVFRcHMydldDb2pRbTRxSWw4RWRET0VfV21ZWXpvemFRR3loTVdESGk2c25ONlg5R0RQdTdYZHMtazdEa9IBzgFBVV95cUxNUnBZTXJTRmRyeWhhMWpKQWhLNEhoMndNS212WG5wRXdxa25rX0o4TExpR0VtYVpoX0FnSm4xWF9pcVk0WExvak5nQlBERVNSSXFKTGlndF9yREFvZGVqN0w5YmRYaGlobVBhbDBNOFl1cHo0eHVwLWU0V2dUQW1IaVZWcVFnRGw0QV92SEp3Z0VBdVYxVW1nQjFjTXU4aEtJeDEwaUhUSzc3cUZvU0c3MENGSFFzcFA4aDlBVC1rUnotNFc1WlBCR0h4bUNDZw?oc=5"
     },
     {
       "termo": "Recife",
       "volume": "Últimas 12h",
-      "manchete": "Blog Cenário: Ministro José Múcio recebe maior honraria concedida pela Prefeitura do Recife",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSTNINGdoQ1lSZjJ2QnhpTnY3YkNLZ3dTekNPVUVGR2d6QXN0WjFfV3ExVHBwV0hfUDFpUHpSSHJZZWVXZ05ERE9jMmllOThZODUtQTFnYjY5VHlOR3daMHdlXzhNTjhfSFBWLUZ4WUJraVlCVE1lYmVqRmdiMkljaEFtMl9NS3FjcTNfT1NDTW9rZnVkVmc5ZkZxU2ZMSTNNcGRVb2M4UkFCLXk5dmpsZWJtVWtwZw?oc=5"
+      "manchete": "G1: Previsão do tempo hoje para o Recife (PE): Sol, com chuva de manhã e diminuição de nuvens à tarde; noite com muita nebulosidade",
+      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQUXVoaTNWYTNtRWJOQndrcElMd0tyc0lHVEJFaUdyV0ZmakNuU1JUeVpPVV8wdnhlZ0pNVXJ3RzZ2Tlc0REZXRXFVTWN1eHJ0QVJwenpvWjIycUx3RUoycmZEUXlqUzd0UXlIN2hZZ1E2YXFIQk9yR0d1bWhMbllpMVFYRHlHWjZCcDdRdUpadW9QRmNvVkVaY1hDRFVpaWk2M0FnYjIyRnUtRDUwa1FqTXhUTmpHMTJpVUlCOURwNHpzS2cydUxfd2pZZ1ZvZUg2SXFjYnMwUHFhb1otSTNiZkhoaDF1SkJ2bDN1ZG1TZ0JTN2hLQUtRTFI0VkdQY2tqbnVrWlh4bFlObUVVUDVkR1NrVmRiR1dxWWFPR3BuYXRxbW1HSGpR0gG2AkFVX3lxTE45OVJxMGpET28zeEdaSmVIY3JBUGEyV3Z3em96RHUtdGdtOTZpRDBuRXNKS2pHNkdhbmh4TFZyNXdZUFFiZi0wbWVXdHYyREs0VWpIQXFaenc3WV9oR0tRQW5KbFBIa2duUGJyRVFDelVGQVNjZ0FCY0lPM3dOVTNzbFdQMHhiaDNIeW9IUUY2VmROWVlQdW05WEZEZjk5YjcwTEJPZ2ptUFZaQTducDBFb05lSG1BZkZpZDl5U0VXLTgzUjRfOU5iR3F3WDhna21meHNEd01DcG84TnVIbXhXaG9NVEJCVjhhZy1LY2hsZ0ExRXB5RTRRWS1zZlB4OGJjSEttR0U0Q0pCVDdZb0JZYW9UTXJhX0h0ajRDSndBR3pyRV9obURJS3V1YWlMOXh6SEZMc3c?oc=5"
     },
     {
       "termo": "Recife",
       "volume": "Últimas 12h",
-      "manchete": "TV Guararapes: Hospital de Areias amplia em quase 150% capacidade de exames no Recife",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRVhhNGZoanI3a3N1V3hIN2YyRHBmTTNlV0d4aHBzeGg3VVFZNW0tbGtPSFN6NGl5OXRRY1U5UU1nd2d1cHc4ZzJwRTljTDFMZWVRd0QxX1RVQk04NkFGR0UybmlSRHlmbDlpeXB1dHNBcUpCM09HRnkyUWNaekEwSjFCYWhVUGk5cy1xYjlxZml2YXBWVWxwdkdBYUplZHlnUEJ4bnVNU2JjcVRSQk1SUldkbXBacUNtbzRRMjVPRzhGSm00VExB?oc=5"
+      "manchete": "IFPE: Divulgado resultado final do edital PIBEX 2026 – Campus Recife",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPb3J4MGMxWksydlpDcmlPOFZfZjZtZUcyVmptdEExdmpRaGFNRVR0OFlXVlFGNTJNVnVMUVIycXBMX1BrYzJJZHZHRFJSYzNuWFBkRzBJb1FJR19ydDlvS1JlWkdScTZTVVFVM2ctQU9lQnVBLWRBN1pPLUo5MHh6TU1QTTFGU0NuQTVzNDFRX2xmcWJx?oc=5"
     },
     {
       "termo": "Recife",
       "volume": "Últimas 12h",
-      "manchete": "Ingresso.com: Sobre o filme Recife Assombrado 2 - A Maldição De Branca Dias",
-      "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQUnBvaXUzNFlKRUVETXpUamgzaWVfRW9TdjhENEI2WllQZjgwelhnUzY2cy05MXVWb1BMU0RrV2dYemVIT0NiM0xwRkZqeEdwYmtmVjVCMjZIdFI1QUtvYWFZclc5M0RxZl91NzQ2RXlFVlZJMENTVjlybFBkbFRzcU5TUEN1NUhxVElTcXhuajhRQ1IwSlRsSHZUenVNSHE4TTgwVXlBb0xtMUFlemlpWmFWdFBXUXh5WUhwVzk1RzFYckFBNFBnX3hhcnR6dXpjNmtsMWdqYTFJMFhKMVFJbFRfRlZ1a0FPeFNxSlFpcmpaQWRvbndkZnNPZTRTZE04U09OSG5IVU54dzBrWXprVVBpZ1FoUWZHNmVDS3VoVGQ1bXFWTHlJSjAtS2pWMGhTSG9nTE8xWTZiRkZSRDNTS1BQN3U?oc=5"
+      "manchete": "Clima ao vivo: Clima ao Vivo em Recife | Câmera do tempo - veja agora - Clima ao Vivo",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5QVk01b05lbHMxdzJqT0hsWHN4emlLZzVuX0QwbmIta1FHVWRMQUx1N3RLUE5lQm91bEpBYWNuYnRvR294Uk9UbVdjNzVVMHZUSXlnZHBMdVh4MjkyT2x1Ty10YWdwVXpqXzlOeHVDdVl1alM5VFRRWTNxX1I?oc=5"
+    },
+    {
+      "termo": "Recife",
+      "volume": "Últimas 12h",
+      "manchete": "Flightradar24: Recife (REC) (SBRF) passenger reviews",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRDAxckhQR1JnNndXT1pDSU9RQkZsT1lEYS1ITzJDb0lVUU1JdU4xcnVvalQ0eFhocXpjbXExSzEzWTI3amV3M0xtWXU3REpCUF9iZU1zRV9Xb1l1ckZoWlJTYjI3ZmhUWW1BdmtSWUlST0lqZncweXliam5lbWVRZVJtMkg?oc=5"
     },
     {
       "termo": "Região Metropolitana do Recife",
       "volume": "Últimas 12h",
-      "manchete": "G1: Homem suspeito de matar companheira em Mossoró é preso em Pernambuco",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaVpiRnRxMXdvOTJIYzZrSDR0X25JUEs0OUwzWS0tSDJRMkZleUYzbzJvYWVqbGktMElNSjZMOGQwWWxybTJueWhEUWJOeG1hYkdnTmFoUkJEVTVod0VFS1YxRldJVXRxQmV3c1VubXZEel9KcEZWMXlDNjNVT2Z6cmhrUWt6ZkFxVHlRSXZxY3E1REd4TFRCVUNWOGFPa3JlTTB1c190YkJHLVA1RDZFRU92aVlJSXRGQ0xFUU9qMTR2Q1NaS1E5WUZtVEZXc2JsSjZR0gHiAUFVX3lxTFB5RXp4TEJUUl90aUZCZXhhdllIOTNCRGdJVHhUOVh2RnFmU0lxZlpVeDl1NlpZQlZteTZMdlJJNDR2TE5wMWxBVnFtQ2dsaXlrc2E1RnFXWXBuZkJwbnlCSWN4SzRwbnFKSTV2eWZpZVFNcmdKWXVKOG1jNnpHRVZ0eld6c2IwWWRZWEZfNGpudk5QNzhrdkUwUjhGUm9GZ0FLaUZIN1FkdWtHS2lZb3FYVXlBNmlrNXJiOFhrdGVqbEpEdmZDa1AzOGV0NmNhWnU3ZXVzSkV6aTQ4T1BaaWdQVEE?oc=5"
-    },
-    {
-      "termo": "Região Metropolitana do Recife",
-      "volume": "Últimas 12h",
-      "manchete": "Folha de Pernambuco: RMR registra menor prévia da inflação do país em dezembro, aponta IBGE",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcWg0MEJ6dWR5LUltalVNRmJpbkM4QkxsZmUtZ2ZDWXc0dWplSDJvTmhZNmV6ejRSaXU5UWNITFNEVjk3VTZ1NVBaRk96ZVNVbzhULWpzdVY3SHpmNWxoWFY0Nzg3Rm5EWTFPa2lDSzFITlZGUE5vTk5KNUVlNTQyYmlBaUpaWWZlVS1wUGJNMnVUY1BEUTN3REhVWWlwRkhoRVVOSTVySkN1OXlialJscEVVWdIBtwFBVV95cUxOeE5EbHNMTmRPZlppNXg4ZUI0S0dVT0MyRXdTOUtkTGtwODRDUWF3cDlwTk9POGY0bExIYTh5UFBwM3V4emxQSW5oUUxXbXktY0U4M21zcGhwMHJtY3p1eS1VUjl4cmJPRGlVeVc3Q3ZpYTFWZG82eEtBUW9LRFNtOWp5UFZwcnQ1Q3FhWEVHeXJ1aHpNMDliNkd4Umgwd3ZxT25FNGlFUTU2LUx1eUdNUk5aZHAtU0k?oc=5"
-    },
-    {
-      "termo": "Região Metropolitana do Recife",
-      "volume": "Últimas 12h",
-      "manchete": "Jornal do Commercio: Aumento das passagens de ônibus: Custo político do reajuste de quase 17% na tarifa da RMR precisa ser dividido com as prefeituras, principalmente o Recife",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxObWNxa0ZTTThMLVg4UHB1MWNJYzUzT3BTV2ZnVUdMZVplQmF2OWd6Y1QzZkctWlFvSlVDSFBLQWk4WHptTmtPWUtfYmUwU29YVHZNY20yNWVlaEE3YVExRFFvQzJFTWF3Y2VveDduM0Jqa0RDYk9SYW1vTEFXb1F4NUdxaXBhN3BRTUlsR3pBUnl1Mk5XZ3lteEpNamVkRXlOVExrZHQ5U0ZqYUdwRjdVTzVaZDUyZlJzZkNBbVhaSzU0Nk5QNFJPQlpVZG9ncWpwaWlBTGZjb2RYRFZ3UnJZVW42aVJxM1NpMktkaDlpVXpFejFreDlB?oc=5"
-    },
-    {
-      "termo": "Região Metropolitana do Recife",
-      "volume": "Últimas 12h",
-      "manchete": "Terra: Super operação da PM apreende 34 armas e mais de 4 mil porções de drogas na Região Metropolitana do Recife",
-      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxONkZuT2NweVNYQm1oOW90aTMyWjN6R3BTaWV1THZWc1BCTHk3ZWg3eUxiYk9uXzBjcFR1RWduVmY2NDdVc3BzX3QxaWMtZUg3d0FPMkVlN2VTVHpObWRSN1Y3SHdFQ0VIX1YxRE95emV4VnBJQVRvNWNxOTdSVGQ0MktZRW5nNklCWmxMRDlSdWpIZ0ViN2V4TzI3cjVtX2ZJeUlSU3VENHdmaHRTYk04Yjc0a3lpMmEtTDhhMHlXOXFFNDMxNjEwLWpTdnFlMVhqandhd0ItY3FkQWFYNU53XzM3NFlMc0FPU0NmenhPd3QwakR5aHpuUi0tWE1od252NUl5TUhXbVNMTzlLZkJ1T2JHOHAxVl9yOXRwb1QxU09XcGNYSnM4aA?oc=5"
+      "manchete": "liberdade.com.br: Homem suspeito de feminicídio no Rio Grande do Norte é preso em pousada no Grande Recife",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWXhnT1dqTDh0a2RlYm9sTmdTeEVoMm1kbEJ5T2N0eFIzZ0dEekJJVHdmVUNOSGNBV1M4MDQwYlNOdFBGMVNJWkx3YmdaMWRabVRXVVI1YXZseEl3bUg4V3ZXTFVwSXFNOC0tXzNCTmd6TkZQdEJBNHlZQWRMcTMwMV9OU2UzZWVxMEN2MlpLUExVZDR2enprajd4V0QtaDJiSEFhT1psLTE4eV8xUjQ2Q2dVSm8?oc=5"
     },
     {
       "termo": "Alepe",
       "volume": "Últimas 12h",
-      "manchete": "Brasil de Fato: Direitos humanos com participação popular: um balanço da nossa atuação na Comissão de Cidadania, Direitos humanos e Participação Popular na Alepe",
-      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPcHB3S1pqY29Ja1ZYTXFLeVVSMnFPRkdENXFYX2VCdHBxYkQ4UkRMMFVYOEdpS1JmaUJrYVdvdWlwcDJZU3czanM4UWFEWV9YNHhERGJQSlFsRFQ0VHlTaWZYZzlMMFpNMkhzdEtyUHdVZzBSMktVQjI4SG9uajBTOE5XQ20tY3RUU1FMQTJCNWpSZkRaV05KUnpBWWdTTW96Y003d2RoeWhkVm1oN3dkQkppUjY2bjdEMEhLMEQ0NEhDN3ozemZkTjBIMDU0OVZsd2ZPbjRsSlA4VmZ0MEZldm5qM0RGTktXM1hfb1h6dmphNjg1LVEzbnhlSUZLMlh3LWpYd2x3S1I0OVlvUWMyQ0VXMGU5NG4tc19hTVkxV0FiSUdVWmotbk1FNUpRYWo4NS1YTQ?oc=5"
-    },
-    {
-      "termo": "Alepe",
-      "volume": "Últimas 12h",
-      "manchete": "Blog do Alberes Xavier: Breno Araújo chega à Alepe com compromisso de defender Pernambuco e fortalecer a representatividade do Sertão",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQdmZSOWo3dldEaTk4ekdtQ1JOS0RyNFJvU2lma3VOM1R3RE1fYXVhNXE1LU5UeklLdmhKRUQ4NWkwdlJBMVlHX0x4Q3EwWVlaeTgzUWVnTHh6a0xNRnZsZk1hZHdJSzd5ZldQZmJkSkY4VkRXcmNsQU05cE5CLVpXVWtiNUNXY2pKajZkYmhOWVRIR2JCeDYtY1hLQTlIYURTdi1yRUt1U2Z0cmtnN1pwWmdPR2dEeDctbXhzTFNULTY1djM1UDNOYVRSczZmMVV0b2tLVkRuZVNUd0Z0aUZjVzQ2WkFWelgzOEwyVy1tanh5dw?oc=5"
-    },
-    {
-      "termo": "Governo de Pernambuco",
-      "volume": "Últimas 12h",
-      "manchete": "Secretaria de Saúde do Estado de Pernambuco: Governo inaugura Centro de Imagens no Hospital Geral de Areias e amplia em quase 150% a capacidade de exames",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOY01PTE5MRXROd2VzMkFGUjU2aFQzRkVPNENWa3JVUXdGcDRoRWhQenBjZUdpNkNlbWVsZFVWaHk4ejFYdDhqcFBoM1MxZUVuSjJXZ0JCVlhxSjN5cVljWTJYVjYxRWhzV1MyYWZmc0J3anMtNUpNZ0c1Q3VqVGxqaDRfRHhLRVJWdnFaZzF0VzNOY3hhQzZsbWNmeWg4SzlGOG5NdUdPUTdldXBoWXp5N21TeDJBVVBQRjV5Vnl6MEVrVWZYTF9JMHBmQ0pQWTl5VkRMZTBn?oc=5"
-    },
-    {
-      "termo": "Governo de Pernambuco",
-      "volume": "Últimas 12h",
-      "manchete": "Blog Edmar Lyra: Governo de Pernambuco anuncia investimentos em Itacuruba durante agenda no Sertão",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUUlIb1VDNFFxeHdYZjFXQXpwY3V3RF9yeDZXQWFfX2RFcXZZZkhmeWIxcFlPbEVxQlBFUi1WUUMzYjRVX0RJeUhoMWpEaUFGNk1nZnQ5MzJDU19ENFVmT1YzdEphcXV0X0pLOFIxZjVmQ3RJTmlRdEl2Yk1LOHJaWndLNHJ6LWdVem5tMmpqNVF5U01VekFSeEZFa2doS3ZqWGVBTktoNmlVOHlw?oc=5"
+      "manchete": "Blog do Ricardo Antunes: Deputados de PE aprovam multa de até R$ 20 mil por uso de bebê reborn para furar filas",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNc29fRGdTbUo2cm9aVEwtbWhwNkg2YWJXSzdfMVVJQllYa05GRUNXNW1kbmFtTmxYMDE2YUJTcEV1Z0FneTk4MDY1ZXZHRk81UkFqM3hyMk1tTldUUmU5WkhEM3RSMGZuVjRPcGY2cFY2QlJxbFZBQmRtOWZ2d2JkS3ZPaEs0czd0NWNieXNTRFdKZDY5bklIbGVkU1d3RkRYWU5fSFUxbm9qRTUxeW9qREhjTTQ?oc=5"
     }
   ],
   "picos": [
     {
+      "termo": "visitas de Malafaia",
+      "razao_aumento": 93.8,
+      "gatilho": {
+        "rede": "Imprensa",
+        "fonte": "Metrópoles",
+        "hora": "2026-12-23T21:22:00Z",
+        "titulo": "Bolsonaro pede aval de Moraes para receber visitas de Malafaia e padre",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMnhFSTJkVzJ1X0ZaMlZqamtSMTltQUhTaEZkZTdFQ1h0YU1EWEQxbGV4MmNXTERZTHFoenhHRnFILTZBQk9VUDJyVGZJTGQ1OXRiSHRHdFQ3ZWpTTTVpenBldm0zanlhY1RZSnF2WGFGSy03d1dPUW9YUk9fNG03QmJiQklObGpLSzZKdDVzbDZ1S1NMM3VYMUxaZmhiU19SdFd2QV9qWFRVM3dMOGU0T2drUXBCUHlqa3Y1OXZBcWI?oc=5",
+        "peso": 1.0
+      }
+    },
+    {
       "termo": "Malafaia",
-      "razao_aumento": 113.6,
+      "razao_aumento": 88.8,
       "gatilho": {
         "rede": "Imprensa",
         "fonte": "Metrópoles",
@@ -282,7 +252,7 @@
     },
     {
       "termo": "Bolsonaro pede",
-      "razao_aumento": 78.0,
+      "razao_aumento": 81.0,
       "gatilho": {
         "rede": "Imprensa",
         "fonte": "Metrópoles",
@@ -293,347 +263,335 @@
       }
     },
     {
-      "termo": "Múcio recebe",
-      "razao_aumento": 74.1,
+      "termo": "Presidente Lula",
+      "razao_aumento": 74.5,
       "gatilho": {
         "rede": "Imprensa",
-        "fonte": "Diario de Pernambuco",
-        "hora": "2026-12-23T15:17:00Z",
-        "titulo": "Ministro José Múcio recebe medalha da Ordem do Mérito Capibaribe no Recife",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNczdwSm1sWWs3UndxdHhzbEhYX013UDJBSTVYZTRRb0FrMldBZmdpOGpxZkxsdDhHeDBfUkV2ZVZMN1R6dVp6Zk50NkhFN1JvbUd1SXg3QXZWUWI3RlpCRFExaGhIR2VJUV9GT1NzNmJISFZJellISTVyb2Y0LWhqeWFQanVqaFc5Uzh4d3RqSFdMbFh5Ti10c283MkhHUV9RLWdVaHdjcUI3bGdOaVZ3dnBnRndHd2lDMHJaTzVfOC1LTk1rOUFQZ1A5MHdJS0oyT18wZ0JlNXVwRzZjWUNLU2RDWQ?oc=5",
+        "fonte": "Agência Gov",
+        "hora": "2026-12-23T18:02:00Z",
+        "titulo": "Presidente Lula anuncia 10 novos ministros e ministras de seu próximo governo",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaS1fVUdSZFYxTUxLUVlWdEZ6Vm9EU1JaYTNxSktDVzgybjZZMVhja0luS2RqQ0RjUGxwQmp5blcxWk5vaE1hUG9RWlJGS2hXWUJLVDhIbktBZmlvbVYzei1YN3BjOWZ5Vk5tUHNnckpNRWZhcHJWWms5SmtwM2tmel83X2lwN09ncmItSUZsRHZDeHI1ZVRIckNybUxoYmNSQzNONQ?oc=5",
         "peso": 1.0
       }
     },
     {
-      "termo": "maior honraria",
-      "razao_aumento": 74.1,
+      "termo": "Datafolha",
+      "razao_aumento": 66.7,
       "gatilho": {
         "rede": "Imprensa",
-        "fonte": "CBN Recife",
-        "hora": "2026-12-23T14:54:32Z",
-        "titulo": "Ministro da Defesa, José Múcio Monteiro recebe maior honraria concedida pela Prefeitura do Recife",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPV183QnJDTERxM2tVdWFQS0FGdDd2SEpQRTdYOVdnNTdaOTVKVmxNVktEZmc2OXVGcWc3N0hPaXJtTkFEMHRQOGg0U2xqcy16VmhQcU1ReWNCcno3V01vZ1A2LUxqbmhINU5CWXNxTDFITXlXMVVTbTQ5WEdHQVd0R1VhVDZpaGc2MS0wT3FLOUJJeDZYeDZMemdyQVNzMVgwZEZhd0VYVnFoZTQtdXRKRHZVMVZ4U1RKdFRTYk5KWE83czVRQThEUHppNktxYzQ?oc=5",
+        "fonte": "G1",
+        "hora": "2026-12-24T01:28:02Z",
+        "titulo": "Quaest e Datafolha divulgam novas pesquisas com avaliação do governo Lula",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU2pHajVHd3d4U093d3gxdlRIUU03ZG9OQi1RX0xTSy1FTUVpN3hoM3loTGR3VWM4NTRkak5lVG5IMEVkTDZlQXhoTi1QZzRYaXRUckxxSlVGSHh6elNsRVpqYXNkclo3S3V6WnZIWGR4ZjdoT3czTUQwcFhwWGdpQWE5YzNzQ0pqamRrUkNyV3FhdmVHbGFUVXluUXNlS0U2dlNIT01CU2JqZ0ZLQ2M4VlRGcWNobkhCeDJXU2F5T3M4OHozWEI5LWJoWHFzT3dx0gHfAUFVX3lxTE1yY3Vvd0d2VHZCdGRxSDNfZC1qZzN1WFdfYWFEb0RTS184YVNxMUtGMTRsMXo4enBKbHoxdFZBUW84WHpabWdiMzVtTmVTQjRWbVJDWDJJN0YxNnJVSVNWdFp6cjVwVGF3RkpibF9MenloM3Z0Q0ZJeHlaS0JSZW50eFZOUzl3NFVCWmNWS0hLUmhmaGpvX2JoaFEycTkzWUdJVVVQZ2VKeU5YOTM2M0N0Yl8yTl9hdUhNajVpLWRPNGFoUlpFQWU3NTZ5STN3RnRGMFhtdUgybFRPLWtiNzQ?oc=5",
         "peso": 1.0
       }
     },
     {
-      "termo": "José Múcio recebe",
-      "razao_aumento": 74.1,
+      "termo": "Presidente",
+      "razao_aumento": 62.5,
       "gatilho": {
         "rede": "Imprensa",
-        "fonte": "Diario de Pernambuco",
-        "hora": "2026-12-23T15:17:00Z",
-        "titulo": "Ministro José Múcio recebe medalha da Ordem do Mérito Capibaribe no Recife",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNczdwSm1sWWs3UndxdHhzbEhYX013UDJBSTVYZTRRb0FrMldBZmdpOGpxZkxsdDhHeDBfUkV2ZVZMN1R6dVp6Zk50NkhFN1JvbUd1SXg3QXZWUWI3RlpCRFExaGhIR2VJUV9GT1NzNmJISFZJellISTVyb2Y0LWhqeWFQanVqaFc5Uzh4d3RqSFdMbFh5Ti10c283MkhHUV9RLWdVaHdjcUI3bGdOaVZ3dnBnRndHd2lDMHJaTzVfOC1LTk1rOUFQZ1A5MHdJS0oyT18wZ0JlNXVwRzZjWUNLU2RDWQ?oc=5",
+        "fonte": "Agência Gov",
+        "hora": "2026-12-23T18:02:00Z",
+        "titulo": "Presidente Lula anuncia 10 novos ministros e ministras de seu próximo governo",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaS1fVUdSZFYxTUxLUVlWdEZ6Vm9EU1JaYTNxSktDVzgybjZZMVhja0luS2RqQ0RjUGxwQmp5blcxWk5vaE1hUG9RWlJGS2hXWUJLVDhIbktBZmlvbVYzei1YN3BjOWZ5Vk5tUHNnckpNRWZhcHJWWms5SmtwM2tmel83X2lwN09ncmItSUZsRHZDeHI1ZVRIckNybUxoYmNSQzNONQ?oc=5",
         "peso": 1.0
       }
     },
     {
-      "termo": "recebe maior",
-      "razao_aumento": 74.1,
+      "termo": "Malafaia e padre",
+      "razao_aumento": 62.5,
       "gatilho": {
         "rede": "Imprensa",
-        "fonte": "CBN Recife",
-        "hora": "2026-12-23T14:54:32Z",
-        "titulo": "Ministro da Defesa, José Múcio Monteiro recebe maior honraria concedida pela Prefeitura do Recife",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPV183QnJDTERxM2tVdWFQS0FGdDd2SEpQRTdYOVdnNTdaOTVKVmxNVktEZmc2OXVGcWc3N0hPaXJtTkFEMHRQOGg0U2xqcy16VmhQcU1ReWNCcno3V01vZ1A2LUxqbmhINU5CWXNxTDFITXlXMVVTbTQ5WEdHQVd0R1VhVDZpaGc2MS0wT3FLOUJJeDZYeDZMemdyQVNzMVgwZEZhd0VYVnFoZTQtdXRKRHZVMVZ4U1RKdFRTYk5KWE83czVRQThEUHppNktxYzQ?oc=5",
+        "fonte": "Metrópoles",
+        "hora": "2026-12-23T21:22:00Z",
+        "titulo": "Bolsonaro pede aval de Moraes para receber visitas de Malafaia e padre",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMnhFSTJkVzJ1X0ZaMlZqamtSMTltQUhTaEZkZTdFQ1h0YU1EWEQxbGV4MmNXTERZTHFoenhHRnFILTZBQk9VUDJyVGZJTGQ1OXRiSHRHdFQ3ZWpTTTVpenBldm0zanlhY1RZSnF2WGFGSy03d1dPUW9YUk9fNG03QmJiQklObGpLSzZKdDVzbDZ1S1NMM3VYMUxaZmhiU19SdFd2QV9qWFRVM3dMOGU0T2drUXBCUHlqa3Y1OXZBcWI?oc=5",
         "peso": 1.0
       }
     },
     {
-      "termo": "recebe maior honraria",
-      "razao_aumento": 74.1,
+      "termo": "Moraes para receber",
+      "razao_aumento": 62.5,
       "gatilho": {
         "rede": "Imprensa",
-        "fonte": "CBN Recife",
-        "hora": "2026-12-23T14:54:32Z",
-        "titulo": "Ministro da Defesa, José Múcio Monteiro recebe maior honraria concedida pela Prefeitura do Recife",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPV183QnJDTERxM2tVdWFQS0FGdDd2SEpQRTdYOVdnNTdaOTVKVmxNVktEZmc2OXVGcWc3N0hPaXJtTkFEMHRQOGg0U2xqcy16VmhQcU1ReWNCcno3V01vZ1A2LUxqbmhINU5CWXNxTDFITXlXMVVTbTQ5WEdHQVd0R1VhVDZpaGc2MS0wT3FLOUJJeDZYeDZMemdyQVNzMVgwZEZhd0VYVnFoZTQtdXRKRHZVMVZ4U1RKdFRTYk5KWE83czVRQThEUHppNktxYzQ?oc=5",
-        "peso": 1.0
-      }
-    },
-    {
-      "termo": "Múcio recebe maior",
-      "razao_aumento": 74.1,
-      "gatilho": {
-        "rede": "Imprensa",
-        "fonte": "Blog Cenário",
-        "hora": "2026-12-23T17:55:00Z",
-        "titulo": "Ministro José Múcio recebe maior honraria concedida pela Prefeitura do Recife",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSTNINGdoQ1lSZjJ2QnhpTnY3YkNLZ3dTekNPVUVGR2d6QXN0WjFfV3ExVHBwV0hfUDFpUHpSSHJZZWVXZ05ERE9jMmllOThZODUtQTFnYjY5VHlOR3daMHdlXzhNTjhfSFBWLUZ4WUJraVlCVE1lYmVqRmdiMkljaEFtMl9NS3FjcTNfT1NDTW9rZnVkVmc5ZkZxU2ZMSTNNcGRVb2M4UkFCLXk5dmpsZWJtVWtwZw?oc=5",
+        "fonte": "Metrópoles",
+        "hora": "2026-12-23T21:22:00Z",
+        "titulo": "Bolsonaro pede aval de Moraes para receber visitas de Malafaia e padre",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMnhFSTJkVzJ1X0ZaMlZqamtSMTltQUhTaEZkZTdFQ1h0YU1EWEQxbGV4MmNXTERZTHFoenhHRnFILTZBQk9VUDJyVGZJTGQ1OXRiSHRHdFQ3ZWpTTTVpenBldm0zanlhY1RZSnF2WGFGSy03d1dPUW9YUk9fNG03QmJiQklObGpLSzZKdDVzbDZ1S1NMM3VYMUxaZmhiU19SdFd2QV9qWFRVM3dMOGU0T2drUXBCUHlqa3Y1OXZBcWI?oc=5",
         "peso": 1.0
       }
     }
   ],
   "nuvem": [
     {
-      "termo": "Lula",
-      "peso_relativo": 100.0,
-      "fatia_pct": 17.54,
-      "fontes_distintas": 28
-    },
-    {
       "termo": "Bolsonaro",
       "peso_relativo": 100.0,
-      "fatia_pct": 17.54,
-      "fontes_distintas": 29
+      "fatia_pct": 18.47,
+      "fontes_distintas": 32
+    },
+    {
+      "termo": "Lula",
+      "peso_relativo": 95.1,
+      "fatia_pct": 17.57,
+      "fontes_distintas": 27
     },
     {
       "termo": "Flávio",
-      "peso_relativo": 65.0,
-      "fatia_pct": 11.4,
-      "fontes_distintas": 21
+      "peso_relativo": 65.9,
+      "fatia_pct": 12.16,
+      "fontes_distintas": 23
     },
     {
       "termo": "Flávio Bolsonaro",
-      "peso_relativo": 57.5,
-      "fatia_pct": 10.09,
-      "fontes_distintas": 19
+      "peso_relativo": 58.5,
+      "fatia_pct": 10.81,
+      "fontes_distintas": 21
     },
     {
       "termo": "Raquel",
-      "peso_relativo": 45.0,
-      "fatia_pct": 7.89,
-      "fontes_distintas": 15
+      "peso_relativo": 43.9,
+      "fatia_pct": 8.11,
+      "fontes_distintas": 14
     },
     {
       "termo": "João",
-      "peso_relativo": 42.5,
-      "fatia_pct": 7.46,
-      "fontes_distintas": 15
+      "peso_relativo": 34.1,
+      "fatia_pct": 6.31,
+      "fontes_distintas": 13
     },
     {
       "termo": "Campos",
-      "peso_relativo": 42.5,
-      "fatia_pct": 7.46,
-      "fontes_distintas": 15
+      "peso_relativo": 34.1,
+      "fatia_pct": 6.31,
+      "fontes_distintas": 13
     },
     {
       "termo": "João Campos",
-      "peso_relativo": 42.5,
-      "fatia_pct": 7.46,
-      "fontes_distintas": 15
+      "peso_relativo": 34.1,
+      "fatia_pct": 6.31,
+      "fontes_distintas": 13
     },
     {
       "termo": "Lyra",
-      "peso_relativo": 35.0,
-      "fatia_pct": 6.14,
-      "fontes_distintas": 12
+      "peso_relativo": 31.7,
+      "fatia_pct": 5.86,
+      "fontes_distintas": 11
     },
     {
       "termo": "Raquel Lyra",
-      "peso_relativo": 35.0,
-      "fatia_pct": 6.14,
-      "fontes_distintas": 12
+      "peso_relativo": 31.7,
+      "fatia_pct": 5.86,
+      "fontes_distintas": 11
     },
     {
       "termo": "Natal",
-      "peso_relativo": 28.3,
-      "fatia_pct": 4.96,
-      "fontes_distintas": 9
-    },
-    {
-      "termo": "Ministério",
-      "peso_relativo": 26.0,
-      "fatia_pct": 4.56,
+      "peso_relativo": 30.2,
+      "fatia_pct": 5.59,
       "fontes_distintas": 8
     },
     {
+      "termo": "Moraes",
+      "peso_relativo": 29.3,
+      "fatia_pct": 5.41,
+      "fontes_distintas": 11
+    },
+    {
       "termo": "José",
-      "peso_relativo": 25.0,
-      "fatia_pct": 4.39,
+      "peso_relativo": 24.4,
+      "fatia_pct": 4.5,
       "fontes_distintas": 10
     },
     {
       "termo": "Múcio",
-      "peso_relativo": 25.0,
-      "fatia_pct": 4.39,
+      "peso_relativo": 24.4,
+      "fatia_pct": 4.5,
       "fontes_distintas": 10
     },
     {
       "termo": "José Múcio",
-      "peso_relativo": 25.0,
-      "fatia_pct": 4.39,
+      "peso_relativo": 24.4,
+      "fatia_pct": 4.5,
       "fontes_distintas": 10
     },
     {
-      "termo": "Moraes",
-      "peso_relativo": 22.5,
-      "fatia_pct": 3.95,
-      "fontes_distintas": 9
-    },
-    {
-      "termo": "Hospital",
-      "peso_relativo": 20.0,
-      "fatia_pct": 3.51,
-      "fontes_distintas": 8
-    },
-    {
-      "termo": "Areias",
-      "peso_relativo": 17.5,
-      "fatia_pct": 3.07,
-      "fontes_distintas": 7
-    },
-    {
-      "termo": "Centro",
-      "peso_relativo": 17.5,
-      "fatia_pct": 3.07,
-      "fontes_distintas": 7
-    },
-    {
-      "termo": "Centro de Imagens",
-      "peso_relativo": 17.5,
-      "fatia_pct": 3.07,
+      "termo": "Ministério",
+      "peso_relativo": 19.5,
+      "fatia_pct": 3.6,
       "fontes_distintas": 7
     },
     {
       "termo": "Múcio recebe",
-      "peso_relativo": 17.5,
-      "fatia_pct": 3.07,
+      "peso_relativo": 17.1,
+      "fatia_pct": 3.15,
       "fontes_distintas": 7
     },
     {
       "termo": "maior honraria",
-      "peso_relativo": 17.5,
-      "fatia_pct": 3.07,
+      "peso_relativo": 17.1,
+      "fatia_pct": 3.15,
       "fontes_distintas": 7
     },
     {
       "termo": "José Múcio recebe",
-      "peso_relativo": 17.5,
-      "fatia_pct": 3.07,
+      "peso_relativo": 17.1,
+      "fatia_pct": 3.15,
       "fontes_distintas": 7
     },
     {
-      "termo": "pagamento dos servidores",
-      "peso_relativo": 15.0,
-      "fatia_pct": 2.63,
-      "fontes_distintas": 6
-    },
-    {
-      "termo": "Luciana",
-      "peso_relativo": 15.0,
-      "fatia_pct": 2.63,
-      "fontes_distintas": 6
-    },
-    {
-      "termo": "Santos",
-      "peso_relativo": 15.0,
-      "fatia_pct": 2.63,
+      "termo": "Hospital",
+      "peso_relativo": 14.6,
+      "fatia_pct": 2.7,
       "fontes_distintas": 6
     },
     {
       "termo": "Ciência",
-      "peso_relativo": 15.0,
-      "fatia_pct": 2.63,
+      "peso_relativo": 14.6,
+      "fatia_pct": 2.7,
       "fontes_distintas": 6
     },
     {
       "termo": "Tecnologia",
-      "peso_relativo": 15.0,
-      "fatia_pct": 2.63,
-      "fontes_distintas": 6
-    },
-    {
-      "termo": "Luciana Santos",
-      "peso_relativo": 15.0,
-      "fatia_pct": 2.63,
+      "peso_relativo": 14.6,
+      "fatia_pct": 2.7,
       "fontes_distintas": 6
     },
     {
       "termo": "Defesa",
-      "peso_relativo": 15.0,
-      "fatia_pct": 2.63,
+      "peso_relativo": 14.6,
+      "fatia_pct": 2.7,
       "fontes_distintas": 6
     },
     {
       "termo": "Malafaia",
-      "peso_relativo": 15.0,
-      "fatia_pct": 2.63,
+      "peso_relativo": 14.6,
+      "fatia_pct": 2.7,
       "fontes_distintas": 6
     },
     {
       "termo": "Bolsonaro pede",
-      "peso_relativo": 15.0,
-      "fatia_pct": 2.63,
+      "peso_relativo": 14.6,
+      "fatia_pct": 2.7,
       "fontes_distintas": 6
     },
     {
       "termo": "Nikolas",
-      "peso_relativo": 15.0,
-      "fatia_pct": 2.63,
-      "fontes_distintas": 5
+      "peso_relativo": 14.6,
+      "fatia_pct": 2.7,
+      "fontes_distintas": 6
     },
     {
       "termo": "recebe maior",
-      "peso_relativo": 15.0,
-      "fatia_pct": 2.63,
+      "peso_relativo": 14.6,
+      "fatia_pct": 2.7,
       "fontes_distintas": 6
     },
     {
       "termo": "recebe maior honraria",
-      "peso_relativo": 15.0,
-      "fatia_pct": 2.63,
+      "peso_relativo": 14.6,
+      "fatia_pct": 2.7,
       "fontes_distintas": 6
     },
     {
+      "termo": "Carlos",
+      "peso_relativo": 13.4,
+      "fatia_pct": 2.48,
+      "fontes_distintas": 2
+    },
+    {
+      "termo": "Janeiro",
+      "peso_relativo": 12.9,
+      "fatia_pct": 2.39,
+      "fontes_distintas": 3
+    },
+    {
       "termo": "BTSPaved",
-      "peso_relativo": 14.3,
-      "fatia_pct": 2.5,
+      "peso_relativo": 12.4,
+      "fatia_pct": 2.3,
       "fontes_distintas": 1
     },
     {
       "termo": "BTSPaved The",
-      "peso_relativo": 14.3,
-      "fatia_pct": 2.5,
+      "peso_relativo": 12.4,
+      "fatia_pct": 2.3,
       "fontes_distintas": 1
     },
     {
       "termo": "The Way",
-      "peso_relativo": 14.3,
-      "fatia_pct": 2.5,
+      "peso_relativo": 12.4,
+      "fatia_pct": 2.3,
       "fontes_distintas": 1
     },
     {
       "termo": "BTSPaved The Way",
-      "peso_relativo": 14.3,
-      "fatia_pct": 2.5,
+      "peso_relativo": 12.4,
+      "fatia_pct": 2.3,
       "fontes_distintas": 1
     },
     {
-      "termo": "Geral",
-      "peso_relativo": 12.5,
-      "fatia_pct": 2.19,
+      "termo": "Areias",
+      "peso_relativo": 12.2,
+      "fatia_pct": 2.25,
       "fontes_distintas": 5
     },
     {
-      "termo": "Hospital Geral",
-      "peso_relativo": 12.5,
-      "fatia_pct": 2.19,
+      "termo": "Centro",
+      "peso_relativo": 12.2,
+      "fatia_pct": 2.25,
       "fontes_distintas": 5
     },
     {
-      "termo": "Geral de Areias",
-      "peso_relativo": 12.5,
-      "fatia_pct": 2.19,
+      "termo": "Centro de Imagens",
+      "peso_relativo": 12.2,
+      "fatia_pct": 2.25,
       "fontes_distintas": 5
     },
     {
       "termo": "calendário de pagamento",
-      "peso_relativo": 12.5,
-      "fatia_pct": 2.19,
+      "peso_relativo": 12.2,
+      "fatia_pct": 2.25,
+      "fontes_distintas": 5
+    },
+    {
+      "termo": "pagamento dos servidores",
+      "peso_relativo": 12.2,
+      "fatia_pct": 2.25,
+      "fontes_distintas": 5
+    },
+    {
+      "termo": "Luciana",
+      "peso_relativo": 12.2,
+      "fatia_pct": 2.25,
+      "fontes_distintas": 5
+    },
+    {
+      "termo": "Santos",
+      "peso_relativo": 12.2,
+      "fatia_pct": 2.25,
+      "fontes_distintas": 5
+    },
+    {
+      "termo": "Luciana Santos",
+      "peso_relativo": 12.2,
+      "fatia_pct": 2.25,
       "fontes_distintas": 5
     },
     {
       "termo": "indulto de Natal",
-      "peso_relativo": 12.5,
-      "fatia_pct": 2.19,
+      "peso_relativo": 12.2,
+      "fatia_pct": 2.25,
       "fontes_distintas": 5
     },
     {
       "termo": "TSE",
-      "peso_relativo": 12.5,
-      "fatia_pct": 2.19,
+      "peso_relativo": 12.2,
+      "fatia_pct": 2.25,
+      "fontes_distintas": 5
+    },
+    {
+      "termo": "Presidente Lula",
+      "peso_relativo": 12.2,
+      "fatia_pct": 2.25,
       "fontes_distintas": 5
     }
   ]
