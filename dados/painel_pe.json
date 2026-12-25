@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-24T21:31:47Z",
-  "total_analisado": 127,
+  "atualizado_em": "2026-12-25T01:49:03Z",
+  "total_analisado": 157,
   "x_recife": [
     {
       "termo": "Feliz Natal",
@@ -11,155 +11,155 @@
       "ruido": false
     },
     {
-      "termo": "Christmas",
+      "termo": "Feliz Natal",
       "posicao": 2,
-      "variacao": "=",
-      "direcao": "igual",
+      "variacao": "-1",
+      "direcao": "cai",
+      "url": "https://x.com/search?q=Feliz%20Natal",
+      "ruido": false
+    },
+    {
+      "termo": "Christmas",
+      "posicao": 3,
+      "variacao": "-1",
+      "direcao": "cai",
       "url": "https://x.com/search?q=Christmas",
       "ruido": false
     },
     {
-      "termo": "Noel",
-      "posicao": 3,
-      "variacao": "=",
-      "direcao": "igual",
-      "url": "https://x.com/search?q=Noel",
-      "ruido": false
-    },
-    {
-      "termo": "Gonet",
+      "termo": "noel",
       "posicao": 4,
-      "variacao": "=",
-      "direcao": "igual",
-      "url": "https://x.com/search?q=Gonet",
+      "variacao": "NOVO",
+      "direcao": "novo",
+      "url": "https://x.com/search?q=noel",
       "ruido": false
     },
     {
-      "termo": "Fiz 1",
+      "termo": "Jesus",
       "posicao": 5,
       "variacao": "NOVO",
       "direcao": "novo",
-      "url": "https://x.com/search?q=Fiz%201",
-      "ruido": false
-    },
-    {
-      "termo": "Melk",
-      "posicao": 6,
-      "variacao": "+6",
-      "direcao": "sobe",
-      "url": "https://x.com/search?q=Melk",
+      "url": "https://x.com/search?q=Jesus",
       "ruido": false
     },
     {
       "termo": "Grinch",
-      "posicao": 7,
+      "posicao": 6,
       "variacao": "=",
       "direcao": "igual",
       "url": "https://x.com/search?q=Grinch",
       "ruido": false
     },
     {
-      "termo": "Mailton",
-      "posicao": 8,
-      "variacao": "-2",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=Mailton",
-      "ruido": false
-    },
-    {
-      "termo": "Peru",
-      "posicao": 9,
-      "variacao": "+2",
-      "direcao": "sobe",
-      "url": "https://x.com/search?q=Peru",
-      "ruido": false
-    },
-    {
-      "termo": "#LUSTTheseriesEP2",
-      "posicao": 10,
-      "variacao": "-5",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=%23LUSTTheseriesEP2",
-      "ruido": false
-    },
-    {
-      "termo": "#baixadasantistatwt",
-      "posicao": 11,
+      "termo": "Fiz 1",
+      "posicao": 7,
       "variacao": "-3",
       "direcao": "cai",
-      "url": "https://x.com/search?q=%23baixadasantistatwt",
-      "ruido": false
-    },
-    {
-      "termo": "Matéria Escura",
-      "posicao": 12,
-      "variacao": "NOVO",
-      "direcao": "novo",
-      "url": "https://x.com/search?q=Mat%C3%A9ria%20Escura",
-      "ruido": false
-    },
-    {
-      "termo": "#stayselcaday",
-      "posicao": 13,
-      "variacao": "-4",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=%23stayselcaday",
-      "ruido": false
-    },
-    {
-      "termo": "Macallan",
-      "posicao": 14,
-      "variacao": "-4",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=Macallan",
+      "url": "https://x.com/search?q=Fiz%201",
       "ruido": false
     },
     {
       "termo": "Feliz Navidad",
-      "posicao": 15,
-      "variacao": "-1",
-      "direcao": "cai",
+      "posicao": 8,
+      "variacao": "=",
+      "direcao": "igual",
       "url": "https://x.com/search?q=Feliz%20Navidad",
       "ruido": false
     },
     {
-      "termo": "Kitty",
-      "posicao": 16,
-      "variacao": "+1",
+      "termo": "Jamal",
+      "posicao": 9,
+      "variacao": "+9",
       "direcao": "sobe",
-      "url": "https://x.com/search?q=Kitty",
+      "url": "https://x.com/search?q=Jamal",
       "ruido": false
     },
     {
-      "termo": "#TimelyBlessedness",
-      "posicao": 17,
-      "variacao": "-4",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=%23TimelyBlessedness",
-      "ruido": false
-    },
-    {
-      "termo": "Pará",
-      "posicao": 18,
+      "termo": "#LoungeDasBlogueiras",
+      "posicao": 10,
       "variacao": "-3",
       "direcao": "cai",
-      "url": "https://x.com/search?q=Par%C3%A1",
+      "url": "https://x.com/search?q=%23LoungeDasBlogueiras",
       "ruido": false
     },
     {
-      "termo": "the bear",
-      "posicao": 19,
-      "variacao": "+1",
-      "direcao": "sobe",
-      "url": "https://x.com/search?q=the%20bear",
-      "ruido": false
-    },
-    {
-      "termo": "Léo Lins",
-      "posicao": 20,
-      "variacao": "-2",
+      "termo": "Jake Paul",
+      "posicao": 11,
+      "variacao": "-6",
       "direcao": "cai",
-      "url": "https://x.com/search?q=L%C3%A9o%20Lins",
+      "url": "https://x.com/search?q=Jake%20Paul",
+      "ruido": false
+    },
+    {
+      "termo": "#PreparationIsUrgent",
+      "posicao": 12,
+      "variacao": "NOVO",
+      "direcao": "novo",
+      "url": "https://x.com/search?q=%23PreparationIsUrgent",
+      "ruido": false
+    },
+    {
+      "termo": "#AvenidaBrasil2",
+      "posicao": 13,
+      "variacao": "NOVO",
+      "direcao": "novo",
+      "url": "https://x.com/search?q=%23AvenidaBrasil2",
+      "ruido": false
+    },
+    {
+      "termo": "Gonet",
+      "posicao": 14,
+      "variacao": "-5",
+      "direcao": "cai",
+      "url": "https://x.com/search?q=Gonet",
+      "ruido": false
+    },
+    {
+      "termo": "Fiz 2",
+      "posicao": 15,
+      "variacao": "-4",
+      "direcao": "cai",
+      "url": "https://x.com/search?q=Fiz%202",
+      "ruido": false
+    },
+    {
+      "termo": "Chester",
+      "posicao": 16,
+      "variacao": "-4",
+      "direcao": "cai",
+      "url": "https://x.com/search?q=Chester",
+      "ruido": false
+    },
+    {
+      "termo": "Gula-Gula",
+      "posicao": 17,
+      "variacao": "-1",
+      "direcao": "cai",
+      "url": "https://x.com/search?q=Gula-Gula",
+      "ruido": false
+    },
+    {
+      "termo": "Ben 10",
+      "posicao": 18,
+      "variacao": "-1",
+      "direcao": "cai",
+      "url": "https://x.com/search?q=Ben%2010",
+      "ruido": false
+    },
+    {
+      "termo": "Gramado",
+      "posicao": 19,
+      "variacao": "-9",
+      "direcao": "cai",
+      "url": "https://x.com/search?q=Gramado",
+      "ruido": false
+    },
+    {
+      "termo": "Palestina",
+      "posicao": 20,
+      "variacao": "NOVO",
+      "direcao": "novo",
+      "url": "https://x.com/search?q=Palestina",
       "ruido": false
     }
   ],
@@ -168,7 +168,7 @@
       "termo": "Pernambuco",
       "volume": "Últimas 12h",
       "manchete": "Prefeitura do Paulista: Referência em Pernambuco, Centro Pop de Paulista fecha 2026 com mais de sete mil atendimentos",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd3ktYWNuMHFuZmRUUllIcTh3ajh6N2x3NFBhQ2lVc2xqcjA4LWRkYXVYVURTai1ELU1xWjBUX3VkRE9JQXpoSzJyS0lSR3lzak5lUjFncEh6STNlaVl0NUl5MjdzYXNfXzFWRzJsTkZDcjJITVZvd2d0UTAtdk5zTGZkQTZJY3VmVmZJVVlVRDNYZHQtb1B2cTU1ZlJvUTB6S05DTzdSY3djLVhCbldnZzZNSEUwMVBuMkVV?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUjBaeEhlQ0FXckNUcTFHNUctRWhRczZ3LWE1MXpmN0VvU291UmxIQXd1QXlUOTctRmYxRzNRd09uMUdtSmN4Z2tOaVIydkpjQWU4MUoxdUdBaXhSN0Y0d0VodGQyVkF6OFVadjBvb1B0UThrYXV2NGZDZTYwdE9hcXF4bjI2d2lBbkVNLXF2Z0tTbTctdF9JU0R5S2JZal9ramgwQUV5NndaXzJsbUlsQ1VKQm9VUldXZm5BMw?oc=5"
     },
     {
       "termo": "Pernambuco",
@@ -179,26 +179,14 @@
     {
       "termo": "Pernambuco",
       "volume": "Últimas 12h",
-      "manchete": "G1: Superlua de Natal, a maior em 8 anos, é registrada no céu do interior de Pernambuco; veja",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPeXB4RWtVOGlKNmFTMFJEcGxjSm1XZzZJY3NSdGJ5YnZhQ2oxNWJEU0g2SUUxMFdnYWRyZUhqZ1dKRkdXcDdlU21RUm12cDZvTE05OFNCTFpWYlg0emlPTHc4SktIQmNCRHZKRV9ld2pNSDgyVWllZkNSVzl4ZXZkQWo0dERHUzhJcHNHT2lZUTBMS05QN0RzWkp4ZWp0Qzc0dlRoM3haejNkX1hsb1NUQjZERnlWZHQ5VlI5WlNRNlF4TDhfMG13VGRkR0hOV3oxdTZIUE0wcWZraDFKaE9kaEpBd3XSAfMBQVVfeXFMTUZoZEgtaE1oYU1pM1A4NmRGTUFEVThWU25fY3J5d1hIYVFiai1CQ0Vjd1dvd3dJWXFSaHMyR3piNXlMMG5JLUlXTW9GdFhINnBEQUZ5MDVISWVCWjhXWVNkOE14ZmstTTFsOUVHUWFJSVpsWmVBWFd2dzZWYzFWQ0ZtS3E4WFN6Vks3VTV1aEVjTmZiNzFaaTIxU2F5WDgzbFBZWEwxcTFNTS1yTFZxMFRCUlVBQ2tUS0ZvRGR4SGFGclVzMEZGYzBGQ2tubE51RVowdklPRDJnR0duVERWVXdXSHVpekJEX29fWUpfUy1rc2hr?oc=5"
-    },
-    {
-      "termo": "Pernambuco",
-      "volume": "Últimas 12h",
-      "manchete": "TV Guararapes: Covid-19 avança em Pernambuco e Saúde reforça alerta para vacinação",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcm9RUEhnazVvTnpSZjlUUkJ1M01yZjVSUVkxa0gtUy1QVEJiU3FCY05EMExxbWJtUU11ZmZvQ0tKallLeEo1VzJUN05KeWk2NktlWmZWczVLbF9falAtS0NEM3BYNUhGbUdtYWcyOHZrdmN1LUZGc2NSeGE4VHJtczNqNVN5YlYza0pJcXpWN0JqN3pJV2RMZjQyNlFIME15M1hXWURFUFh2RzBwcDB0b3hBMVptOEtHRGpmUzR3?oc=5"
-    },
-    {
-      "termo": "Pernambuco",
-      "volume": "Últimas 12h",
-      "manchete": "Rádio Cultura do Nordeste: Pernambuco proíbe ligações de telemarketing fora do horário comercial",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSUJ6REJLVkJta21NVXNWMmxOQkFyeHBsbFdPLVhUTW5aRkFlTzZ4V0xvQUhYTWRYS19KeWdudHQxeDFVNWhyb2JIRTFwTlpRMFQwWkRqbHpnU005eVFVYUFhN0J2OEhEbWU1dG9DNFdXR3drR19FN0lPb200SUdDbXQtSk00RlhBWDFvUFVPRlM4YmZvT1FJYUlzRXVSRXR2NWNpYy00VUh1TXY1?oc=5"
+      "manchete": "Blog Edmar Lyra: Taxa de embarque sobe 4,58% em seis rodoviárias de Pernambuco em 2027",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeDNrQ29zWkJhOFppdnNCQko1WFpjaVJmN3c2cWUzZmZWbVUtS2dINGRsWnMtR0o0UDZyNGpwdXc4U3o2bWtYN3lmanNhZ3R5QURaQ3REenRvdkFRME9OOEtwelRpd3BpOXRYRUE3bWhVc3JXZVVXMW0zeVlEYkhrOVNwSU53RlIwazVXN1psd1padG1uY2Jyel9R?oc=5"
     },
     {
       "termo": "Recife",
       "volume": "Últimas 12h",
-      "manchete": "G1: Homem que baleou agente da PF em Pernambuco é morto após reagir à abordagem policial em São Paulo",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQR2wwRGFiaGFuLWNVWmZUajh1UElDc1JBTnExbzJaSUxxNUJLbUp5YXhoNHYxSkpubEpYVFN0OURtd2g5RmZqdjJpMTVwa1hqT3NIZE1lQjdlVTl2M2RRNEM4a0FoaEdyOGlOM1JkV3RSRnRaWFZIZUNUai01TXpvbWlKS3VhbEVCOGNtazZOX004QTZkM3dOdlZfVHNFRzdfcXByZklzaFZ2NGZhSFhnb0J2SDBVUTdTR2hzb1VVbjlpWVdJZ3N1SGt6bjNTbmtqb0N4aXFnV0lVVV9jME9mLVV5UWFTWEdvcWFVbXpB0gH8AUFVX3lxTE0tQmNMeGt2TXotZ3JZUGpaMWZQdjJoY2gyQ3FzNERBNkgweFE1VUZFT0hQZ2xyWVE2UzhCeUNwSUE4a0xiQ3BaSDQySUdLWnp4dGx4VXZRX1pRcldoT3JXZTMzVWQ2OTJKSDFDS0JHQkhlcEItdVZtcUplTUdvay1RNDBmeVdPQXFETDFoWjV1TXUwZlB5bEdVTWU0WUZldW02bzZHTVdKS0NicDZHSU9qV24zYUxTSFpHRVctLWFBQk5CYUlZdFdyb001cXY4Q2FHYXE3c2lZRWhiVW0xUjYxYzM2TEhfY1VBWEZXUVNFclhtMjFNZ01JVGlBMA?oc=5"
+      "manchete": "Clima ao vivo: Clima ao Vivo em Recife | Câmera do tempo - veja agora - Clima ao Vivo",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5QVk01b05lbHMxdzJqT0hsWHN4emlLZzVuX0QwbmIta1FHVWRMQUx1N3RLUE5lQm91bEpBYWNuYnRvR294Uk9UbVdjNzVVMHZUSXlnZHBMdVh4MjkyT2x1Ty10YWdwVXpqXzlOeHVDdVl1alM5VFRRWTNxX1I?oc=5"
     },
     {
       "termo": "Recife",
@@ -209,20 +197,14 @@
     {
       "termo": "Recife",
       "volume": "Últimas 12h",
-      "manchete": "Sport Club do Recife: Nota de pesar – Luis Paulo Rosenberg",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Ib21xM09abzhEdnE3MzFqUFF2YUhBd0RHN1ppM3RWM3c0eTROTlg4Zk80OG92MER5V0tObWllcjh5ZldsNmR1RmFhVUZfQ3hTTlRVUV9oME9MeGtXVnd3akJxNENoYXE3dWpQYXY5aTBIbTByUjJpbjRB?oc=5"
+      "manchete": "Metrópoles: Suspeito de atirar em agente da PF em Recife é morto em abordagem em SP",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUl9GYXVCSmYya0hxZjRlQ1EwaTd6WGhyMHZuTVpwV2dEU3ZVQzYwNWh2WXFzSTVVdGx6ZXFnREhNUmN2ODFrQ05iQlV3bmJNYlZpRGlvVFlJb2hVaDV1SE9Gb3h1WnE4MVRTNW1wLTc3bkZaMWVNaEl2Q2RUNXQ1OFZIT2VWUHh3Zzk5alRLZktxVEZYSlp1c1p1V21lSExIOHo4NHJRWFhfRVpG?oc=5"
     },
     {
       "termo": "Recife",
       "volume": "Últimas 12h",
-      "manchete": "Portal NE9: GÊTEÁ Recife: jogo inspirado em GTA viaja na capital pernambucana",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9IZ0M1TDFkVzQ4c0RUd0ZUNHpQZ1VkTFVFN0lwa2hhM2RHSjBKWWxmb19BcDlqMG51SE1qcW0tQW5wdmNQRm0xSjJXT2JKN0hMdjNLNjh0Yl9DTWd2ckozMA?oc=5"
-    },
-    {
-      "termo": "Recife",
-      "volume": "Últimas 12h",
-      "manchete": "Folha PE: Prefeitura do Recife alerta pacientes após ataque cibernético a sistema de saúde",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNb3RKM1IyWHd5cGZFMEkyYjRvX3kxbDMtLXFhdHJjamlfY09oM0NTaXZKNl9adHN3aThnVEpaVV9tQzFzTVl1VDlDNVRWNDFGMm8tOVY4LUlnX1pReUttUTU3SEhqY3lJaEVTa2xDclVqMEx0MUtNMDhNWWI2Z1hwYjQtUm9QVV85d1RBVGwwRnppTXNIT0h1R2ZtdmZwbXU2QnprM3pPXzVySnPSAa8BQVVfeXFMUGtjU0w4RnhLLURxTjBHM19Scmh3M0pRLVduYXdlQkhPcUk1Q3NCOVVpSFJNM3RrclhDNy1Nc1Z0OE1jZHlyRVdNLWJvZ1dXOXo0VXZ0SmxIZ00tYW9YbDVIa3RMVm8tNW5KaEtHenRyZ2pQVnF5QXotcGNSNWE3UnNOQklWa3NnTXpMcGlQNXUzS2xBdDNRRmE2cnNfeFA1eDA0Y01kRy1HWk9ITE90bw?oc=5"
+      "manchete": "Blog Edmar Lyra: José Múcio recebe maior honraria do Recife em reta final no Ministério da Defesa",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOU9vR1FYRnR2aUY4ekZRUGdpNkU2Q3Bqakk0bWNPdHltTFNjMzVTSW8xVnlEd1N4RUp6OUZDbXRqbFhKZFFUUUVnQTU2Ni02UVZsNTNBOFlVZGVTT2pSTEdZd3FsVl84bGVzbVRnNU91UmsxRktiWXg4NVM3ZnNKc3FpdXlmWENWUVpYbVM3M2E1R3pfa0NDWllycVR6U0dtQnd6SkxEbUVFZUk?oc=5"
     },
     {
       "termo": "Região Metropolitana do Recife",
@@ -233,14 +215,14 @@
     {
       "termo": "Região Metropolitana do Recife",
       "volume": "Últimas 12h",
-      "manchete": "Portal Fala News: Pernambuco destina R$ 1 milhão para bolsas de pesquisa no interior do Estado",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUU1VcHd0MnhBOXhIbG4zVE5EUHZQSGtoOC1JeTJUOUJrcUVCRnJkSEZ3czB6MkRia3pxcG1hcVA0aFVELUFreUtRcEZQSEhJYXVvVWZSc3hObWlMQ2V5ZUdsRVBYSW9PaDZXMzNURi1iemstT3JSNmhoXzRPZm9xSG16VDBVMEVNSXF6WllpSkNOQQ?oc=5"
+      "manchete": "Jamildo: Obra do BRT Bom Pastor, na Avenida Caxangá, tem aditivo e fica 14% mais cara",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQ2ZQS0tjeFFJLVRPUG9pOTRGZUpjdDRyU19tamlNcjc1SDZEV1B6bGZfdm43cS1kNHJEZ0gzMmFObWduNkoxR2xVSWxHTy1rMzl0ZkVkYk5HSlVZYXhHYTdKWk9nd29LNFUxaTBvbmNwenNoSVpRS2pfSFV3dTJ1M1lHbkFPc19UTnBfTlpiaTlTWmloblNfdXRnTGhWdGtQMmJ2WFVQUTQxZ9IBrwFBVV95cUxNTEpLcHJhMTJaWjFKT2VVbkxIT1RWVFpzRjljVV9fLVBwM3dvNXp1bXZiaUFyNnNzUC0tY2I1LW5PMXN6LXZSNlVmODVNeVZYLWx5Y3p1d1JTYUh0dmoxbHN2ajlUek1jVnJpVWdKaGwtdk1laW04bjAzNElqVFFEUDBoUXV3X1lNN3dTaVptTnpGclkxN1QyOXFXcGE2V3FSNGNacGpsT3RueVlGVERZ?oc=5"
     },
     {
       "termo": "Região Metropolitana do Recife",
       "volume": "Últimas 12h",
-      "manchete": "Jamildo: Obra do BRT Bom Pastor, na Avenida Caxangá, tem aditivo e fica 14% mais cara",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQ2ZQS0tjeFFJLVRPUG9pOTRGZUpjdDRyU19tamlNcjc1SDZEV1B6bGZfdm43cS1kNHJEZ0gzMmFObWduNkoxR2xVSWxHTy1rMzl0ZkVkYk5HSlVZYXhHYTdKWk9nd29LNFUxaTBvbmNwenNoSVpRS2pfSFV3dTJ1M1lHbkFPc19UTnBfTlpiaTlTWmloblNfdXRnTGhWdGtQMmJ2WFVQUTQxZ9IBrwFBVV95cUxNTEpLcHJhMTJaWjFKT2VVbkxIT1RWVFpzRjljVV9fLVBwM3dvNXp1bXZiaUFyNnNzUC0tY2I1LW5PMXN6LXZSNlVmODVNeVZYLWx5Y3p1d1JTYUh0dmoxbHN2ajlUek1jVnJpVWdKaGwtdk1laW04bjAzNElqVFFEUDBoUXV3X1lNN3dTaVptTnpGclkxN1QyOXFXcGE2V3FSNGNacGpsT3RueVlGVERZ?oc=5"
+      "manchete": "Portal Fala News: Pernambuco destina R$ 1 milhão para bolsas de pesquisa no interior do Estado",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUU1VcHd0MnhBOXhIbG4zVE5EUHZQSGtoOC1JeTJUOUJrcUVCRnJkSEZ3czB6MkRia3pxcG1hcVA0aFVELUFreUtRcEZQSEhJYXVvVWZSc3hObWlMQ2V5ZUdsRVBYSW9PaDZXMzNURi1iemstT3JSNmhoXzRPZm9xSG16VDBVMEVNSXF6WllpSkNOQQ?oc=5"
     },
     {
       "termo": "Região Metropolitana do Recife",
@@ -263,14 +245,14 @@
     {
       "termo": "Alepe",
       "volume": "Últimas 12h",
-      "manchete": "cnf.net.br: Nova lei prevê multa de até R$ 20 mil para quem usar bebê reborn para 'furar' fila ou receber benefícios em Pernambuco",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQYjFvVVZ0UFV0cG9BUjVYd28yRVR0dW5LS0lyV2VNUmZiVzdoWnlBZWV6VkF4ajhlQjhXLU9tSjZPSUxlOGtvbTQ2WmdKLUdiRDlodXo3SjZGVzZuTWVqSDRaY19JU3V6UDJUcXp2ZTJoSXlYVGNvdmNzTjBvb1ozWHM2NU4wOXVoWU16dDdJbnlmNWRuZGFZV1pWWGRUbVFycnFpR3QxTGRuM2pILXYwNUxUOFlKNXYwLWoxY3g3NHFQT1dzZDdMTG5aZGRwQWg5QjZmWnpiWGdpR09Hb2pJ?oc=5"
+      "manchete": "Portal VV8: Lei em Pernambuco proíbe uso de bonecos hiper-realistas para obter vantagens e prevê multa de até R$ 20 mil",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcllSY1F5dmVGclFXVTktaldrNXRwSjREbVIxVTgwOGxVQ2E5azRheUtoWUxyR250bmxjdmxSYlVuSFVubWUzdlF6SDh2ZWRwRzNSZ2JRV0JOdzByNUVUZ0ppMzdOS3UtTHpzaXc5TmppeW1ORmd5U2hVakd3cTVBTWI4T1NEZkV2R1ptN3c5QmRKdnRKZGItMEJybEJweTJ2T1EybUEtR2hSSHNtWkxKdk1kYmtjSXN2Y2lJdDBiLVNqZERvWGZKRDZkZjdySVY1WjJyd25MX28xZlVaZUE?oc=5"
     },
     {
       "termo": "Alepe",
       "volume": "Últimas 12h",
-      "manchete": "Diario de Pernambuco: Pernambuco multa em até R$ 20 mil quem usar \"bebê reborn\" para obter prioridade ou benefícios",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWUowX08tSHNfWGZ2QzNyWjVDY3k0ODV0U1h2MjhsVHFGdl9kemNmZ1hXZTlSVk1kc3dDRzl2NjdRVjhaUlBhNlg5anIzYk56RXh5YVpGZXNuaUY4WUdKV2FWc216NFNqd2duZ01aWk1ITFRwZmlVS25JWE5aMlk0ZDFaai1IT3R3a0tQYklvUEVZLWFzUE5aLTRaYnZHYjNBTWdKVmt4d1lJczVMcG85NlZjbGJ2SUtQa293NEJ0WkNuNDlZOXQtMTBqakhxeWU5WFd1Yk1qUlhGcHozdUtTSG1jMVN4bG5FTHBuZHUtZGJjT2M1?oc=5"
+      "manchete": "cnf.net.br: Nova lei prevê multa de até R$ 20 mil para quem usar bebê reborn para 'furar' fila ou receber benefícios em Pernambuco",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQYjFvVVZ0UFV0cG9BUjVYd28yRVR0dW5LS0lyV2VNUmZiVzdoWnlBZWV6VkF4ajhlQjhXLU9tSjZPSUxlOGtvbTQ2WmdKLUdiRDlodXo3SjZGVzZuTWVqSDRaY19JU3V6UDJUcXp2ZTJoSXlYVGNvdmNzTjBvb1ozWHM2NU4wOXVoWU16dDdJbnlmNWRuZGFZV1pWWGRUbVFycnFpR3QxTGRuM2pILXYwNUxUOFlKNXYwLWoxY3g3NHFQT1dzZDdMTG5aZGRwQWg5QjZmWnpiWGdpR09Hb2pJ?oc=5"
     },
     {
       "termo": "Governo de Pernambuco",
@@ -287,68 +269,26 @@
     {
       "termo": "Governo de Pernambuco",
       "volume": "Últimas 12h",
-      "manchete": "Blog Edmar Lyra: Taxa de embarque sobe 4,58% em seis rodoviárias de Pernambuco em 2027",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeDNrQ29zWkJhOFppdnNCQko1WFpjaVJmN3c2cWUzZmZWbVUtS2dINGRsWnMtR0o0UDZyNGpwdXc4U3o2bWtYN3lmanNhZ3R5QURaQ3REenRvdkFRME9OOEtwelRpd3BpOXRYRUE3bWhVc3JXZVVXMW0zeVlEYkhrOVNwSU53RlIwazVXN1psd1padG1uY2Jyel9R?oc=5"
-    },
-    {
-      "termo": "Governo de Pernambuco",
-      "volume": "Últimas 12h",
-      "manchete": "Diario de Pernambuco: Governo de PE publica aditivo de R$ 2,7 milhões em obras de estação elevada do BRT na Caxangá",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQV0llQ0kwT3ZyVmwtY0dvR3BhWS1seVdZTmpUZTlOM1JLTTNNT0plMnNzTEFYRUV0aVFlWG05VWI1bERsQUNKOTA0blo4QjVTeHU3dERQMzlya2IwQ1hENkxQSVpHZF9ZX2xTVUlncEVadmtuQlRBWFpkakhPWVJONklUMnZCN1NYLUtaeU1qQ2laMF9ISW51NEJ5aE15TkJzSTROVUo2YnByNk1iMzlxQnpqaGVuekxjcUVGbG9UMVJ0ZmNVYnB2WWxrWGx4U21HZWYyRWFuOTN0cTlaajY0QzRBalo3b0ZzMGtLMFY4LWl1am1ZLVE?oc=5"
+      "manchete": "Tribuna do Moxotó: GOVERNO DE PERNAMBUCO ANTECIPA DIVULGAÇÃO DO CALENDÁRIO DE PAGAMENTO DOS SERVIDORES PARA 2027",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdzVVUm5PV0FJNVRaZ2VmMFExSFVvYjFCU0thSDNXZG04SWk4VlRqcDNOcUFKdS1yOUR1cUNRZUxtMXlOX0ktR2xIWHVCYmJ5dFVIMElHNzVQVVB6Z3JSRnNhT3A5WDZ2eHNpbjdjdkdxOUpHRVBLdldyLU4wMHpRNTRRa1Z1QlhHRmJlZ1VXS3V4eUFIVEJESTJTd0JQZWludV8tZlZDRnVmZnZMS0xLQ1RFRUUwVGJvN25hOVRxdmttaU5SamoydlpYaw?oc=5"
     }
   ],
   "picos": [
     {
-      "termo": "Rogério",
-      "razao_aumento": 111.1,
+      "termo": "custo de vida",
+      "razao_aumento": 103.4,
       "gatilho": {
         "rede": "Imprensa",
-        "fonte": "Jornal O Sul",
-        "hora": "2026-12-23T23:42:17Z",
-        "titulo": "Líder bolsonarista Rogério Marinho critica ação da Polícia Federal contra Flávio Bolsonaro",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNTliVWFrek10UXRVamxfbEYxWXFhaUZOcUo4YXgxTjdYVjdkdWp5VEJRbGYzcDZIbkdSN25ZNVNURHdVTzlUZ2RPOElxY0NXYmRDZmt4cW1fMEp4bnlidXBNMF9EN1dyWW1OLTUyUFFLZVY2SnhScWxHS2RkSzNwbGQwcVhqR1BFTkdLMXk3dmNVTnZpVURRb0hLazJFMW96YmJnNU14b1N0TlVGV2I0ZndsaW9DUdIBuwFBVV95cUxPZm1kM3JPZEhuRHhmaFdmMTlJN2ZHTER4VUtxeTNkZHZKc0JDUzV5NmhwQ08xZWNTZDNGYU5tQW1Ca3BsSTF4MmNYUVFfWHNOc2JlcnJ2Q085LTFZU3R2a0dld0U5UjdSaS1WRTJ1LXYtZkFDV0JiWEN1QzYtVmNrUkVwQkVhdVh2aTFnbkJBaEZLSERZUU5lVjE3eEhUc2ozY0pTQ1hLaEltd1ZmdmlOcnFxa3o3VWpxYlhv?oc=5",
-        "peso": 1.0
-      }
-    },
-    {
-      "termo": "Rogério Marinho",
-      "razao_aumento": 111.1,
-      "gatilho": {
-        "rede": "Imprensa",
-        "fonte": "Jornal O Sul",
-        "hora": "2026-12-23T23:42:17Z",
-        "titulo": "Líder bolsonarista Rogério Marinho critica ação da Polícia Federal contra Flávio Bolsonaro",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNTliVWFrek10UXRVamxfbEYxWXFhaUZOcUo4YXgxTjdYVjdkdWp5VEJRbGYzcDZIbkdSN25ZNVNURHdVTzlUZ2RPOElxY0NXYmRDZmt4cW1fMEp4bnlidXBNMF9EN1dyWW1OLTUyUFFLZVY2SnhScWxHS2RkSzNwbGQwcVhqR1BFTkdLMXk3dmNVTnZpVURRb0hLazJFMW96YmJnNU14b1N0TlVGV2I0ZndsaW9DUdIBuwFBVV95cUxPZm1kM3JPZEhuRHhmaFdmMTlJN2ZHTER4VUtxeTNkZHZKc0JDUzV5NmhwQ08xZWNTZDNGYU5tQW1Ca3BsSTF4MmNYUVFfWHNOc2JlcnJ2Q085LTFZU3R2a0dld0U5UjdSaS1WRTJ1LXYtZkFDV0JiWEN1QzYtVmNrUkVwQkVhdVh2aTFnbkJBaEZLSERZUU5lVjE3eEhUc2ozY0pTQ1hLaEltd1ZmdmlOcnFxa3o3VWpxYlhv?oc=5",
-        "peso": 1.0
-      }
-    },
-    {
-      "termo": "PL RJ",
-      "razao_aumento": 90.9,
-      "gatilho": {
-        "rede": "Imprensa",
-        "fonte": "O GLOBO",
-        "hora": "2026-12-24T06:30:00Z",
-        "titulo": "Presidente do PL-RJ diverge de Flávio Bolsonaro por orientação de não aderir a bloco de Motta na Câmara",
-        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUk5NTC1HNG5yWm9PUXp6c1NDc0xOTnZPd1dQanQ5Ynd0d1EzaW5OSHFKUkUzMy1qaUxKWmVYeTdlME9xYS1OVndlWWwxdXg3X3RmNFhFM00yb1RtSzhCZnFZUlZkYUpvbWhBczdHNVNBZWJEb3YtemlaZFRrVGdrT2Z6RGRFZW9fXzFXZDRiYTRkMnJVd3JNT3c4OHh2NzlXNE55SHdlX2dneWlZcjM3ZHk3d2x0MEpTV3JIQlVMeFIzdURyWG8xWERMSThST0tFR2FJME5GQldrQ1hnbmZPb1k5R3JzblhScDJQa0pfWFRIT1V40gGDAkFVX3lxTE1qbHZGUUtVcGNEVnRaRllNTVdvM2MtWTBMU01nQmxxREhaUnVpc1cwR2w5MGVhSTRIc3NUTkZUNDk4V3JvSWJkMUlZSG1XRzIya01RNVZSYU5UZmlrM3JiLUhKYVVXZ3NFYUI4eFdqMjg0NjB0NHFGaFVFTGNsSmJiQTN4ODJLbEZ6aE5BdF9vYkh1SXZTT1pzLUJmemlKWTFjbVd3elR2TDB0Qm1iWVdkNHhsaC1yU1VpLXN1aGx2amFsSDZySnNKVVo3QXktM1RBZ2N0T0JBU0hpaWdhVXA0eTJRVmdiVWF1d01FY18zX0hoamxyU0c5ZmUyNHR2TFVSbjQ?oc=5",
-        "peso": 1.0
-      }
-    },
-    {
-      "termo": "Presidente do PL",
-      "razao_aumento": 90.9,
-      "gatilho": {
-        "rede": "Imprensa",
-        "fonte": "O GLOBO",
-        "hora": "2026-12-24T06:30:00Z",
-        "titulo": "Presidente do PL-RJ diverge de Flávio Bolsonaro por orientação de não aderir a bloco de Motta na Câmara",
-        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUk5NTC1HNG5yWm9PUXp6c1NDc0xOTnZPd1dQanQ5Ynd0d1EzaW5OSHFKUkUzMy1qaUxKWmVYeTdlME9xYS1OVndlWWwxdXg3X3RmNFhFM00yb1RtSzhCZnFZUlZkYUpvbWhBczdHNVNBZWJEb3YtemlaZFRrVGdrT2Z6RGRFZW9fXzFXZDRiYTRkMnJVd3JNT3c4OHh2NzlXNE55SHdlX2dneWlZcjM3ZHk3d2x0MEpTV3JIQlVMeFIzdURyWG8xWERMSThST0tFR2FJME5GQldrQ1hnbmZPb1k5R3JzblhScDJQa0pfWFRIT1V40gGDAkFVX3lxTE1qbHZGUUtVcGNEVnRaRllNTVdvM2MtWTBMU01nQmxxREhaUnVpc1cwR2w5MGVhSTRIc3NUTkZUNDk4V3JvSWJkMUlZSG1XRzIya01RNVZSYU5UZmlrM3JiLUhKYVVXZ3NFYUI4eFdqMjg0NjB0NHFGaFVFTGNsSmJiQTN4ODJLbEZ6aE5BdF9vYkh1SXZTT1pzLUJmemlKWTFjbVd3elR2TDB0Qm1iWVdkNHhsaC1yU1VpLXN1aGx2amFsSDZySnNKVVo3QXktM1RBZ2N0T0JBU0hpaWdhVXA0eTJRVmdiVWF1d01FY18zX0hoamxyU0c5ZmUyNHR2TFVSbjQ?oc=5",
+        "fonte": "Estadão",
+        "hora": "2026-12-24T23:19:28Z",
+        "titulo": "Lula celebra fim das bets e da escala 6x1, admite alta no custo de vida e promete comida mais barata",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYkc4SExORjR5N1M0UVlXOWtfOFpxU1RJd0U0U0Joc3FoSEhLWk9MNzZieXVfNFpZam1VUF9fQ0h5R2ltVnByV2ZQMkV1Skg5U3U4ekdsajB1cHV2aUNjSHgzVTI5bS0xY0FUVDRjQlNXUnI5ejVXZ3g1WVFOSlg1b3ZsRmkwN3MtdG5ScE53UzhWUmdfcDRVZWxTM29CeU1qNW13TmN3eWZBN3JxRy1wQ3RmOFlIWGFpQVdvYWVFQXdYVGJIdHBQQk1pd3p6aVHSAdQBQVVfeXFMTV9wdEw0Ymd0cExOZTc5R1oybVVKWU5WVXBNOGNYY0ZUOGV6RkQ4d1NxalFTTnhEM3hTM0lKN3NYTzR3VUJkR1lCWHV5dG5CaDNkaVNqT05QTzg4bnVpUjR2ejUwcGlEQ0tCMHZST2NNSzlxVG8tQjluSTJaUjYyUDllNUhSNkpqSDF4S3ptYmxNaWlIUm5Bc2FJbTg4aTJKdThnZy1iYUNmOTdSMHBXS0g4NExrQ2R4ck5HUDdMQzlpcDNFNnVrSlpmRGNzWXo5aHNHaF8?oc=5",
         "peso": 1.0
       }
     },
     {
       "termo": "Hugo",
-      "razao_aumento": 90.9,
+      "razao_aumento": 100.0,
       "gatilho": {
         "rede": "Imprensa",
         "fonte": "Tribuna do Sertão",
@@ -360,7 +300,7 @@
     },
     {
       "termo": "Hugo Motta",
-      "razao_aumento": 90.9,
+      "razao_aumento": 100.0,
       "gatilho": {
         "rede": "Imprensa",
         "fonte": "Tribuna do Sertão",
@@ -372,7 +312,7 @@
     },
     {
       "termo": "Bolsonaro sobre apoio",
-      "razao_aumento": 90.9,
+      "razao_aumento": 100.0,
       "gatilho": {
         "rede": "Imprensa",
         "fonte": "Tribuna do Sertão",
@@ -384,7 +324,7 @@
     },
     {
       "termo": "apoio a Hugo",
-      "razao_aumento": 90.9,
+      "razao_aumento": 100.0,
       "gatilho": {
         "rede": "Imprensa",
         "fonte": "Tribuna do Sertão",
@@ -393,278 +333,314 @@
         "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMGFvNEhEekhjdFhlbUZRWUhXeXVLVnJLNktWSmFIcHoxQ1VBMVV4QkR3UTVLWm14aHdjLU0ySDMwazdUZmYyRHBRdE1LalY1UnhVOEgyOVZVM2s5MFQ3ZTdzVWhybmdVbUFhdUFYT2FLTjRrUnRJY3IxVTlRdE9lODVKU0hibHpzMDZQbnp0T1I2RVVEbzJEV3BSdl9Ud3dUcVVaRWg4dFNfcmc3NGdfSGlnTnR3VlV0emE1RlJoWVBTaVRoS2lfS2ZWNnNXd1dFeXc3c2Q5Y19OUQ?oc=5",
         "peso": 1.0
       }
+    },
+    {
+      "termo": "Lula promete",
+      "razao_aumento": 86.2,
+      "gatilho": {
+        "rede": "Imprensa",
+        "fonte": "SBT News",
+        "hora": "2026-12-24T22:34:23Z",
+        "titulo": "Lula promete impedir volta do 'pesadelo' das bets em discurso de Natal",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOU5QU3djTy1CdE1WSHo3U3NKTFRVTXFwdWF0T3UwSS1SMEhhdndlNENfdWE3aEdoY1E0RTVMX1dUaXFkLVE4djFvMktGVUg4YjVkNldMQ2pnTHg1bVFhbGtGLUJFYnFZY3Nrc0VKdGdCY1dkY0hoNDJTVjFScEhBenJSemFWdC1rZEtISnVtYzdWclg1Z0t6bVZpcXBSdXZfVGljX0U2MTU4UFllblp6SDlR?oc=5",
+        "peso": 1.0
+      }
+    },
+    {
+      "termo": "Presidente do PL",
+      "razao_aumento": 69.9,
+      "gatilho": {
+        "rede": "Imprensa",
+        "fonte": "O GLOBO",
+        "hora": "2026-12-24T06:30:00Z",
+        "titulo": "Presidente do PL-RJ diverge de Flávio Bolsonaro por orientação de não aderir a bloco de Motta na Câmara",
+        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUk5NTC1HNG5yWm9PUXp6c1NDc0xOTnZPd1dQanQ5Ynd0d1EzaW5OSHFKUkUzMy1qaUxKWmVYeTdlME9xYS1OVndlWWwxdXg3X3RmNFhFM00yb1RtSzhCZnFZUlZkYUpvbWhBczdHNVNBZWJEb3YtemlaZFRrVGdrT2Z6RGRFZW9fXzFXZDRiYTRkMnJVd3JNT3c4OHh2NzlXNE55SHdlX2dneWlZcjM3ZHk3d2x0MEpTV3JIQlVMeFIzdURyWG8xWERMSThST0tFR2FJME5GQldrQ1hnbmZPb1k5R3JzblhScDJQa0pfWFRIT1V40gGDAkFVX3lxTE1qbHZGUUtVcGNEVnRaRllNTVdvM2MtWTBMU01nQmxxREhaUnVpc1cwR2w5MGVhSTRIc3NUTkZUNDk4V3JvSWJkMUlZSG1XRzIya01RNVZSYU5UZmlrM3JiLUhKYVVXZ3NFYUI4eFdqMjg0NjB0NHFGaFVFTGNsSmJiQTN4ODJLbEZ6aE5BdF9vYkh1SXZTT1pzLUJmemlKWTFjbVd3elR2TDB0Qm1iWVdkNHhsaC1yU1VpLXN1aGx2amFsSDZySnNKVVo3QXktM1RBZ2N0T0JBU0hpaWdhVXA0eTJRVmdiVWF1d01FY18zX0hoamxyU0c5ZmUyNHR2TFVSbjQ?oc=5",
+        "peso": 1.0
+      }
+    },
+    {
+      "termo": "promete tarifa",
+      "razao_aumento": 69.0,
+      "gatilho": {
+        "rede": "Imprensa",
+        "fonte": "Folha de S.Paulo",
+        "hora": "2026-12-24T23:37:00Z",
+        "titulo": "Lula promete tarifa zero em 2027, diz que não deixará bets voltarem e admite alta do custo de vida",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxObUNtNWxHUkFFUDF5R2dycG1FX29vUy0xdzZGVzloYTltaXl2YjRxWHZZRG4wenlFV3lUYmpzQko3NmJCWXhVMkpYbVBpaDdXS2VKc3NoTV8yZVRFZkh5LUxlckkxRXktVlpNY1BMV3RNUnppTExYakZMQTYtZGJzSkdDZ1VTLXQ3UTBSd2tkNHREeWpLdlZlRXJrVW5sd0xpT1NHNnl6OGxJTjVEZG9EZElTeURyR3RMRGVTcWF4MFBKbmV1RGJwczZMNWpueU04WGJrWGpPcGxRYnYyMGF2Z2J0OA?oc=5",
+        "peso": 1.0
+      }
     }
   ],
   "nuvem": [
     {
       "termo": "Bolsonaro",
       "peso_relativo": 100.0,
-      "fatia_pct": 24.55,
-      "fontes_distintas": 32
+      "fatia_pct": 20.0,
+      "fontes_distintas": 29
     },
     {
       "termo": "Lula",
-      "peso_relativo": 78.0,
-      "fatia_pct": 19.16,
-      "fontes_distintas": 22
+      "peso_relativo": 82.5,
+      "fatia_pct": 16.5,
+      "fontes_distintas": 23
     },
     {
       "termo": "Flávio",
-      "peso_relativo": 58.5,
-      "fatia_pct": 14.37,
-      "fontes_distintas": 19
-    },
-    {
-      "termo": "Flávio Bolsonaro",
-      "peso_relativo": 53.7,
-      "fatia_pct": 13.17,
-      "fontes_distintas": 18
+      "peso_relativo": 62.5,
+      "fatia_pct": 12.5,
+      "fontes_distintas": 20
     },
     {
       "termo": "Natal",
-      "peso_relativo": 34.1,
-      "fatia_pct": 8.38,
-      "fontes_distintas": 9
+      "peso_relativo": 57.5,
+      "fatia_pct": 11.5,
+      "fontes_distintas": 16
+    },
+    {
+      "termo": "Flávio Bolsonaro",
+      "peso_relativo": 52.5,
+      "fatia_pct": 10.5,
+      "fontes_distintas": 17
+    },
+    {
+      "termo": "Raquel",
+      "peso_relativo": 22.5,
+      "fatia_pct": 4.5,
+      "fontes_distintas": 8
+    },
+    {
+      "termo": "Lyra",
+      "peso_relativo": 22.5,
+      "fatia_pct": 4.5,
+      "fontes_distintas": 8
+    },
+    {
+      "termo": "Raquel Lyra",
+      "peso_relativo": 22.5,
+      "fatia_pct": 4.5,
+      "fontes_distintas": 8
     },
     {
       "termo": "João",
-      "peso_relativo": 22.0,
-      "fatia_pct": 5.39,
-      "fontes_distintas": 9
-    },
-    {
-      "termo": "Campos",
-      "peso_relativo": 22.0,
-      "fatia_pct": 5.39,
-      "fontes_distintas": 9
-    },
-    {
-      "termo": "João Campos",
-      "peso_relativo": 22.0,
-      "fatia_pct": 5.39,
-      "fontes_distintas": 9
-    },
-    {
-      "termo": "Moraes",
-      "peso_relativo": 17.1,
-      "fatia_pct": 4.19,
+      "peso_relativo": 17.5,
+      "fatia_pct": 3.5,
       "fontes_distintas": 7
     },
     {
+      "termo": "Campos",
+      "peso_relativo": 17.5,
+      "fatia_pct": 3.5,
+      "fontes_distintas": 7
+    },
+    {
+      "termo": "João Campos",
+      "peso_relativo": 17.5,
+      "fatia_pct": 3.5,
+      "fontes_distintas": 7
+    },
+    {
+      "termo": "Moraes",
+      "peso_relativo": 17.5,
+      "fatia_pct": 3.5,
+      "fontes_distintas": 6
+    },
+    {
+      "termo": "custo de vida",
+      "peso_relativo": 15.0,
+      "fatia_pct": 3.0,
+      "fontes_distintas": 6
+    },
+    {
+      "termo": "Malafaia",
+      "peso_relativo": 15.0,
+      "fatia_pct": 3.0,
+      "fontes_distintas": 6
+    },
+    {
+      "termo": "Bolsonaro pede",
+      "peso_relativo": 15.0,
+      "fatia_pct": 3.0,
+      "fontes_distintas": 6
+    },
+    {
+      "termo": "Eduardo",
+      "peso_relativo": 15.0,
+      "fatia_pct": 3.0,
+      "fontes_distintas": 6
+    },
+    {
       "termo": "Feliz",
-      "peso_relativo": 14.6,
-      "fatia_pct": 3.59,
+      "peso_relativo": 15.0,
+      "fatia_pct": 3.0,
       "fontes_distintas": 1
     },
     {
       "termo": "Feliz Natal",
-      "peso_relativo": 14.6,
-      "fatia_pct": 3.59,
+      "peso_relativo": 15.0,
+      "fatia_pct": 3.0,
       "fontes_distintas": 1
     },
     {
       "termo": "Christmas",
-      "peso_relativo": 13.9,
-      "fatia_pct": 3.41,
+      "peso_relativo": 13.5,
+      "fatia_pct": 2.7,
       "fontes_distintas": 1
     },
     {
-      "termo": "Noel",
-      "peso_relativo": 13.2,
-      "fatia_pct": 3.23,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "Gonet",
-      "peso_relativo": 12.4,
-      "fatia_pct": 3.05,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "Eduardo",
-      "peso_relativo": 12.2,
-      "fatia_pct": 2.99,
+      "termo": "Brasil",
+      "peso_relativo": 12.5,
+      "fatia_pct": 2.5,
       "fontes_distintas": 5
     },
     {
-      "termo": "Presidente",
-      "peso_relativo": 12.2,
-      "fatia_pct": 2.99,
+      "termo": "Lula promete",
+      "peso_relativo": 12.5,
+      "fatia_pct": 2.5,
       "fontes_distintas": 5
     },
     {
-      "termo": "Michelle",
-      "peso_relativo": 12.2,
-      "fatia_pct": 2.99,
+      "termo": "Casa",
+      "peso_relativo": 12.5,
+      "fatia_pct": 2.5,
       "fontes_distintas": 5
     },
     {
-      "termo": "PL",
-      "peso_relativo": 12.2,
-      "fatia_pct": 2.99,
+      "termo": "Acolhimento",
+      "peso_relativo": 12.5,
+      "fatia_pct": 2.5,
       "fontes_distintas": 5
     },
     {
-      "termo": "bebê reborn",
-      "peso_relativo": 12.2,
-      "fatia_pct": 2.99,
+      "termo": "Casa de Acolhimento",
+      "peso_relativo": 12.5,
+      "fatia_pct": 2.5,
       "fontes_distintas": 5
     },
     {
-      "termo": "Melk",
-      "peso_relativo": 11.0,
-      "fatia_pct": 2.69,
+      "termo": "Jesus",
+      "peso_relativo": 12.0,
+      "fatia_pct": 2.4,
       "fontes_distintas": 1
     },
     {
       "termo": "Grinch",
-      "peso_relativo": 10.2,
-      "fatia_pct": 2.51,
+      "peso_relativo": 11.2,
+      "fatia_pct": 2.25,
       "fontes_distintas": 1
     },
     {
+      "termo": "Avenida",
+      "peso_relativo": 11.0,
+      "fatia_pct": 2.2,
+      "fontes_distintas": 3
+    },
+    {
       "termo": "Campos alerta",
-      "peso_relativo": 9.8,
-      "fatia_pct": 2.4,
+      "peso_relativo": 10.0,
+      "fatia_pct": 2.0,
       "fontes_distintas": 4
     },
     {
       "termo": "João Campos alerta",
-      "peso_relativo": 9.8,
-      "fatia_pct": 2.4,
+      "peso_relativo": 10.0,
+      "fatia_pct": 2.0,
       "fontes_distintas": 4
     },
     {
-      "termo": "Ministério",
-      "peso_relativo": 9.8,
-      "fatia_pct": 2.4,
+      "termo": "promete tarifa",
+      "peso_relativo": 10.0,
+      "fatia_pct": 2.0,
       "fontes_distintas": 4
     },
     {
-      "termo": "PT",
-      "peso_relativo": 9.8,
-      "fatia_pct": 2.4,
-      "fontes_distintas": 3
-    },
-    {
-      "termo": "Motta",
-      "peso_relativo": 9.8,
-      "fatia_pct": 2.4,
+      "termo": "tarifa zero",
+      "peso_relativo": 10.0,
+      "fatia_pct": 2.0,
       "fontes_distintas": 4
     },
     {
-      "termo": "PL RJ",
-      "peso_relativo": 9.8,
-      "fatia_pct": 2.4,
+      "termo": "Lula promete tarifa",
+      "peso_relativo": 10.0,
+      "fatia_pct": 2.0,
       "fontes_distintas": 4
     },
     {
-      "termo": "Presidente do PL",
-      "peso_relativo": 9.8,
-      "fatia_pct": 2.4,
+      "termo": "promete tarifa zero",
+      "peso_relativo": 10.0,
+      "fatia_pct": 2.0,
       "fontes_distintas": 4
     },
     {
-      "termo": "Nikolas",
-      "peso_relativo": 9.8,
-      "fatia_pct": 2.4,
+      "termo": "Michelle",
+      "peso_relativo": 10.0,
+      "fatia_pct": 2.0,
+      "fontes_distintas": 4
+    },
+    {
+      "termo": "mensagem de Natal",
+      "peso_relativo": 10.0,
+      "fatia_pct": 2.0,
+      "fontes_distintas": 4
+    },
+    {
+      "termo": "Willer",
+      "peso_relativo": 10.0,
+      "fatia_pct": 2.0,
+      "fontes_distintas": 2
+    },
+    {
+      "termo": "Tomaz",
+      "peso_relativo": 10.0,
+      "fatia_pct": 2.0,
+      "fontes_distintas": 2
+    },
+    {
+      "termo": "Willer Tomaz",
+      "peso_relativo": 10.0,
+      "fatia_pct": 2.0,
+      "fontes_distintas": 2
+    },
+    {
+      "termo": "PL",
+      "peso_relativo": 10.0,
+      "fatia_pct": 2.0,
+      "fontes_distintas": 4
+    },
+    {
+      "termo": "bebê reborn",
+      "peso_relativo": 10.0,
+      "fatia_pct": 2.0,
       "fontes_distintas": 4
     },
     {
       "termo": "até R",
-      "peso_relativo": 9.8,
-      "fatia_pct": 2.4,
+      "peso_relativo": 10.0,
+      "fatia_pct": 2.0,
       "fontes_distintas": 4
     },
     {
-      "termo": "Mailton",
-      "peso_relativo": 9.5,
-      "fatia_pct": 2.34,
-      "fontes_distintas": 1
+      "termo": "ataque hacker",
+      "peso_relativo": 10.0,
+      "fatia_pct": 2.0,
+      "fontes_distintas": 4
     },
     {
-      "termo": "Peru",
-      "peso_relativo": 8.8,
-      "fatia_pct": 2.16,
-      "fontes_distintas": 1
+      "termo": "Doce",
+      "peso_relativo": 10.0,
+      "fatia_pct": 2.0,
+      "fontes_distintas": 4
     },
     {
-      "termo": "LUSTTheseries",
-      "peso_relativo": 8.0,
-      "fatia_pct": 1.98,
-      "fontes_distintas": 1
+      "termo": "Recife inaugura",
+      "peso_relativo": 10.0,
+      "fatia_pct": 2.0,
+      "fontes_distintas": 4
     },
     {
-      "termo": "LUSTTheseries EP2",
-      "peso_relativo": 8.0,
-      "fatia_pct": 1.98,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "tentativa de golpe",
-      "peso_relativo": 7.3,
-      "fatia_pct": 1.8,
-      "fontes_distintas": 3
-    },
-    {
-      "termo": "WhatsApp",
-      "peso_relativo": 7.3,
-      "fatia_pct": 1.8,
-      "fontes_distintas": 3
-    },
-    {
-      "termo": "quarto mandato",
-      "peso_relativo": 7.3,
-      "fatia_pct": 1.8,
-      "fontes_distintas": 3
-    },
-    {
-      "termo": "mandato de Lula",
-      "peso_relativo": 7.3,
-      "fatia_pct": 1.8,
-      "fontes_distintas": 3
-    },
-    {
-      "termo": "presidente Lula",
-      "peso_relativo": 7.3,
-      "fatia_pct": 1.8,
-      "fontes_distintas": 3
-    },
-    {
-      "termo": "Congresso",
-      "peso_relativo": 7.3,
-      "fatia_pct": 1.8,
-      "fontes_distintas": 3
-    },
-    {
-      "termo": "Planalto",
-      "peso_relativo": 7.3,
-      "fatia_pct": 1.8,
-      "fontes_distintas": 3
-    },
-    {
-      "termo": "Datafolha",
-      "peso_relativo": 7.3,
-      "fatia_pct": 1.8,
-      "fontes_distintas": 3
-    },
-    {
-      "termo": "Malafaia",
-      "peso_relativo": 7.3,
-      "fatia_pct": 1.8,
-      "fontes_distintas": 3
-    },
-    {
-      "termo": "Bolsonaro pede",
-      "peso_relativo": 7.3,
-      "fatia_pct": 1.8,
-      "fontes_distintas": 3
-    },
-    {
-      "termo": "pede a Moraes",
-      "peso_relativo": 7.3,
-      "fatia_pct": 1.8,
-      "fontes_distintas": 3
+      "termo": "Acolhimento Doce",
+      "peso_relativo": 10.0,
+      "fatia_pct": 2.0,
+      "fontes_distintas": 4
     }
   ]
 }
