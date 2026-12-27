@@ -1,165 +1,165 @@
 {
-  "atualizado_em": "2026-12-26T23:38:31Z",
-  "total_analisado": 149,
+  "atualizado_em": "2026-12-27T02:51:45Z",
+  "total_analisado": 152,
   "x_recife": [
     {
-      "termo": "#RESENHADASDIVAS",
+      "termo": "EU AMO MAIS",
       "posicao": 1,
-      "variacao": "=",
-      "direcao": "igual",
-      "url": "https://x.com/search?q=%23RESENHADASDIVAS",
+      "variacao": "NOVO",
+      "direcao": "novo",
+      "url": "https://x.com/search?q=EU%20AMO%20MAIS",
       "ruido": false
     },
     {
-      "termo": "Cuba",
+      "termo": "#MOVIMENTOMARVELWOMEN",
       "posicao": 2,
-      "variacao": "+1",
-      "direcao": "sobe",
-      "url": "https://x.com/search?q=Cuba",
-      "ruido": false
-    },
-    {
-      "termo": "Donnarumma",
-      "posicao": 3,
       "variacao": "-1",
       "direcao": "cai",
-      "url": "https://x.com/search?q=Donnarumma",
+      "url": "https://x.com/search?q=%23MOVIMENTOMARVELWOMEN",
       "ruido": false
     },
     {
       "termo": "Adson",
-      "posicao": 4,
-      "variacao": "NOVO",
-      "direcao": "novo",
+      "posicao": 3,
+      "variacao": "-1",
+      "direcao": "cai",
       "url": "https://x.com/search?q=Adson",
       "ruido": false
     },
     {
-      "termo": "Kassab",
+      "termo": "JV NO ALTAS HORAS",
+      "posicao": 4,
+      "variacao": "=",
+      "direcao": "igual",
+      "url": "https://x.com/search?q=JV%20NO%20ALTAS%20HORAS",
+      "ruido": false
+    },
+    {
+      "termo": "MAIARA",
       "posicao": 5,
+      "variacao": "-2",
+      "direcao": "cai",
+      "url": "https://x.com/search?q=MAIARA",
+      "ruido": false
+    },
+    {
+      "termo": "#NFLnoSportv",
+      "posicao": 6,
+      "variacao": "+2",
+      "direcao": "sobe",
+      "url": "https://x.com/search?q=%23NFLnoSportv",
+      "ruido": false
+    },
+    {
+      "termo": "Cuba",
+      "posicao": 7,
       "variacao": "-1",
       "direcao": "cai",
-      "url": "https://x.com/search?q=Kassab",
+      "url": "https://x.com/search?q=Cuba",
+      "ruido": false
+    },
+    {
+      "termo": "#tapurutwt",
+      "posicao": 8,
+      "variacao": "+1",
+      "direcao": "sobe",
+      "url": "https://x.com/search?q=%23tapurutwt",
+      "ruido": false
+    },
+    {
+      "termo": "#RESENHADASDIVAS",
+      "posicao": 9,
+      "variacao": "-4",
+      "direcao": "cai",
+      "url": "https://x.com/search?q=%23RESENHADASDIVAS",
+      "ruido": false
+    },
+    {
+      "termo": "Top 1",
+      "posicao": 10,
+      "variacao": "-3",
+      "direcao": "cai",
+      "url": "https://x.com/search?q=Top%201",
+      "ruido": false
+    },
+    {
+      "termo": "Carmita",
+      "posicao": 11,
+      "variacao": "-1",
+      "direcao": "cai",
+      "url": "https://x.com/search?q=Carmita",
+      "ruido": false
+    },
+    {
+      "termo": "Táxi",
+      "posicao": 12,
+      "variacao": "+2",
+      "direcao": "sobe",
+      "url": "https://x.com/search?q=T%C3%A1xi",
+      "ruido": false
+    },
+    {
+      "termo": "Marino",
+      "posicao": 13,
+      "variacao": "-1",
+      "direcao": "cai",
+      "url": "https://x.com/search?q=Marino",
       "ruido": false
     },
     {
       "termo": "Nuno",
-      "posicao": 6,
-      "variacao": "NOVO",
-      "direcao": "novo",
+      "posicao": 14,
+      "variacao": "-3",
+      "direcao": "cai",
       "url": "https://x.com/search?q=Nuno",
       "ruido": false
     },
     {
-      "termo": "Bengals",
-      "posicao": 7,
-      "variacao": "NOVO",
-      "direcao": "novo",
-      "url": "https://x.com/search?q=Bengals",
-      "ruido": false
-    },
-    {
-      "termo": "Fátima Bezerra",
-      "posicao": 8,
-      "variacao": "-3",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=F%C3%A1tima%20Bezerra",
-      "ruido": false
-    },
-    {
-      "termo": "Newcastle",
-      "posicao": 9,
-      "variacao": "+2",
-      "direcao": "sobe",
-      "url": "https://x.com/search?q=Newcastle",
-      "ruido": false
-    },
-    {
-      "termo": "Colts",
-      "posicao": 10,
-      "variacao": "NOVO",
-      "direcao": "novo",
-      "url": "https://x.com/search?q=Colts",
-      "ruido": false
-    },
-    {
-      "termo": "#TheGrimLoverEP5",
-      "posicao": 11,
-      "variacao": "-5",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=%23TheGrimLoverEP5",
-      "ruido": false
-    },
-    {
-      "termo": "Ministério das Mulheres",
-      "posicao": 12,
-      "variacao": "NOVO",
-      "direcao": "novo",
-      "url": "https://x.com/search?q=Minist%C3%A9rio%20das%20Mulheres",
-      "ruido": false
-    },
-    {
-      "termo": "Zelk",
-      "posicao": 13,
-      "variacao": "-4",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=Zelk",
-      "ruido": false
-    },
-    {
-      "termo": "Nestha",
-      "posicao": 14,
-      "variacao": "NOVO",
-      "direcao": "novo",
-      "url": "https://x.com/search?q=Nestha",
-      "ruido": false
-    },
-    {
-      "termo": "Cassian",
+      "termo": "TOP GATAS DO ANO",
       "posicao": 15,
-      "variacao": "NOVO",
-      "direcao": "novo",
-      "url": "https://x.com/search?q=Cassian",
+      "variacao": "-2",
+      "direcao": "cai",
+      "url": "https://x.com/search?q=TOP%20GATAS%20DO%20ANO",
       "ruido": false
     },
     {
-      "termo": "Saiko",
+      "termo": "Kassab",
       "posicao": 16,
       "variacao": "+2",
       "direcao": "sobe",
-      "url": "https://x.com/search?q=Saiko",
+      "url": "https://x.com/search?q=Kassab",
       "ruido": false
     },
     {
-      "termo": "Caiado",
+      "termo": "Esperava",
       "posicao": 17,
-      "variacao": "NOVO",
-      "direcao": "novo",
-      "url": "https://x.com/search?q=Caiado",
+      "variacao": "-2",
+      "direcao": "cai",
+      "url": "https://x.com/search?q=Esperava",
       "ruido": false
     },
     {
-      "termo": "#PremierLeagueNaESPN",
+      "termo": "Emerie",
       "posicao": 18,
+      "variacao": "+11",
+      "direcao": "sobe",
+      "url": "https://x.com/search?q=Emerie",
+      "ruido": false
+    },
+    {
+      "termo": "Tony Ramos",
+      "posicao": 19,
+      "variacao": "+2",
+      "direcao": "sobe",
+      "url": "https://x.com/search?q=Tony%20Ramos",
+      "ruido": false
+    },
+    {
+      "termo": "flavio bolsonaro",
+      "posicao": 20,
       "variacao": "-4",
       "direcao": "cai",
-      "url": "https://x.com/search?q=%23PremierLeagueNaESPN",
-      "ruido": false
-    },
-    {
-      "termo": "#OxytoxinSeriesEP8",
-      "posicao": 19,
-      "variacao": "-12",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=%23OxytoxinSeriesEP8",
-      "ruido": false
-    },
-    {
-      "termo": "NBAtt",
-      "posicao": 20,
-      "variacao": "NOVO",
-      "direcao": "novo",
-      "url": "https://x.com/search?q=NBAtt",
+      "url": "https://x.com/search?q=flavio%20bolsonaro",
       "ruido": false
     }
   ],
@@ -173,20 +173,20 @@
     {
       "termo": "Pernambuco",
       "volume": "Últimas 12h",
-      "manchete": "Blog Edmar Lyra: Pernambuco tem 32 reservatórios em colapso e sete completamente secos, aponta Apac",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORHRvWmlMM3QwR3NncFNtOHNjYzJjR0FubFpCaVBfMTRhWHo5T1RaRFotSUNJN2RrVG9qTUlPMy12SmNVOUR2cllwbVQ1UUxMcTJaVlRzcjM1TUJQV3hlbk9UaXdFT3hjc0V0UnVBQnpHYklXMVV5THlTaUdoMGVRR3hUMzktSFJxZkpQdm4zbERSdWFVUnpCOG9icUk3RmlUN3VqbHNmY0MzcHAz?oc=5"
+      "manchete": "Blog Edmar Lyra: CPRH aponta nove trechos de praias impróprios para banho em Pernambuco; Pina está na lista",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQek1jVTY5cFZraWNnRlVzWVhtZjVuVUVwVEd2Q3J2WmpyZ1Btd3o4ektRMDBzYTFZZEhGWW5tU0VxZnJUN1Z4YzVyb0sza1UzVFFOZWpnRG5SR3pQRG03aUVFYWp2MlpQdERGQTZBeHF4R2o0LVBISGJBYXFoVHpjdmtXT0VZVDBRd1l2cnRJbWpWX1pJeWU2NjRjcVpkMzBYWDhtUHpUOHJMWUt0a3ZnZDRoclNoOHc?oc=5"
     },
     {
       "termo": "Pernambuco",
       "volume": "Últimas 12h",
-      "manchete": "Diario de Pernambuco: Virada Recife 2027: shows começam neste sábado com transmissão ao vivo pelo Diario de Pernambuco",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxONHNqZThuVFpITEdjM0Yzbnlac19xLUFlTHhZX1N0TzFURjlyUnowZDdMdUVnQlo2RGc3cGdTZ1MtSXZ5TlJuMGNvM1l2RmpTQWFRb3IwS3lBOUhpQU1LM1M1QjBUTkdvbXVUWmZ4dWFCSXpqRWpqM3Q1R0dLdmliQVkybGFkZ2xsaGhBWG5iSjVtMXZ5LV9jS0g1eS0weGNTbzE0MWVWbmc5eE9lZUppNlFKWGZveUcydjFmNi1Sd3hpLU1QbE9PQzNscVNZY0Q5ODN0OGYydE45Yy1SVTJ2NXdtbmxoVlRvYXhreXc1aHA1QzYyWnlRZFdB?oc=5"
+      "manchete": "Jornal do Commercio: Igor Maciel: Pernambuco precisa de mais capital privado para cuidar das estradas",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYWlOZjE5bXdLLXQ1cWR1RzVoTmpjb3VDSmsta1BXTVpjSjJFMWh3a0lvcUZEWWFacG96S0UzbHBJUHBiTGY2ZkR2aEdHMmxJSUxiZi1OUktRN2ZkT1dXTVczSW1fVmw1c2hpVk5uRU1JbllVUl83LWhXY25EZ0tOVzVobzdjdFVpeU1ZNE9FemhUVlRVSjI2N09zUjJPZ1k2WW00UW5wOExfNXNWb1pkbDdCU1pSLVR6VXc2bzhTYlpUNExuNGk1cmNiRQ?oc=5"
     },
     {
       "termo": "Pernambuco",
       "volume": "Últimas 12h",
-      "manchete": "Exame: Usar bebê reborn para conseguir vantagens pode gerar multa de até R$ 20 mil em Pernambuco",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQelNPbWphbG92bTFhd3VrMjczRFJYeC1RSjhOSFRBZlU4cmpfOVdHNlI5Umd4c0VUTFk3U3FraVJTV2MzRmRzWklwOXFMS1NMRndkVEwtRVB1ZTVxR1FHaUhiSlZzdjFCaHVnYm80SGQyRFk1eklDZEF6ZUdnZ1V1MmVIdWV1dTNpTjNja1plamJBWWQ0T2w1MUpVQU5UOVJnTVBVVTJrMEY1TjV6dG1fUUJaRlA?oc=5"
+      "manchete": "Diario de Pernambuco: Justiça rejeita recursos e mantém proibição de festas de torcidas organizadas em Pernambuco",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNMjN5YXFtVDFsTGU2UUpxQ3dmd0wtaXk3bFo2eXdmWUZGQi1nVmQtejcxbDhnVXQya0gxR0pKeEcwOVdNcG1zZWFvV1dQYjIxTlNGVG1uSkpMa3d3VVBFeXhGajUydkFId0wzRDdCT3YxWm5ZUG8ybFdfZHNMMl82SGRVWFpabjFIbE1NQ0VhZkR4b0QtMDJnbmIwM2Z6TjJLZGxTVHFxMklzQ1M2ZUZUZFF3VWs2Slg1VGtSa2JSb1VSdWVyWlF0QU1wd09obXF5MFNFMlVqWmRIM2RValZLaWlHdnplOWt2eTA3bXlycUVyUXkt?oc=5"
     },
     {
       "termo": "Recife",
@@ -197,8 +197,14 @@
     {
       "termo": "Recife",
       "volume": "Últimas 12h",
-      "manchete": "G1: Virada Recife começa neste sábado com shows gratuitos de Claudia Leitte, Ludmilla e Raphaela Santos; veja horários e saiba como chegar",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVk0ycUdUYjlMYjNLSEQwVTFqZUJOb1RyQnR6NzU5NmJjUXN5Ml9DTnhnTW91RWVYNTRveXRDdThnYnhwQm5qUW9ucFRQRFhCaDlpbWVPWURtSDQ1NXdNcXBsRjR5allkaEJuU21YbmhmR2V2U01RRXpaTzUwYTR5TmdFQkpiSElEeTdDSGhsUXlHMC02N3VxdWZsc0xfbWRYcm5BbXBOWFd3WUw3blJpUHFvRGY5R0puYkR5X0tncjVSUdIB0AFBVV95cUxQOFJZZkZWQjVmMHduOXN1QU92LXdabE1KbXB3UEJpcHc3SUNYRURzZzZBMWQ1RGI2YTVxRFVha3puU2FCdkRfNjdOeDJqWjE4dDB3ekJhaHp2RVFhVXdtVDRaY3JFZXhsNTd6X2JIeFlteDNwdDVvMTlnanVyczd2RENyYi1zejFfUEhpLXFBNzVCbExEMS1Ya0luZ3hmcndmVzdrWWJVQUNOTWQ0Sy1ZbFdUYk0wUW1wdDY2eFFEeGw1VU02Y09nM1ZQcUdjMVdG?oc=5"
+      "manchete": "Jornal da Paraíba: Mulher desaparece após viajar de Recife para João Pessoa; Polícia investiga o caso",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOV3QyME5WaVNHbFZWVFdxUGJjVi11QWxPTUI3bVl0anZVdW9rM0Exc2xuTGJlUHlfOHp6U05nTnBITGpaMFN2cUJwRnNuVzRWT3NkMFRvWGRZQmlTa3ZrNFpSX2ZRcUJ2NHJQSjlNcWdpUHI2TGRPNnluTEZNRmozQ3BYdDZFZlRSa1ZaMk9pRHlLNHV0ZW5Camd3V1MxSnhRZ1BPQWhSUk1oWXZSSnZiWWpHc2htMVNPLW5SYi1ZONIBxwFBVV95cUxQaU40c1Q2M2JRWkEtMGc3NURVWkJibEdqSUZoLVVRUkZVcm53OUYwaUpjM3hYYkN1dmJ4bXMybzBValdHTmh6SEkwVTRfQU5kWHZIR2E3bnpnY1hUOXM3YTZXYkxadWpTVzRyX216TmdONHJvVUF5Q01iSEUyblZaNEVESVZ3LWVHZWN0UkVUOVlBbVk2ZjJPTXhaWGw2OEJydjBPY2owZlNTaXVuVG9GV2EzeFRrMFg3bGtNeWVfWTN1MVdXdFk0?oc=5"
+    },
+    {
+      "termo": "Recife",
+      "volume": "Últimas 12h",
+      "manchete": "RecifeMais: Virada Recife 2027: horários dos shows e como chegar",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPM0pkU3pYbGxVUTV2WW1XZkEzLXczVWRyaXkxVTFSa1g0UFlaODU0d3g5bmtKcXlDRkpyS0JvQ3p2VHh6WFB4b0tpMFFhYVhlNmxlQXhuc3J1UFVxOFJSTmtxNlQwcTdPVnlLQzBHZmV2LXVuRjRVdG9jYWFELUFfMGprazIxYmhad2J2blNVajdDcjQybU04bWRKUl9BRExROVE?oc=5"
     },
     {
       "termo": "Recife",
@@ -207,34 +213,16 @@
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE12SldySTBXUVZEM2FiX3BvMjZYNnJGLW9PeXFLajQ2SjJhQl82aEc0TjN4N0c3RkZzYzBRR0N2STFnSzZFZmRINTZvTmJGR0I4OWdFakZ0aGtwaWc3YUlRNUdKMEJTQTBZX1RTa0JTdHViT2Y3?oc=5"
     },
     {
-      "termo": "Recife",
-      "volume": "Últimas 12h",
-      "manchete": "R7: Além das praias: Recife encanta com patrimônio histórico, cultura e sabores regionais",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNi1BOTVPSGF5SWpsaU50aE9JRW54eXRHdkdDcWUyVkw0Mk1OZUJpM0RKWTZsSERFQWVjRGxUX2lIYTNHRm1RaHZGUWFLNG1XNUs5ZVBzWGtEN29yaU04QzlnNHBnc1NyaHJZcXFfWFZSNUk1NFRhU1Z1TzhmUWhSeU1KZHZmcG9HY1A5Y0F5eEpSTDkwZVRxRU16UHpxSE81azRvakkyNWRFbEJFUWlZenVTOWdveUNmT0dhOURVcGlIbk9XWUJFTldsSlZWRkVTMl9mcEZpV3RMSG83M0Fma2VQcw?oc=5"
-    },
-    {
       "termo": "Região Metropolitana do Recife",
       "volume": "Últimas 12h",
-      "manchete": "Metropolitana FM Caruaru: RÉVEILLON 2027 TERÁ 4.699 POSTOS DE SEGURANÇA NAS ORLAS DA REGIÃO METROPOLITANA DO RECIFE",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUjFTZ2p5M1RaYmx4ZUpGN0YtY1hMSXlQRjR0MU9wcFIwelNWRXBmOHVsY2FTaVh1T3ZVMXllNzlkZE02cmlVNW0wNGlpX3B0UU5NWHltOFBRcERMaEhmZ1RuM2Nicno1RnVEbzdDZUxxU0JERjRMTWFCYm9WRFJrWTVFdlNWWjdHVUJrQ3FuMnFYNHJEN0dpWHV3QVVDZUJ6b0Rteno0MHVMdFYwYmJZdVVNMTdORWV6eU5UQzNvNEV2Y01vVnhn?oc=5"
-    },
-    {
-      "termo": "Região Metropolitana do Recife",
-      "volume": "Últimas 12h",
-      "manchete": "CBN Recife: SDS mobiliza 4,6 mil postos de trabalho para segurança do Réveillon 2027 em Pernambuco",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaFhTaVRMc0xieXdoSmVXaG5jRXp1SnpHYkdCLW55WXl2ZVJsOFJtUVBzNkZPd3o5b0VtVk1iMUc0MklacGtQSUNpME9qVExncnpCOXAtYnNHLWpWZ2o5cG1lTkhfdG1SSF84dnpteFZoQW1hME5yNEl2YkR5azZjcnY3VU4tTGloM3Q0Y0hrSjhVRlJYY1VtdFF2SFBDSDBvYzBQWlJKWXpUOFhQRGJ1b3VLSkVPSlYxY1EtdzlqLUw?oc=5"
+      "manchete": "Terra: Réveillon do Recife terá quatro linhas especiais de ônibus com tarifa de R$ 25; veja quais",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNVFZ1czd0Rzh6aDQxVkozazVoWkJ1MTY3WDhXcnVNdmRsX3FQQnpNS1hCcUlyalhpelF2WkI1UXVpSUZoRmd1T0d3VGFOVzVySUdvd0xRNmE5Nk44QTIta1ZqYnNFLVpfV19wSXVhb2dNWWpzTmFMX2J3RU1ZeFZlLS03TFhaejVwSWxHUWJab2U4bm8zWmUyTm9PbFE1dDFxSlhPLVFtVzh6QTlMdWJyeFVaaUV0OEVxdW1Va3NpdWI5MmxxaDRLTTVjbDFaYTdDTDFlZjJjRG51U09zLVV6QWZHOGR4bkwtTVhreWxnLXJJREp0TFJnbUxGZzE?oc=5"
     },
     {
       "termo": "Região Metropolitana do Recife",
       "volume": "Últimas 12h",
       "manchete": "Blog do Banana: Pernambuco terá sábado de calor intenso e possibilidade de chuva rápida no interior",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQmVCVV9VOGU2akpjdnQ2Y1VVYTF0bVpzaW9UclFVdUFoREJhbE03TUxDSHZpSUxqbFpXVzRiTE9wZk9seW41WWxRRVRIWkozUVZlb0ZFV1NRaHBmMV9RMEFreVUwdzNmQWhoR1plclJJMWZCVkxfRGlteHdjZkpQT0dkMXNEWWhOc1R2MkJlSVZSaWhkcXlIQ21WbDVkOXh3ZmpsUDVodWdEd0lBLW9EVFhvZw?oc=5"
-    },
-    {
-      "termo": "Região Metropolitana do Recife",
-      "volume": "Últimas 12h",
-      "manchete": "Terra: Mulher é morta a tiros em Jaboatão dos Guararapes na madrugada de Natal",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPQ2dsbTFWSzJJNURXWHNuZkVMTU1tcWIyMTk1d3BoeG9WWXg5U2V5Yi05a0tCUENPWEk5amRQUDhmRUdJRGtlZzJlN3hyZU8xQW1vak5VNVp1RWVJNjFMX0JRZmFiRGVJOWtyVkdXcjZwTURsQnZlMTdYWWd1cEx5UzBsNTRLUUlGUVY2Q1hDdjdnZlJiOHcwSHBvZWtJUnVVSmlvdFFlSi1DRGI1WW9GU0lCVzVJU1N3VjZ3UVdqWlZaSGZzcGhuMlRTTUpoX0ZqTWNrTHpFUWtoWVlSMndKelpnNVdMenpyZXpLejRDdHgwU2VIZU9jbGZ3?oc=5"
     },
     {
       "termo": "Alepe",
@@ -255,12 +243,6 @@
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbFZ5MDBDUndhYTBERzlKWHVtTzQzcmltUUNTRi10ZGFSSlhPR1ZrdkJ0bDdyS3dQR0RoZ2h1eWNSWnlkLTVXb0dFcUJxTG4zM3RjMEx2czR6SHlZc1VKajlDcUJOY0V3VDdhT3Fab3gtV3R3a1JkYXpMNG40R1VrbmlyY3c2QktsS2NDQmV5dzlHV3c?oc=5"
     },
     {
-      "termo": "Alepe",
-      "volume": "Últimas 12h",
-      "manchete": "Portal Fala News: Alepe terá 15 deputados estreantes a partir de 2027; veja o que muda na Assembleia",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE14aFd6TS1MX0sycWtGQVIwVEUyN3E3YnliMU9BeHdpSkNMVHVrZ2ZiWDN0WW9hWUdhUktJZC01UjhYSlZTQlJKTXBwV1dFWkZYTVVBWXp4QWhod0JMN0hZdkdUU0g1VDJXNkRSUkgxZXZCaGhCaHdqclZR?oc=5"
-    },
-    {
       "termo": "Governo de Pernambuco",
       "volume": "Últimas 12h",
       "manchete": "Diario de Pernambuco: Raquel Lyra celebra escolha de Gilberto Kassab para Ministério das Cidades",
@@ -275,68 +257,32 @@
     {
       "termo": "Governo de Pernambuco",
       "volume": "Últimas 12h",
-      "manchete": "Portal Fala News: João Campos e Luciana Santos discutem espaço de Pernambuco no governo Lula",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTUpiMHpDaW5JbWpQak5uazIwVmtxS0dpbjc1bzNyaHR1SHdsTzFvV21KazI4dTB5NzJNR3dreVkwTVA2ekVNcVVxY1IxbVZHRzcxZGM4a0RqMW91V2UtQTlMR2UwRU9scHRoNU01SDEzX043Ni1yZnhzVHNhYVQ5RklEb0I3T3RxQ3JUSW96bUxWbWpmS3VV?oc=5"
+      "manchete": "Blog Edmar Lyra: SDS mobiliza 4,6 mil postos de trabalho para segurança do Réveillon em Pernambuco",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWFlKTTRjMTFEbkd2WmNwcHBQeVJKMzdkMnVBVmJndGE4OE5lSFRlci1ULTV0czg0eERqUWpkdVljQ3NPUHhFTm80a2JxSExYc3J1RkdlblViZVNTTW9NNFJPM3F2bTFGcDhoUmhmU0YwTHQ0d1FxY18zVUVpZk40X2cyT0xjOVI0UXp4REdkRTgxcWJiMXpzQ0d5VjE5NFVtSkZZUEU5TFV6V3c?oc=5"
     },
     {
       "termo": "Governo de Pernambuco",
       "volume": "Últimas 12h",
-      "manchete": "Blog do Bruno Muniz: Governo de Pernambuco reduz previsão orçamentária para construção de barragem no Agreste",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeDR4V0NwN294cnVOY3VwbF9JZWVqa05JaW1qb2RpOXY5RmhqMS1MTGxFcjdldzBMRDhTRHlaaG1jdHM0TG1NOF9UaVVsX3FnNGtIQ1pCWllXNFB2NGYyRmNXS0ZWTHVad3FDWWhqUmFnR1ZsVDN1V2M1RFFveElxOW13b2U1WnROWHBVNmln?oc=5"
+      "manchete": "Blog do Magno: Pedro Campos cobra respostas do Governo de PE sobre desaparecimento de jovem em Petrolina: “gravíssimo”",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNaXRPWHRBUzlSTlRpNElVSzNRMWVZZVd6aDRVQzBTREhYcGtGS293cXlYdUlmSnZoOTUwMDRvU1dEb2xUNWp2cWE4b2ZfTlpCVl9EMWZ6VTNmOXI1SURFTkxxOV9yOVgtLW9EcmI5VlBPR0ctSzF2U2ppakM3RnNYSXlNUDJQUWU5X2dqZXMxS3EwOHpLUm9zeGpzQ3gxRkVUcElKakFGaldqRlpQbUxieWFFT0hNSmxSbWJDOThfbWlzdVEwM2R2YldMcU1aUk1wRUtqd3Z4QmcwWTRpYndPMndwekMyZw?oc=5"
     }
   ],
   "picos": [
     {
-      "termo": "horários dos shows",
-      "razao_aumento": 50.0,
+      "termo": "Ministério das Cidades",
+      "razao_aumento": 126.5,
       "gatilho": {
         "rede": "Imprensa",
-        "fonte": "Portal Fala News",
-        "hora": "2026-12-26T11:56:00Z",
-        "titulo": "Virada Recife 2027 começa neste sábado com Claudia Leitte, Ludmilla e Luísa Sonza; confira os horários dos shows",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdXFyeGV0eE54WG5FT0JuSjU1cURUOTlfWDBYNkhHTDY5aEhZS0trMTE4RXl3ODVzZ1Y2UG5leGxaT2wybmd1MjhWakhpYnliVmZsbnYyd1FEcnFzOElIRHc1RE10bUNSWWh4dThHNzg2Wnk1VlFMMjVSVVkydVkwbmxkaUpkaG5Bd1hIOQ?oc=5",
-        "peso": 1.0
-      }
-    },
-    {
-      "termo": "confirma Fátima",
-      "razao_aumento": 50.0,
-      "gatilho": {
-        "rede": "Imprensa",
-        "fonte": "Brasil de Fato",
-        "hora": "2026-12-26T16:12:00Z",
-        "titulo": "Lula confirma Fátima Bezerra nas Mulheres e Kassab nas Cidades e cobra apoio no Congresso",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNc0tNV2F6Z2czbXRMU0hEVVZQQlphb2w3SGNlMDRxQmVUU3lvclc1OHpTQTY4RUJDTkw1c05WSEcteDhIUVpWWmc2ajEzNllXajBsU3h4SUs5Z3NGM1EzMXNCbUVCbEp5cllRblVYbXdteFVZYWxVdVJ2dm1KWXRXQ1ZFYlFaV0pteTFFNVZWbnVTb1FOaTNlUV85T0JWUEJQOEVGYmtMSG5CenZZQUlhbGJlTEZ3QV9NOF9tQkUzLV9yZUhfR3hxWUhldzNZUQ?oc=5",
-        "peso": 1.0
-      }
-    },
-    {
-      "termo": "Lula confirma Fátima",
-      "razao_aumento": 50.0,
-      "gatilho": {
-        "rede": "Imprensa",
-        "fonte": "Brasil de Fato",
-        "hora": "2026-12-26T16:12:00Z",
-        "titulo": "Lula confirma Fátima Bezerra nas Mulheres e Kassab nas Cidades e cobra apoio no Congresso",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNc0tNV2F6Z2czbXRMU0hEVVZQQlphb2w3SGNlMDRxQmVUU3lvclc1OHpTQTY4RUJDTkw1c05WSEcteDhIUVpWWmc2ajEzNllXajBsU3h4SUs5Z3NGM1EzMXNCbUVCbEp5cllRblVYbXdteFVZYWxVdVJ2dm1KWXRXQ1ZFYlFaV0pteTFFNVZWbnVTb1FOaTNlUV85T0JWUEJQOEVGYmtMSG5CenZZQUlhbGJlTEZ3QV9NOF9tQkUzLV9yZUhfR3hxWUhldzNZUQ?oc=5",
-        "peso": 1.0
-      }
-    },
-    {
-      "termo": "confirma Fátima Bezerra",
-      "razao_aumento": 50.0,
-      "gatilho": {
-        "rede": "Imprensa",
-        "fonte": "Brasil de Fato",
-        "hora": "2026-12-26T16:12:00Z",
-        "titulo": "Lula confirma Fátima Bezerra nas Mulheres e Kassab nas Cidades e cobra apoio no Congresso",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNc0tNV2F6Z2czbXRMU0hEVVZQQlphb2w3SGNlMDRxQmVUU3lvclc1OHpTQTY4RUJDTkw1c05WSEcteDhIUVpWWmc2ajEzNllXajBsU3h4SUs5Z3NGM1EzMXNCbUVCbEp5cllRblVYbXdteFVZYWxVdVJ2dm1KWXRXQ1ZFYlFaV0pteTFFNVZWbnVTb1FOaTNlUV85T0JWUEJQOEVGYmtMSG5CenZZQUlhbGJlTEZ3QV9NOF9tQkUzLV9yZUhfR3hxWUhldzNZUQ?oc=5",
+        "fonte": "Diario de Pernambuco",
+        "hora": "2026-12-26T21:59:26Z",
+        "titulo": "Raquel Lyra celebra escolha de Gilberto Kassab para Ministério das Cidades",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcEM1MkdNckxKbnU1T0ZqTHFmZzg2dWhiUjVFWHFmLVpSNDQwUFRELXpqZS13ZlRnUFNnU1VmdzBlQVluR3JnMUhJOWR4UkxmYmFoZFVtZ1VaWGdqaU5ZOGhJYzRjVDBaV0ktdlA2Y2FTeXZNM3VRYmo4NDh1ZGFIbXo5RkxBUVhHaUVaYjR4UGZubHp5UkxOMXlXeGZXdzRCV2h0bzVsNHV6TW03cFdQUkdXeDh1elh2MFhBMG1tOWpmdnpvSWVNVURFQk5LcVF6Uno4NFBoelUwRDA0N0E?oc=5",
         "peso": 1.0
       }
     },
     {
       "termo": "Gilberto",
-      "razao_aumento": 45.5,
+      "razao_aumento": 58.8,
       "gatilho": {
         "rede": "Imprensa",
         "fonte": "G1",
@@ -348,7 +294,7 @@
     },
     {
       "termo": "Gilberto Kassab",
-      "razao_aumento": 45.5,
+      "razao_aumento": 58.8,
       "gatilho": {
         "rede": "Imprensa",
         "fonte": "G1",
@@ -359,26 +305,62 @@
       }
     },
     {
-      "termo": "Bolsonaro com marqueteiro",
-      "razao_aumento": 41.7,
+      "termo": "Exército",
+      "razao_aumento": 58.8,
       "gatilho": {
         "rede": "Imprensa",
-        "fonte": "ND Mais",
-        "hora": "2026-12-26T11:51:59Z",
-        "titulo": "PL 'abre o cofre' e assume dívida de R$ 5,5 milhões da campanha de Flávio Bolsonaro com marqueteiro",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUWxOdXc2Yl9mcWFaczZ3LWlOZEVxQVZTSjl2amJxUXkwODFqd0hrLUVsR0Mwbk84ZlpJUzJuS0J3ZGVmandPaGNRYUgwcjk5RGtkb0ctM2tRUG53SUJ1S09ENWtRTjk0cldFLWtfd2RNaHk4YjVQUDhqVkJEYlZVSjRhbXZzTUk?oc=5",
+        "fonte": "O GLOBO",
+        "hora": "2026-12-26T10:00:00Z",
+        "titulo": "Processo de expulsão de Jair Bolsonaro do Exército completa 100 dias parado",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTllWSG10a1RTWTdWb05VNTZmMGF5ME01emt5VEVUU05BNURVRDJkSzVmNjVCMklsYTQ0Nm1tRmNtMEVWZFphYXVKcFBUaUExemd4S1FaNXVEcm9oaFg5MmlNbWFMVVE3QkQ2aU9oY2laS2ZvQ190NDRyQmMtLXNLZ0lTTy1CZjdYRDZ0SU1HTkV0UFZ0VU5QQy0yTnY4ZUFTNTZUejdIY19wQzlZLWZmeDgzb3ZpNlNJRWxUdlM1TzU3M3NPY01pd25kWWp4WFpWQURkZNIB4wFBVV95cUxNY0hoX09YOHZqbFBRVWtBd1k4R3REZG5mSjk0OEUyTzlOUWJwd2Z2WUY2QW5uQUhBRFBFNzZFNkRlcmNGU2xqSVc2cEdCZXJ3b0haLVlPWW1EWUV2MEliU3AxZW1iSnNXLXFRYlk2TElIX0VFbjVIQVoyREUyWkM5X1pSSUo0d3VHeG5SVmhkOGFxN2ZIODNWZW9sRXM1VHZYblF6bHg1VnhHRkQ3Nk5kYXdUVTRULW9QMFRCNDNrSXFiSlFmQk5iOFJPREhKZXhGNG1xVl94bmgzTXpfakR0MHoyNA?oc=5",
         "peso": 1.0
       }
     },
     {
-      "termo": "Réveillon 2027",
-      "razao_aumento": 41.7,
+      "termo": "Lyra celebra",
+      "razao_aumento": 58.8,
       "gatilho": {
         "rede": "Imprensa",
-        "fonte": "CBN Recife",
-        "hora": "2026-12-26T12:44:46Z",
-        "titulo": "SDS mobiliza 4,6 mil postos de trabalho para segurança do Réveillon 2027 em Pernambuco",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaFhTaVRMc0xieXdoSmVXaG5jRXp1SnpHYkdCLW55WXl2ZVJsOFJtUVBzNkZPd3o5b0VtVk1iMUc0MklacGtQSUNpME9qVExncnpCOXAtYnNHLWpWZ2o5cG1lTkhfdG1SSF84dnpteFZoQW1hME5yNEl2YkR5azZjcnY3VU4tTGloM3Q0Y0hrSjhVRlJYY1VtdFF2SFBDSDBvYzBQWlJKWXpUOFhQRGJ1b3VLSkVPSlYxY1EtdzlqLUw?oc=5",
+        "fonte": "Diario de Pernambuco",
+        "hora": "2026-12-26T21:59:26Z",
+        "titulo": "Raquel Lyra celebra escolha de Gilberto Kassab para Ministério das Cidades",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcEM1MkdNckxKbnU1T0ZqTHFmZzg2dWhiUjVFWHFmLVpSNDQwUFRELXpqZS13ZlRnUFNnU1VmdzBlQVluR3JnMUhJOWR4UkxmYmFoZFVtZ1VaWGdqaU5ZOGhJYzRjVDBaV0ktdlA2Y2FTeXZNM3VRYmo4NDh1ZGFIbXo5RkxBUVhHaUVaYjR4UGZubHp5UkxOMXlXeGZXdzRCV2h0bzVsNHV6TW03cFdQUkdXeDh1elh2MFhBMG1tOWpmdnpvSWVNVURFQk5LcVF6Uno4NFBoelUwRDA0N0E?oc=5",
+        "peso": 1.0
+      }
+    },
+    {
+      "termo": "celebra escolha",
+      "razao_aumento": 58.8,
+      "gatilho": {
+        "rede": "Imprensa",
+        "fonte": "Diario de Pernambuco",
+        "hora": "2026-12-26T21:59:26Z",
+        "titulo": "Raquel Lyra celebra escolha de Gilberto Kassab para Ministério das Cidades",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcEM1MkdNckxKbnU1T0ZqTHFmZzg2dWhiUjVFWHFmLVpSNDQwUFRELXpqZS13ZlRnUFNnU1VmdzBlQVluR3JnMUhJOWR4UkxmYmFoZFVtZ1VaWGdqaU5ZOGhJYzRjVDBaV0ktdlA2Y2FTeXZNM3VRYmo4NDh1ZGFIbXo5RkxBUVhHaUVaYjR4UGZubHp5UkxOMXlXeGZXdzRCV2h0bzVsNHV6TW03cFdQUkdXeDh1elh2MFhBMG1tOWpmdnpvSWVNVURFQk5LcVF6Uno4NFBoelUwRDA0N0E?oc=5",
+        "peso": 1.0
+      }
+    },
+    {
+      "termo": "Raquel Lyra celebra",
+      "razao_aumento": 58.8,
+      "gatilho": {
+        "rede": "Imprensa",
+        "fonte": "Diario de Pernambuco",
+        "hora": "2026-12-26T21:59:26Z",
+        "titulo": "Raquel Lyra celebra escolha de Gilberto Kassab para Ministério das Cidades",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcEM1MkdNckxKbnU1T0ZqTHFmZzg2dWhiUjVFWHFmLVpSNDQwUFRELXpqZS13ZlRnUFNnU1VmdzBlQVluR3JnMUhJOWR4UkxmYmFoZFVtZ1VaWGdqaU5ZOGhJYzRjVDBaV0ktdlA2Y2FTeXZNM3VRYmo4NDh1ZGFIbXo5RkxBUVhHaUVaYjR4UGZubHp5UkxOMXlXeGZXdzRCV2h0bzVsNHV6TW03cFdQUkdXeDh1elh2MFhBMG1tOWpmdnpvSWVNVURFQk5LcVF6Uno4NFBoelUwRDA0N0E?oc=5",
+        "peso": 1.0
+      }
+    },
+    {
+      "termo": "Kassab no Ministério",
+      "razao_aumento": 58.8,
+      "gatilho": {
+        "rede": "Imprensa",
+        "fonte": "Jornal do Commercio",
+        "hora": "2026-12-26T23:16:22Z",
+        "titulo": "Kassab no Ministério das Cidades pode reforçar alinhamento do governo Raquel Lyra com Lula",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUGh0ZDk5TTREQzcxV2NFWlFoZndLOWVqOGQ3SmhGVkY5SEYyb0VnZFJrc2ItbFV4Y05EOVo3WWNucmhZbFZhUTZpLXlZWnIyZ3RFU2hhSjI0UVlaWThSdmJmOGV2Qndld0RVdUdKalVLWEhQMGFZUnVuN3VjYlYwWlNLZ192SFRSMzBRcnh4QWlPN2Nia2pUNlQzZDduT2tzMF9mcG5ya3doT2Z6RkhWbnJrR3kxUUd6ZWxfV1RCckFMelN2SS1Pdk5HZENlNFczLVVN?oc=5",
         "peso": 1.0
       }
     }
@@ -387,271 +369,271 @@
     {
       "termo": "Bolsonaro",
       "peso_relativo": 100.0,
-      "fatia_pct": 20.83,
-      "fontes_distintas": 32
+      "fatia_pct": 21.03,
+      "fontes_distintas": 35
     },
     {
       "termo": "Lula",
-      "peso_relativo": 90.0,
-      "fatia_pct": 18.75,
-      "fontes_distintas": 23
+      "peso_relativo": 75.6,
+      "fatia_pct": 15.9,
+      "fontes_distintas": 22
     },
     {
       "termo": "Flávio",
-      "peso_relativo": 57.5,
-      "fatia_pct": 11.98,
-      "fontes_distintas": 20
+      "peso_relativo": 58.5,
+      "fatia_pct": 12.31,
+      "fontes_distintas": 21
     },
     {
       "termo": "Flávio Bolsonaro",
-      "peso_relativo": 57.5,
-      "fatia_pct": 11.98,
-      "fontes_distintas": 20
-    },
-    {
-      "termo": "Kassab",
-      "peso_relativo": 42.0,
-      "fatia_pct": 8.75,
-      "fontes_distintas": 13
+      "peso_relativo": 56.8,
+      "fatia_pct": 11.95,
+      "fontes_distintas": 21
     },
     {
       "termo": "Raquel",
-      "peso_relativo": 37.5,
-      "fatia_pct": 7.81,
-      "fontes_distintas": 12
-    },
-    {
-      "termo": "Natal",
-      "peso_relativo": 30.0,
-      "fatia_pct": 6.25,
-      "fontes_distintas": 11
-    },
-    {
-      "termo": "Lyra",
-      "peso_relativo": 27.5,
-      "fatia_pct": 5.73,
-      "fontes_distintas": 10
-    },
-    {
-      "termo": "Raquel Lyra",
-      "peso_relativo": 27.5,
-      "fatia_pct": 5.73,
-      "fontes_distintas": 10
-    },
-    {
-      "termo": "PL",
-      "peso_relativo": 27.5,
-      "fatia_pct": 5.73,
-      "fontes_distintas": 11
-    },
-    {
-      "termo": "Cidades",
-      "peso_relativo": 25.0,
-      "fatia_pct": 5.21,
-      "fontes_distintas": 10
+      "peso_relativo": 36.6,
+      "fatia_pct": 7.69,
+      "fontes_distintas": 13
     },
     {
       "termo": "Carlos",
-      "peso_relativo": 25.0,
-      "fatia_pct": 5.21,
-      "fontes_distintas": 9
+      "peso_relativo": 31.7,
+      "fatia_pct": 6.67,
+      "fontes_distintas": 12
     },
     {
-      "termo": "Fátima",
-      "peso_relativo": 24.8,
-      "fatia_pct": 5.16,
-      "fontes_distintas": 7
+      "termo": "Lyra",
+      "peso_relativo": 29.3,
+      "fatia_pct": 6.15,
+      "fontes_distintas": 11
     },
     {
-      "termo": "Bezerra",
-      "peso_relativo": 24.8,
-      "fatia_pct": 5.16,
-      "fontes_distintas": 7
+      "termo": "Raquel Lyra",
+      "peso_relativo": 29.3,
+      "fatia_pct": 6.15,
+      "fontes_distintas": 11
     },
     {
-      "termo": "Fátima Bezerra",
-      "peso_relativo": 24.8,
-      "fatia_pct": 5.16,
-      "fontes_distintas": 7
+      "termo": "Kassab",
+      "peso_relativo": 28.0,
+      "fatia_pct": 5.9,
+      "fontes_distintas": 10
+    },
+    {
+      "termo": "Natal",
+      "peso_relativo": 26.8,
+      "fatia_pct": 5.64,
+      "fontes_distintas": 11
+    },
+    {
+      "termo": "PL",
+      "peso_relativo": 26.8,
+      "fatia_pct": 5.64,
+      "fontes_distintas": 11
     },
     {
       "termo": "Campos",
-      "peso_relativo": 22.5,
-      "fatia_pct": 4.69,
-      "fontes_distintas": 6
+      "peso_relativo": 22.0,
+      "fatia_pct": 4.62,
+      "fontes_distintas": 7
     },
     {
       "termo": "campanha de Flávio",
-      "peso_relativo": 22.5,
-      "fatia_pct": 4.69,
+      "peso_relativo": 22.0,
+      "fatia_pct": 4.62,
       "fontes_distintas": 9
     },
     {
-      "termo": "Ministério",
-      "peso_relativo": 21.7,
-      "fatia_pct": 4.53,
-      "fontes_distintas": 7
-    },
-    {
-      "termo": "Mulheres",
-      "peso_relativo": 21.7,
-      "fatia_pct": 4.53,
-      "fontes_distintas": 7
+      "termo": "Cidades",
+      "peso_relativo": 19.5,
+      "fatia_pct": 4.1,
+      "fontes_distintas": 8
     },
     {
       "termo": "Alepe",
-      "peso_relativo": 20.0,
-      "fatia_pct": 4.17,
+      "peso_relativo": 19.5,
+      "fatia_pct": 4.1,
       "fontes_distintas": 6
     },
     {
+      "termo": "Carlos Bolsonaro",
+      "peso_relativo": 19.5,
+      "fatia_pct": 4.1,
+      "fontes_distintas": 7
+    },
+    {
+      "termo": "dívida de R",
+      "peso_relativo": 19.5,
+      "fatia_pct": 4.1,
+      "fontes_distintas": 8
+    },
+    {
       "termo": "João",
-      "peso_relativo": 20.0,
-      "fatia_pct": 4.17,
+      "peso_relativo": 17.1,
+      "fatia_pct": 3.59,
       "fontes_distintas": 6
     },
     {
       "termo": "João Campos",
-      "peso_relativo": 20.0,
-      "fatia_pct": 4.17,
+      "peso_relativo": 17.1,
+      "fatia_pct": 3.59,
       "fontes_distintas": 6
     },
     {
-      "termo": "dívida de R",
-      "peso_relativo": 20.0,
-      "fatia_pct": 4.17,
-      "fontes_distintas": 8
-    },
-    {
-      "termo": "neste sábado",
-      "peso_relativo": 17.5,
-      "fatia_pct": 3.65,
+      "termo": "Malafaia",
+      "peso_relativo": 17.1,
+      "fatia_pct": 3.59,
       "fontes_distintas": 7
     },
     {
-      "termo": "Carlos Bolsonaro",
-      "peso_relativo": 17.5,
-      "fatia_pct": 3.65,
-      "fontes_distintas": 6
-    },
-    {
       "termo": "milhões da campanha",
-      "peso_relativo": 15.0,
-      "fatia_pct": 3.12,
+      "peso_relativo": 14.6,
+      "fatia_pct": 3.08,
       "fontes_distintas": 6
     },
     {
-      "termo": "RESENHADASDIVAS",
-      "peso_relativo": 15.0,
-      "fatia_pct": 3.12,
+      "termo": "Réveillon",
+      "peso_relativo": 14.6,
+      "fatia_pct": 3.08,
+      "fontes_distintas": 6
+    },
+    {
+      "termo": "EU AMO",
+      "peso_relativo": 14.6,
+      "fatia_pct": 3.08,
       "fontes_distintas": 1
     },
     {
-      "termo": "Cuba",
-      "peso_relativo": 14.3,
-      "fatia_pct": 2.97,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "Donnarumma",
-      "peso_relativo": 13.5,
-      "fatia_pct": 2.81,
+      "termo": "MOVIMENTOMARVELWOMEN",
+      "peso_relativo": 13.9,
+      "fatia_pct": 2.92,
       "fontes_distintas": 1
     },
     {
       "termo": "Adson",
-      "peso_relativo": 12.8,
-      "fatia_pct": 2.66,
+      "peso_relativo": 13.2,
+      "fatia_pct": 2.77,
       "fontes_distintas": 1
     },
     {
+      "termo": "ALTAS",
+      "peso_relativo": 12.4,
+      "fatia_pct": 2.62,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "JV NO ALTAS",
+      "peso_relativo": 12.4,
+      "fatia_pct": 2.62,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "Ministério",
+      "peso_relativo": 12.2,
+      "fatia_pct": 2.56,
+      "fontes_distintas": 5
+    },
+    {
       "termo": "Ministério das Cidades",
-      "peso_relativo": 12.5,
-      "fatia_pct": 2.6,
+      "peso_relativo": 12.2,
+      "fatia_pct": 2.56,
       "fontes_distintas": 5
     },
     {
       "termo": "governo Lula",
-      "peso_relativo": 12.5,
-      "fatia_pct": 2.6,
+      "peso_relativo": 12.2,
+      "fatia_pct": 2.56,
       "fontes_distintas": 5
     },
     {
-      "termo": "Jair",
-      "peso_relativo": 12.5,
-      "fatia_pct": 2.6,
+      "termo": "neste sábado",
+      "peso_relativo": 12.2,
+      "fatia_pct": 2.56,
       "fontes_distintas": 5
     },
     {
-      "termo": "Jair Bolsonaro",
-      "peso_relativo": 12.5,
-      "fatia_pct": 2.6,
-      "fontes_distintas": 5
+      "termo": "Fátima",
+      "peso_relativo": 12.2,
+      "fatia_pct": 2.56,
+      "fontes_distintas": 4
     },
     {
-      "termo": "Malafaia",
-      "peso_relativo": 12.5,
-      "fatia_pct": 2.6,
-      "fontes_distintas": 5
+      "termo": "Bezerra",
+      "peso_relativo": 12.2,
+      "fatia_pct": 2.56,
+      "fontes_distintas": 4
+    },
+    {
+      "termo": "Fátima Bezerra",
+      "peso_relativo": 12.2,
+      "fatia_pct": 2.56,
+      "fontes_distintas": 4
     },
     {
       "termo": "Willer",
-      "peso_relativo": 12.5,
-      "fatia_pct": 2.6,
+      "peso_relativo": 12.2,
+      "fatia_pct": 2.56,
       "fontes_distintas": 3
     },
     {
-      "termo": "Réveillon",
-      "peso_relativo": 12.5,
-      "fatia_pct": 2.6,
-      "fontes_distintas": 5
-    },
-    {
       "termo": "Silvestre",
-      "peso_relativo": 12.5,
-      "fatia_pct": 2.6,
+      "peso_relativo": 12.2,
+      "fatia_pct": 2.56,
       "fontes_distintas": 5
     },
     {
       "termo": "São Silvestre",
-      "peso_relativo": 12.5,
-      "fatia_pct": 2.6,
+      "peso_relativo": 12.2,
+      "fatia_pct": 2.56,
       "fontes_distintas": 5
     },
     {
-      "termo": "Nuno",
-      "peso_relativo": 11.2,
-      "fatia_pct": 2.34,
+      "termo": "MAIARA",
+      "peso_relativo": 11.7,
+      "fatia_pct": 2.46,
       "fontes_distintas": 1
     },
     {
-      "termo": "Bengals",
-      "peso_relativo": 10.5,
-      "fatia_pct": 2.19,
+      "termo": "NFLno",
+      "peso_relativo": 11.0,
+      "fatia_pct": 2.31,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "Sportv",
+      "peso_relativo": 11.0,
+      "fatia_pct": 2.31,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "NFLno Sportv",
+      "peso_relativo": 11.0,
+      "fatia_pct": 2.31,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "Cuba",
+      "peso_relativo": 10.2,
+      "fatia_pct": 2.15,
       "fontes_distintas": 1
     },
     {
       "termo": "Gilberto",
-      "peso_relativo": 10.0,
-      "fatia_pct": 2.08,
-      "fontes_distintas": 4
+      "peso_relativo": 9.8,
+      "fatia_pct": 2.05,
+      "fontes_distintas": 3
     },
     {
       "termo": "Gilberto Kassab",
-      "peso_relativo": 10.0,
-      "fatia_pct": 2.08,
-      "fontes_distintas": 4
+      "peso_relativo": 9.8,
+      "fatia_pct": 2.05,
+      "fontes_distintas": 3
     },
     {
-      "termo": "Lula confirma",
-      "peso_relativo": 10.0,
-      "fatia_pct": 2.08,
-      "fontes_distintas": 4
-    },
-    {
-      "termo": "PT",
-      "peso_relativo": 10.0,
-      "fatia_pct": 2.08,
+      "termo": "Mulheres",
+      "peso_relativo": 9.8,
+      "fatia_pct": 2.05,
       "fontes_distintas": 4
     }
   ]
