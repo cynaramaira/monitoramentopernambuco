@@ -1,165 +1,165 @@
 {
-  "atualizado_em": "2026-12-28T08:52:33Z",
-  "total_analisado": 129,
+  "atualizado_em": "2026-12-28T19:58:46Z",
+  "total_analisado": 148,
   "x_recife": [
     {
-      "termo": "frank ocean",
-      "posicao": 1,
-      "variacao": "=",
-      "direcao": "igual",
-      "url": "https://x.com/search?q=frank%20ocean",
-      "ruido": false
-    },
-    {
       "termo": "Cuba",
-      "posicao": 2,
+      "posicao": 1,
       "variacao": "=",
       "direcao": "igual",
       "url": "https://x.com/search?q=Cuba",
       "ruido": false
     },
     {
-      "termo": "Harry Potter",
-      "posicao": 3,
-      "variacao": "=",
-      "direcao": "igual",
-      "url": "https://x.com/search?q=Harry%20Potter",
-      "ruido": false
-    },
-    {
-      "termo": "EU AMO MAIS",
-      "posicao": 4,
-      "variacao": "=",
-      "direcao": "igual",
-      "url": "https://x.com/search?q=EU%20AMO%20MAIS",
-      "ruido": false
-    },
-    {
-      "termo": "Feliz Natal",
-      "posicao": 5,
-      "variacao": "=",
-      "direcao": "igual",
-      "url": "https://x.com/search?q=Feliz%20Natal",
-      "ruido": false
-    },
-    {
-      "termo": "Saiko",
-      "posicao": 6,
-      "variacao": "=",
-      "direcao": "igual",
-      "url": "https://x.com/search?q=Saiko",
-      "ruido": false
-    },
-    {
-      "termo": "Adson",
-      "posicao": 7,
-      "variacao": "=",
-      "direcao": "igual",
-      "url": "https://x.com/search?q=Adson",
-      "ruido": false
-    },
-    {
       "termo": "Trump",
-      "posicao": 8,
+      "posicao": 2,
       "variacao": "NOVO",
       "direcao": "novo",
       "url": "https://x.com/search?q=Trump",
       "ruido": false
     },
     {
-      "termo": "Snape",
-      "posicao": 9,
-      "variacao": "-1",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=Snape",
+      "termo": "lana",
+      "posicao": 3,
+      "variacao": "+1",
+      "direcao": "sobe",
+      "url": "https://x.com/search?q=lana",
       "ruido": false
     },
     {
-      "termo": "#CriançaNãoÉMãe",
+      "termo": "ethel",
+      "posicao": 4,
+      "variacao": "+1",
+      "direcao": "sobe",
+      "url": "https://x.com/search?q=ethel",
+      "ruido": false
+    },
+    {
+      "termo": "Estados Unidos",
+      "posicao": 5,
+      "variacao": "NOVO",
+      "direcao": "novo",
+      "url": "https://x.com/search?q=Estados%20Unidos",
+      "ruido": false
+    },
+    {
+      "termo": "China",
+      "posicao": 6,
+      "variacao": "=",
+      "direcao": "igual",
+      "url": "https://x.com/search?q=China",
+      "ruido": false
+    },
+    {
+      "termo": "Ditadura",
+      "posicao": 7,
+      "variacao": "+1",
+      "direcao": "sobe",
+      "url": "https://x.com/search?q=Ditadura",
+      "ruido": false
+    },
+    {
+      "termo": "Havana",
+      "posicao": 8,
+      "variacao": "-1",
+      "direcao": "cai",
+      "url": "https://x.com/search?q=Havana",
+      "ruido": false
+    },
+    {
+      "termo": "Paulo André",
+      "posicao": 9,
+      "variacao": "+10",
+      "direcao": "sobe",
+      "url": "https://x.com/search?q=Paulo%20Andr%C3%A9",
+      "ruido": false
+    },
+    {
+      "termo": "Epstein",
       "posicao": 10,
       "variacao": "-1",
       "direcao": "cai",
-      "url": "https://x.com/search?q=%23Crian%C3%A7aN%C3%A3o%C3%89M%C3%A3e",
+      "url": "https://x.com/search?q=Epstein",
       "ruido": false
     },
     {
-      "termo": "#xuxanaglobo",
+      "termo": "#JYPEProtectHYUNJIN",
       "posicao": 11,
-      "variacao": "=",
-      "direcao": "igual",
-      "url": "https://x.com/search?q=%23xuxanaglobo",
+      "variacao": "+2",
+      "direcao": "sobe",
+      "url": "https://x.com/search?q=%23JYPEProtectHYUNJIN",
       "ruido": false
     },
     {
-      "termo": "JULIETTE NO SHOW DA VIDA",
+      "termo": "ONE LABEL EXPLAIN",
       "posicao": 12,
-      "variacao": "-2",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=JULIETTE%20NO%20SHOW%20DA%20VIDA",
-      "ruido": true
+      "variacao": "+4",
+      "direcao": "sobe",
+      "url": "https://x.com/search?q=ONE%20LABEL%20EXPLAIN",
+      "ruido": false
     },
     {
-      "termo": "#NFLnoSportv",
+      "termo": "JYPE INVESTIGATE YOUR STAFF",
       "posicao": 13,
-      "variacao": "-1",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=%23NFLnoSportv",
+      "variacao": "+5",
+      "direcao": "sobe",
+      "url": "https://x.com/search?q=JYPE%20INVESTIGATE%20YOUR%20STAFF",
       "ruido": false
     },
     {
-      "termo": "#MOVIMENTOMARVELWOMEN",
+      "termo": "América Latina",
       "posicao": 14,
-      "variacao": "-1",
+      "variacao": "-4",
       "direcao": "cai",
-      "url": "https://x.com/search?q=%23MOVIMENTOMARVELWOMEN",
+      "url": "https://x.com/search?q=Am%C3%A9rica%20Latina",
       "ruido": false
     },
     {
-      "termo": "#tapurutwt",
+      "termo": "Gabigol",
       "posicao": 15,
       "variacao": "-1",
       "direcao": "cai",
-      "url": "https://x.com/search?q=%23tapurutwt",
+      "url": "https://x.com/search?q=Gabigol",
       "ruido": false
     },
     {
-      "termo": "Christmas",
+      "termo": "Os EUA",
       "posicao": 16,
-      "variacao": "-1",
+      "variacao": "-5",
       "direcao": "cai",
-      "url": "https://x.com/search?q=Christmas",
+      "url": "https://x.com/search?q=Os%20EUA",
       "ruido": false
     },
     {
-      "termo": "carla madeira",
+      "termo": "Miami",
       "posicao": 17,
-      "variacao": "NOVO",
-      "direcao": "novo",
-      "url": "https://x.com/search?q=carla%20madeira",
+      "variacao": "-5",
+      "direcao": "cai",
+      "url": "https://x.com/search?q=Miami",
       "ruido": false
     },
     {
-      "termo": "Turquia",
+      "termo": "Taiwan",
       "posicao": 18,
-      "variacao": "-1",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=Turquia",
+      "variacao": "+2",
+      "direcao": "sobe",
+      "url": "https://x.com/search?q=Taiwan",
       "ruido": false
     },
     {
-      "termo": "Atleta",
+      "termo": "Fidel",
       "posicao": 19,
-      "variacao": "-1",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=Atleta",
+      "variacao": "+2",
+      "direcao": "sobe",
+      "url": "https://x.com/search?q=Fidel",
       "ruido": false
     },
     {
-      "termo": "Kassab",
+      "termo": "#V_Birthday",
       "posicao": 20,
-      "variacao": "-1",
+      "variacao": "-3",
       "direcao": "cai",
-      "url": "https://x.com/search?q=Kassab",
+      "url": "https://x.com/search?q=%23V_Birthday",
       "ruido": false
     }
   ],
@@ -167,164 +167,224 @@
     {
       "termo": "Pernambuco",
       "volume": "Últimas 12h",
-      "manchete": "Diario de Pernambuco: Vai chover no Réveillon? Veja previsão da Apac para Pernambuco nesta semana",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWjk4LXloVXhyVnVaeGlQTGcwX3dHSmo0N3JHX2lzS1djSXltTVJ1U1BjUkZGeWdLaWc0bGJjUUhiTG9EWHNCQUJwdFFIOWVzdjRxVUxoRFFmanZqd3doRElzZTBTOHZWV1NfZS1jcFlZTkwwblV5Q0Z1WXpqLUdUMVpDaG92TE84c0lNZENYcVowUFZxOGh4WHpoSUhSS2RKUk9mandOc3ROdWpOb3lvdGNBa0VzT0RVZ3BCZ1JyckVpc0p0TGluNjdUNTNEdW51UGlHUmQ0NXhidWpOZHc?oc=5"
+      "manchete": "Mercado e Eventos: Pernambuco alcança marca histórica de 10 milhões de passageiros, no Aeroporto dos Guararapes",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPano3Z0ZhWXY2cHo3TW1KZ1lMTDRGa242S3Qxd2FVSkVoZUc1djFKN2dIZ2RGdk1iR3VyU1hvOW9BNkR5clNSbzRDSHlwNDJtYk0wSTBTNGVXbEV2MHRPUXUwdDFfQ1U4YW1VS0gtdTBBNHdhaGpjUXo5YThveFdYRlpaMG1BZU1yOWRwQy1qNEdueWNCTl82WXlidnUtcFVxOWt5QUZNUF8tVlhEeWczZ0luV1VDOGRBY1lmbkNSdENkaTFyRk1LMzNCVTQwYjVPa3VGeEJiRGRteXk2?oc=5"
     },
     {
       "termo": "Pernambuco",
       "volume": "Últimas 12h",
-      "manchete": "G1: Previsão do tempo hoje para Tracunhaém (PE): Sol com muitas nuvens e pancadas de chuva à tarde; muitas nuvens à noite, sem chuva",
-      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQdnd4eUlVWDU1LUVFYms0YXdJd1EwOF84ZG1UZHpHdzdJQzh5alY4bkk4SHlMRUN3U0lmMkdGelZSQWdaXzd4UkVYMkE1SU1qVkpYV1J5T243Z1BPc0tWZE9Tdm56QTh5U21rZXNfV2hTQkhwYklmQWl4a2tLOUJmZGVUb1FoUWVIdTY0Ump2dGpyc0NkTkZaUlQ2azNhdDU1UjZsSFppT2IxaE96YXBaa0VadXZSb0VyTlVFZnRCM0lIMFZZUVNzS3llQWJrelA2QlduODh6a0lkZkRrSVA0bGZRZlg0YUw1X0d0cFhrUEQyVnMwY21kbTFabWdwNGpKVEZEZnFkU0RNSGV2Rm9WQWJ3bmFzX3NaeXpmeDFEaEdfSGN6dUxmVtIBtwJBVV95cUxPcW9VVTMtVkpheDVNS2lqanlkcVZkZ2dYSWtRVW1IWkF3aWpQcWJ2VWl2UkVXZzYzMDNzVXJpMkdQVTNmZWk5a0tQT2JadkNnRGRFRFRNNWpTcHVVTUcwejUzMlgtODlrb3plcklTOU9ncmcwR0NDblNmTEk3QmN1NXVrS2JNX095VU5XSk1BX1owZ0kzbnBWV2ZxcFFjZm1lSmxwNnBacDhYeFdLN2hmTFVTd00zQmpJZW82eFVZMG1CRDdTVUNsMm4yVzduS0F2eTZnT1FXd3dZMjRxd1gwci1BZnk3VXZFc0I4UFNTSl9nQVF4OTBvRWoyQ1AyTmYxQk1BdDZkckNDOVB0RWZMUlc4SXI1ZE1XVWlzdUxrUWRTQk13Vk14VDQ5RThRbjV3R2pJczlhZw?oc=5"
+      "manchete": "Panrotas: Grupo Praia dos Carneiros anuncia investimento de R$ 48 milhões em Pernambuco",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdDhjYzVhaGZvOGM1elp2LUtoTG16OE5qM1VNQ0JBd2hURm5HOUhlMmx3NFVmbEhYWmFnRE5LR0xuSUdQcXVQb21FanVQLWhSUEhBNHp6RmJFeGVsR2phYlR5c1RQQ2swR1pCdnZxQkEtVmF1QVpRX2FTX2dWc2hMM04wSldYeDRkSXYyLVBHcmUzNWdoWmJkX0c3ak45YnBiS2E0c29GQUNrNDFha2wtZjVJdEdfdGRwNER6RzYyTEhZbTBuajhZekItV0NGQkVFSUtwaEV2VjZ3YzlPNDMyRWlB?oc=5"
     },
     {
       "termo": "Pernambuco",
       "volume": "Últimas 12h",
-      "manchete": "G1: Previsão do tempo hoje para Itaquitinga (PE): Sol com algumas nuvens e chuva passageira; à noite, muitas nuvens mas com tempo firme",
-      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQRlZmZUZmQnlMRklPVGZ2REpxaWZ4RzFWT01yNmhZUHlNaTdFZUItWHFMVk9SeWQxV3pid1FfaTZNSGVUWXZSTUlib2RrZjZpUFNmanM3aGtEZG9DVmlPNDJoM2xYbU41bFYtNkhlck5kLU0xRnR4WjNMR0RNY1gwV2RmLW9Wd1RObEhzamwtWlpDeFFFcEhiRXFjX1M1b2w5MFFHRTMzcEVsTWpPZVllOXpfeFlwNUlYNXFremlmNVlheWFQX1FtYjJpdWQ5b0NLQmRvcVZNT29JQnR6MVNkQ085TF9QZnd2eHpPSXFwTGwtNTRyUWtqQmZpUWNSc1NYZVc0UjJ3Z2NnNHhyajVUNzdBblhMeE1aU2xUaDFfNXcwY0tuWHZUbG9QQWnSAbsCQVVfeXFMT00xV084WThGRy0xQlh4dlpobWxCbDdVZHBRNXV0V3c2eGlZY1dndUZVRU1fRTc1LXBkSUd0Rnhld1pCOGpYRzNOQlFkdFR2S01MSUtSU3dHNGY1Q0d5QWZnUlh4cHpGQ0RySFpGS1ozMHlwd29VVXRBSmhvLVNhbWhzc2dRUkVwdXFySHl3MXhHbXlwU2Z5YW5XbFgzRWFlSTF5RWdWcEgxUDN6MW5OaHlaU3RiaXhXM094XzJBUDVodXBFVWF3eldvQzB4cEo2T2lBU3EydEgtYVRsbXlhcHd6cmhWbEpFNzRxY3Z3ekxyRGE4MzNGdEp3SFREeTQ3eS11TFRuZl9helV2ZjY3NERxeXhMd2IxY3pOVGx0Qm9Oam84dngwMllKVEcxM1BjdGVEZktsenRnOHpV?oc=5"
+      "manchete": "Blog Cenário: Pernambuco registra 10 milhões de passageiros e bate recorde anual no Aeroporto do Recife",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNODdvZmVoc3dlaER5bGEwN1N1bXRROE1kZG1NbXFQTG9fMmgyVHYyOHFnZjZsaHpwcWRJS2hVQUJoeXJrRG9LbFY0X3N2d3Jnbjc5TldMRV9aZjk4dWlpU2x5b204OXdURktRb2VnNDV5c1Y1MzJXdm03c1NBMnVHNnI3VmJ0azQyLVBwVTRobTdhcWtuWGV6WGxvaVk1UUhzUmpINmR3STNPTTRtZE41dzc1WFJPZzZtTHlMVEdOTnlNUWktaFE?oc=5"
     },
     {
       "termo": "Pernambuco",
       "volume": "Últimas 12h",
-      "manchete": "G1: Previsão do tempo hoje para o Recife (PE): Sol com algumas nuvens; chove rápido durante o dia e à noite",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxObWVHcnd5SHVwLVdpbXUyNG05UV9RMFF4amRaRzcxM1g0MHB4T1JpdkFPRFFkQkhmUE1NN1RRVkRzendVZmpZcjNoeUpwVnN6bkpQMGZlTEdxaHRxWGV6Y1hZNWpWVTM3bFByS0dud1pNN3VOak43enA5V28xTzNCYnVCR0NsZy1VeERtVU1CUEJxWjNOQU8tNHlxQjRUZmZaMW9VMUpmN3RKd1I1eXh4Q1RNZkJmNF9iN1RVamZBZERzWUQxOFljdkx3Z3N6RnpMelJ4R3VZYkJXX2ZqVmNlS1I2a1dUTnFoejVISWxkMlZMbFFHc05KaTZNVi1wcC1CZ3djU3NqSFTSAZcCQVVfeXFMTVV5ZWQtUUV4Q1FWMHVscTB6SG9lNkwwQmFjcVBySjZKMnFwS2VIYnZmcU9XVUJUam1lRmRXVzVYTFE2WnJEQlRCR04tTzFvSzBmdVBYVXZ1bjdxczhITENCT1FhUV9DUXBvdG9tYlNpQnNwR1hfXzhSTU5ISFVhNnlINndwZGV2cWxPNEZ3NVZ4WEE3WjY2bTJleVRBYW5RZnpPazFBRFVCNng2Q0Q3N015VnFQUEw5T0ZGUjVtSllLT2c0ZC0tVExxZU5BUEVHOFEzSWVINHVkbExLamFqcThKYzY1TUtPSXhXX0E3TnBrMmlYTFdKMjBTTG5yR0o5eE91M09mb1hjekM0YWhscld3T0RfUzdR?oc=5"
+      "manchete": "Folha de Pernambuco: Pernambuco ocupa 18ª posição em ranking de gestão estadual e mantém desafios em saúde e segurança",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeXhoeWpDTjZrcGROekdta3I1Q08xRDBGR1lYemFtWEZENlpia0FBbGo0Qm5fMjRIRnlIc3VGb0pSQk9yVUN6alo1aG54TjZXdDZodjNVOUd2d3F1VHNHbmc4VzJJVkVOUEkyY2FqZk5sR1lRRzlSbmtNTTVOQ3FId1UzUEdtZW9VRDJBQ04wSXJmOVROUlNhbV9mNkgzNl9qa3AyQ1I4SElENkd6bV9VbNIBtAFBVV95cUxNNHRwZGtidHgyNU5LaHpDRUNkdC1pS0xmeVBTUktGMUZHd1gxVTVOVWlFSTE5TjFtTEd1UUQzV1g3WjU1OXFvWEV4UHlfRmZSWjdLcHFDbzFDNzVvTXk5cTZ4YVJtaDBMUHhwM2RncW41RkhXSHpJZS11ZEdnajJEc19VV3l5SnZQT0FBdHJjTWFueVVfNzAwcGN5TktSOHZ3TnV1Rk5nSEVlQVdlV0syOHowblQ?oc=5"
+    },
+    {
+      "termo": "Pernambuco",
+      "volume": "Últimas 12h",
+      "manchete": "ANF - Agência de Notícias das Favelas: Nova linhagem da Covid-19 já circula em Pernambuco e reforça alerta para vacinação - ANF",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOVV1YTZ4elpQME4zcndVWG1GVjd6WEVCRTgzRWo3VS04VE1ITmhhX2VyUElldGdiMjNrajFUaW81TGNqczBZdmM0TnFEWnkyS3JJMzhjOHNGbmxPRXlicVNocVdpTHRRMGxQa2FkLW54bnhFclVpY2MwdFgyNXNQd2FqWkZ1LUNMa21XSjRRN2ZBdmszcUVESjRJa211M19xbzdqUFJsM1Yydw?oc=5"
     },
     {
       "termo": "Recife",
       "volume": "Últimas 12h",
-      "manchete": "Folha PE: Mulher desaparece após sair em viagem do Recife para João Pessoa; Polícia investiga o caso",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNDZQdG15V04wcTYxa0d3ekNyUzVIcDVwTkRxMmpkaWxEcEhtQXZFZE1hWVB2NV8yaTU2Q003ekc3dG55U3pYaG01Z2s0NlNFeWdyRVlyNGdoQmlrYTVRNWRnRTlWLXc0aGRtcVhOTGtLS2JweWdPT2hRQ1Q1cTRUWWFydmlPRDZEOGEtQU9aZC1acEtSUTNTRFFvdy0tLVFtajF5aE1xMU1hWUxj0gGwAUFVX3lxTFBNNkpkZUZtdzlRbmRNWTRDSFdYaXprTlJUSWpaQzBiSHRPc3JXekFhZ18tX0tULU15QUNFMDBVc0hhdE8xVkh0ZmlIY0hZb053OW9aT05IQzd6bVc3NVhSSnFJSUhpdzRlYjMyZV9tVTFwYXdoTzlBZXhvUm9fQXkwNlduaGZSbzZxMkZ5bXlvZkVWZXdGS09zb3RGS0RCd09yX3pHMUhGa054cWI0NUNN?oc=5"
+      "manchete": "UOL Notícias: Mulher desaparece após sair de Recife para João Pessoa; polícia investiga",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNeEVXY2V5Yy1SV0dzN2tQanBzZnJvdUJLbnpQa1hVREhBTDVnbzN5dWVSVFF2Y3JyajgyUzFfOTc4ejBjeTZuTnFYSDJKUnJxQzJIRGZsR1hzUFNrOHF3c3BPSzdpZkVrU09KWW5Mdnc5QTFLdVdGUmtEVzQwZ01oRUdZdDdKX3BvdFR4dVVhUjF4RUotV0VtSFM5aUFoYVRwajZyUUNfMno1NGgyNENSdUc4UGRuQmtQenpmeXQyZDQtQmZjTG1BRTBwUVhJS0VjUmFZMHkzMFZPM00?oc=5"
     },
     {
       "termo": "Recife",
       "volume": "Últimas 12h",
-      "manchete": "Paraíba Já: Urgente: mototaxista que fez viagem com estudante desaparecida de Recife para João Pessoa é preso",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TRk1LeTh0NGJUTHJsTmE2RV9WcE9IdC1NbkFKTTZ1TU9VLXdiTkstTUdodXE1U3hpNTRPN0pkSC1jYkRVRW9kUG1XVmlMS1NjVWtyRk4teWVoNkpRUUZ0R0p3Y0ZsZ3M?oc=5"
+      "manchete": "Panrotas: Aeroporto do Recife supera 10 milhões de passageiros pela primeira vez na história",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQWmMtV0VETTB0MUl5ZXZmMFlYNlVpMkxRX0t4YWhHMUliaVpSdFpEMzNad1llZndYR3Rybm1uUUVKRFVzaTBrSXNNMndHcWdDQWQ1ZERSeVpXWHZ2blRvU2Rqb1lKRjdaajNXWlBxSm9XMHVvRTRtbi0zMzdqQ0l1cFBXallndWd6Z1l2VmUxbmR4YndSSmlROTYzYmp5RndYM2tEdHRuSDVMREwwYkRjWW1hY1ZueFloU194X21MRDNlcTBfNEp5cm9vaHZrTll0M2NJbzlhbUJMdkJUbEtldzkxOA?oc=5"
     },
     {
       "termo": "Recife",
       "volume": "Últimas 12h",
-      "manchete": "Jovem Pan: Previsão do tempo hoje para Recife (PE): Muitas nuvens, com máxima de 32°C",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNd3Vjcjk1RVhhYjRUcUV6RDJUUGxvTXhPb19aMkE3VVhpUWltR0U2TXFhOU9mczF2SjYyQWhHQmd2M1VNcUhjSEdzRzRTNHM5aEprNmsyZEpSeTFNUC1UY212cjl0OTh2dmlZQVh4LUNsVWZvWk1kMUZfQlZHc1BSQQ?oc=5"
+      "manchete": "Folha de Pernambuco: Mototaxista é preso após desaparecimento de mulher que viajou para João Pessoa",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSUtKNDNRR19QT200eUFCcFpoOVQzcWFnOFNheEx2cGZvOGJWUWUzNGdTMEkwdXpMRHN4S1JvRGMzZ2dQc1ZaZzdSLVRoUUQwSXg1aThCczZ1WFUyVGJRQVJZT29WT21OQnltaU1oQ2tYQm5UOW9UcEhjTVNwYkZmLVpsU0xldk8zbmNMMEJ3UzAzRlptZVp1Slo3ZmhWRmJaMTB4NnlWWHg5b25rVjJRUEN1bUrSAbgBQVVfeXFMTlVGcS01Q3A2bWZENnBib3VLWUYtbG00dlNtclI0UHRURUNualhVek90dk9zbDVCendqRURaUHYtSjc1OW1Yc3lESFd5d1lPNHpscG1JUjRfQjdhcDFoY3Y1NmczSEVyOE51U0FNWVMwdFVHUVVabXk0ZFNWemkwQkVYMFUwajFiWGVOQU1peVpONWlrUGJ4cnpnMHZXNlZqemREeVdOalhuVVI5MDVCSndFN3FhWnVoYw?oc=5"
+    },
+    {
+      "termo": "Recife",
+      "volume": "Últimas 12h",
+      "manchete": "G1: Mototaxista suspeito do desaparecimento de estudante em viagem para João Pessoa é preso no Grande Recife",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPUkhWMXFkQmEzaWpyU09jVXR5dFR2VEpITHFjSTNzdmtIbGZKcjM0QXROYVphOTBsaXRnbkdPbkQteG9pZndqdk15c29hNl95ODZ5VkQtbm8taG16RFZmZ3VEaGRfVnFFNmhjOVRXZ2VidmllWTEtNC10Yy1KQTZ4Nmlud0pmel9RYlp6XzNDSHVHR19KT09LVURFcnAxTDVuejNpWWltM2RJSGd3STVjVTRLUklVYWVXRHNXWW9pVktpNWFEU09EbHZ6SENQVEZ3aTlrcEJXZHdjYldmalZpY3RoNGVGb243cHF0R3FEbzVxX3lzSkd5ZGx0dFQ3Zmc2blUtTndMNNIBlgJBVV95cUxNajUydHRQXzRweXp6bjRvenUwZ3o5SnhQMnVVbXYtaHlzNzBNTWotS25LNmV0aEdqMXVRVGZHLUQ1UVZNVXB4cFU0bUp6ZzBuZXZQZFFqazhOSWo2c1d2N0dZanhKc1BNQTRISXpSODV3bUtJVWZfQ1RsRWpFWHBBVUIwUTZuN0tGa3dPSW5YbHo1NkhxMGFCNnBNQ3cwczVNTDNORzBrMmFaRHZjNW5Ja1pZRElVa19ZSnVPZWl4bm1UR1JIV2xuWVVOUklWRUpxUXRDNlBLUHFQOTYzWTlNbzdoN21jNVlvYldFMno0M0w2S1pTMVpJYnBOTWwybHczemstV0lVLXFDeHBTTnhvWXhYcGZtUQ?oc=5"
+    },
+    {
+      "termo": "Recife",
+      "volume": "Últimas 12h",
+      "manchete": "Jornal da Paraíba: Mototaxista que transportou estudante desaparecida de Recife a João Pessoa é preso",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc251T0t2N3dhNlhWczZpOHRJTnVHajVUdGFQMHllb0lBWWVHWGFFaGg3dml3aURTM210ZW9HTkViS0JQdmdBZEdHUEVVdXFod0V2Ym43cWl4dlAwYjQ1TVlMdkRqMmIzZ29admlDUFJ0c29JR0ViZzdFdTdUYTZUQzl0XzBXNUdXeEp1QVFjWkJDMlpvVWFSb3oyeW91MklyYlktRmNHdGJlRFVUbjBaYk5UX0o2UklQdllsMXU3WFjSAcgBQVVfeXFMTnpsT0x1Yk5zUUtLb3VYUHFQNmh3OF80bXFxeE5TQ0dXeDVwaWlfR0pmQXVJYnZUdTlySXFPNW8tejUwMnZzcl9kV2tHYlJKX2xwMDhPaXVVOUhfeENvRmFHYVJ1MWVmdjdMbGVZSEZUUXpLaGd0b0V6WHhGa1lPYU51VEg1N0E5VzRGSmlLaXZ0WHhvQUFuYkx0UkJXdnVEeUJTVEtSTnJKUW5fdUd1dlBabEJxb0NtODBDUl9zSWE2eThFYWNNbEY?oc=5"
     },
     {
       "termo": "Região Metropolitana do Recife",
       "volume": "Últimas 12h",
-      "manchete": "Terra: Réveillon do Recife terá quatro linhas especiais de ônibus com tarifa de R$ 25; veja quais",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNVFZ1czd0Rzh6aDQxVkozazVoWkJ1MTY3WDhXcnVNdmRsX3FQQnpNS1hCcUlyalhpelF2WkI1UXVpSUZoRmd1T0d3VGFOVzVySUdvd0xRNmE5Nk44QTIta1ZqYnNFLVpfV19wSXVhb2dNWWpzTmFMX2J3RU1ZeFZlLS03TFhaejVwSWxHUWJab2U4bm8zWmUyTm9PbFE1dDFxSlhPLVFtVzh6QTlMdWJyeFVaaUV0OEVxdW1Va3NpdWI5MmxxaDRLTTVjbDFaYTdDTDFlZjJjRG51U09zLVV6QWZHOGR4bkwtTVhreWxnLXJJREp0TFJnbUxGZzE?oc=5"
+      "manchete": "G1: Três PMs são presos por suspeita de envolvimento em sumiço de jovem em Petrolina",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSy1rRmM2U3RWQVVNRGJHWTNmcDdfc2JMZHdmRF9IOWtUMkhwZ21YeEpUSmFDc1k1UXZTTU8xc25TRVQ2ZXk1eE5Dd3V2aU0zUWxFZVY5TVkxTnNtVG5VWVc3NGNPaksycDFBTnFvV1pwTHF1b2VicjY4REp0bkdHVl9IN1o2MEZpZXFXdkhYRm9YUDExN3pjOW83SEFRbUnSAa4BQVVfeXFMTWtJWEVna25ubHY4OXd6dVR4ZHhxeHBxMUtoYkw2a1hCbXVYeC1uVUJaSVo1Z2hMcGRRdUFLcG93aENYQ2NGZFFPSmZwZ1lUa0lPQ1hFUU02enA0RFVfSHVnYlRIczJ6X3dhTGx3bnY4V0lhTlRuYjRWRVBCSUtXYXdMMlVoUFhmWElyeFVMSEwyamo4aVp3ZEtJczZVOHVlZF9SdjJZYU5fSzYzWUlR?oc=5"
+    },
+    {
+      "termo": "Região Metropolitana do Recife",
+      "volume": "Últimas 12h",
+      "manchete": "Jornal do Commercio: Ônibus segue perdendo passageiros para Uber e 99 Moto, confirma mais um estudo",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQUFSSENGX0RSdXROM1pzblEySWhYVnNnY2hjNTZ4TTJqVFRONjV4ZlRmTVVQTUNSc1dXeHF5LVdlZlI5OERHNnZHMzBBb1RxUi1ackRCeUhmT3haS2RoZ2lyNWcxVWhyOWUzWFh6V00xYVh1YlpNRm9VcURxcTA2MjZ2RmRmMHZ1YloyTERYcXpRY1dfZFM5MlNBNkstNzZDdGRTaTNmVi0wN2ttSl9NNFNkRGFDbExEZkZGeE4wQlFnQnJxUmt2SHJGc2JCS1FUNHVfU1pwVV82TUxoTjI4?oc=5"
+    },
+    {
+      "termo": "Região Metropolitana do Recife",
+      "volume": "Últimas 12h",
+      "manchete": "TV Guararapes: Nova lei endurece punição para quem mantém animais silvestres",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRnhySTRhX2ZzX19tLXI2T3hETE5HTllIOWNfY214b3hXYnU5U0g1bFBnYkpsRV95YjVCWGV5TzRzdUVEcnlrUHFVTjA3ZEVnR3gwYXRsaHM2RFlxQjNHa1lqZ1d2QVVXWTBGVHcyMGVlU3REaEJWbE1MNmRIR1ZGekZtRk1zM3piWXVlYVV5LXhkNldwdkpHa08ySUZPWjdRTkt5bklHWnVpaU8yMUNwM1BjSFVZQzNoOVZKbQ?oc=5"
+    },
+    {
+      "termo": "Região Metropolitana do Recife",
+      "volume": "Últimas 12h",
+      "manchete": "WSCOM: Homem citado em caso de mulher desaparecida entre Recife e João Pessoa é preso em Pernambuco",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWHpEQlVBX0hhMW10OXZRVlY3TmdlZFozdGVGbE9jZ1NEMWFWZHp4YlVxcDF4WW84cGkySkVWQUMzSlphZmpucmZweUlFNjRHaUFJTGlST0s0Ym1IRmxXZ3hNTVNuMkFWQ09sRXpSRlVYQkdPZF9vZkxGT0U5d0pqSTVTUU5HdWpsRzRoQU5WV29lajI3ajAta1JydFhKTDQ?oc=5"
     },
     {
       "termo": "Alepe",
       "volume": "Últimas 12h",
-      "manchete": "Blog do Alberes Xavier: Janjão relembra ações como prefeito e promete ampliar trabalho pelo Agreste na Alepe",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUmR5czZuSFlDUzBzR2ZoYWtTZFp2SS00Z2VxaXh3TjRsUHFPMjZod3RKZHhHdTlUMFZqUXVCUHVjWktmN01UMWIxa1ppZ2ZaQzdjbHBPZHBnbXJlalNqLVRNclFIZXBwblFSMWIySllHQjhyVS16TXNZRElnUl9nNDVad3BnUHBYdlNOMmJaV3kzMkNJT3ZEa1dld3g1bkpzd0JHVkZQdjNGdmlBblVzMFZHZUNqeW5LVDE2Q2t2WjVCZmtyRkFIR0lRamE1SVJn?oc=5"
+      "manchete": "Blog do Mário Flávio: Alepe terá 15 deputados estreantes na posse de 1º de fevereiro de 2027",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVHA5MGx4SjNmamxiTTgtRlRkYU1lcFJfam1IeFFxb0tvYkZjZXB5YVpzeFFIX3RQTnE5aW9OYi1zV3dBcVFYN18tMkVJMnIxei04Z2xEQ3JfMmhlcTdkUUVhUHNENVpjX0JVZmY2Y09aVVdGdUVOWUwtS0ZTWm9DNVd0RTR1SC1XVUgzY2lQNEl0Y29WVmJlamRCMXRmNkRUZ2gtWGJiVQ?oc=5"
+    },
+    {
+      "termo": "Alepe",
+      "volume": "Últimas 12h",
+      "manchete": "Folha PE: Luciano Duque apresenta balanço do primeiro mandato",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMFRsWHVQU3FpZEd1QnpMeS1seHk3T2dHZGtmYlB1dGFNdk1EajlPd0czY1hsNlltRnFtb0xfNDBuQndUNzV2V2ppbC1meXY0WDhHdHdXYmRqcGplSG92Z19lWXJneThRTEl2cXVYRHhZc2ZLVGx1SnM1aEd0SkhWM0xzcnpCSE8yU0E5RnM5YnBGUkFTZmIteEZINVE4aWlLeXhVSEpESjdVZmJX?oc=5"
+    },
+    {
+      "termo": "Alepe",
+      "volume": "Últimas 12h",
+      "manchete": "CBN Recife: Janjão relembra ações como prefeito e promete ampliar trabalho pelo Agreste na Alepe",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeERJeEkwVHMzZXpwWEc2c3ZZc3F2N3YyS19sR2dSUUdRYlU2dWR5RTJvR29rYTFGQnhLdVNMUUI1VGNIUlRSZjgxNWV0OW53akNtZGNkSTdrWldJOEVFNTZOSC1DVlpTNlZBbTlOWllaUUZUT2tQMU5IOHFNc1h0MU1QbGlFVTdMMG1MdS0xWkMtVkVOTGJTTU9LaGJNbEZmeUE5S3hXVVlsczU4VktLWUEydENwS25DLXczQVlRSGJPV3FiY1c0VkUwTnVtTlNTblJn?oc=5"
+    },
+    {
+      "termo": "Alepe",
+      "volume": "Últimas 12h",
+      "manchete": "Márcio Didier: Luciano Duque destaca leis aprovadas e mais de R$ 11 milhões destinados a Pernambuco em balanço do mandato",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9XYndVbERHNEpwUFBmQmlKTHlSenlZXzVnN0ZOMUxCZ1I0UVp6b28wVExyRGMyOXZGelFfYTYwdjNTTlRxT2lXTE4xb3pyUmJJNmpxclVYV3hmbXZPZ3dNeS1qRlZpdjZQcXpWbVd3?oc=5"
     },
     {
       "termo": "Governo de Pernambuco",
       "volume": "Últimas 12h",
-      "manchete": "Blog Edmar Lyra: Coluna desta segunda-feira",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0b21wZEdJVmFYTkhlSXBNck9BcDFSY1hXWW1NZUFFc01LdC1YeTM1c0FnTHpzWTZPOUlZLTRVaVlBNXEyWGZJT3Y4MTI0N2dlWi1pT20wV0x6YzVxMDdiZUFteFpqTEpQ?oc=5"
+      "manchete": "Blog Edmar Lyra: Raquel Lyra comemora indicação de Gilberto Kassab para o Ministério das Cidades no governo Lula",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNS0ViX25pSDZUOGdNSXZpZFdtR1BzZzQzUldva0lQTFVidmZ3azI5VG5McHA2RTNDZGNDcjlJaGRCS0E2U201eGkzMngtVVBjNWdXdGozOVRFRzZkTkdFbEVYMHhZaEthWXN1RmNxSDkyUEFUZHduMmJILWxzTi12TUp3NTE3QWp6anRLX3RtZm1vLXdXZXhOQXlxWGpWZzAwVHk4RU9ZVThjN2xPZ2dnVm1jWXFQX0NIZ2pnQTJFaw?oc=5"
     },
     {
       "termo": "Governo de Pernambuco",
       "volume": "Últimas 12h",
-      "manchete": "Portal Fala News: Virada Recife leva 242 mil pessoas ao Pina em noite de grandes shows",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOUdDZHdOLXlZbU0zN1dVTVFZcjZMV3VnTkVnZTRpLUpNQ3BHUjVhLWVqYXY3bWpEZ002ZHg2M19BM28xVFQ3TEMyVWd6QnJ3a1oxQ3FYQ2xsQTJXckdDcHpiME00QTluTmNPY2VqemdnNS1HTjR5RXJYSVJGUk01VUI1X2tJaGxqYnZseU1UOGZPOEF2?oc=5"
+      "manchete": "Edenevaldo Alves: Caso Nazon Ramon: Governo de Pernambuco envia representante para acompanhar desaparecimento de jovem",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcGNWbmhtOU1fUkNuMkM1YTVNMlQybnFZb0lUeTRNSTJGY3hUR2YwajNlYTNPanIwRlM1M29qSFhtbUJsRmhNZzYxUFJsRWhoalY5LTZzZ1pJM0hJUGktUXJPZFJON25TcTdaRXdJWkN6NXdnSW5DQW1xNUMteDBYOUx0TFdKclBwSDN2RnBGeEJnZXU1dGtFV09GYUdSYUVzVThZOFkwbEd2cEYwX2pQamdiWlQxSGVBU0hTVDhJVzk1LWtVNnhvdngzMA?oc=5"
+    },
+    {
+      "termo": "Governo de Pernambuco",
+      "volume": "Últimas 12h",
+      "manchete": "Jamildo: Indicação de Kassab nas Cidades dialoga diretamente com carteira de R$ 7,6 bilhões em habitação e obras de PE",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQR1c3XzFCaW5YWW9CYXA3SVAzRGZMWlpPeDdWeDk1Y1pQN1NvNXZLWU5MLTFkRWJoblItNngyRlpLQkVmT0xpdXFDSnpiWkZMV01ob0dHbTMwMXo3aXM4LWdxMVl3UmpEOVFTZnlBMVJXcDJtM0JZT04xYWh2WTJmZHhYMEwwRFdibTBFTXpVRHo3dWctZkdlcE1CRk5FSDFnVEk1UmFyUGFpaU1ONmhpamNGeFQwRTk4M3JlMlVqRHY4OWwzR1VKWTlZaXhISm56bEJTcTRqY9IB3AFBVV95cUxObk9jNDBzcTNjQzRtWDhRTXBWWUNiZlNMaE9GQW5MQnRCZ00yWUxtel81bVRvYkJ4eGdXVWd6cDJTbFJ4S0RzOU90YVBtR1M0OC02dlVGS3hTa25samUtNW9zRkp3UXRyMFpWOHdHQXdWOUoyRVd6SkRjNkM3emd3NXJ5RmRTMlZKbjlQWm42OWU1emg1emh4N0ZUYm5idjdVb0ZKc1A0Q1ZRaXlQLUF4Mi1RaUhRd1doSjFvdFNvdXpJclVQNDQ2MHZvSGExM2hNUXZlX0RhRS1CMlVz?oc=5"
     }
   ],
   "picos": [
     {
-      "termo": "Lula chega",
+      "termo": "mil pessoas",
       "razao_aumento": 100.0,
       "gatilho": {
         "rede": "Imprensa",
-        "fonte": "Folha de S.Paulo",
-        "hora": "2026-12-28T07:00:00Z",
-        "titulo": "Lula chega ao quarto mandato com militância mobilizada e pressão na economia",
-        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOXJobDRKSFptOEZTSy1Dbjl5bE16dVZrXzJPZXFUX3ZSS0lyaHo3dGxHdEJ0clFFQ0NSV3BFOWJPSE0tazVuM0k0UkNxNHBPRlZDN29Ka29UMklTWXVoSmpwbEZVRTlkWjFYV0k0ZjcydElobUNMS0xvX0FTa1VtUU9BcmFfdWs1b28tREM4ZVd6cklZUDlIR0FDM1NPMzBESGluZm9qRm52bGpoaDJCRXJGTGlQd2VOaGNvcDF1S3VibnI4RzBvMV9TYzBiQmZYUjRUbU9KdUkydlJ6QUdkbTI3MU1Qc1hXbGRJ?oc=5",
+        "fonte": "Blog do Mário Flávio",
+        "hora": "2026-12-27T21:59:17Z",
+        "titulo": "Virada Recife reúne 242 mil pessoas na primeira noite e segue neste domingo no Pina",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVl9HV29VWEVfZndkSzlOX1UwV19UUjhtZEtmVjVCbnoyYlc1eFpKSUtZclllZlFrMTRTajZaMHBFTURUelFfdEU0d2pjNThYb3d3QWw4RHlsQi1hSHMzbE9IZk9xU2UzQ1hvNVZSOXJmMVpPc0Nzbmd1RmJON0pBdVE4Tnh1RG0yR1E5YkZwUzcyTnZBb2hSTnZQYTdBLW80Vm1hdEt0c2dfU213SjB0YVFGdXR4aUtJ?oc=5",
         "peso": 1.0
       }
     },
     {
-      "termo": "Pedido",
-      "razao_aumento": 83.3,
+      "termo": "ataque dos EUA",
+      "razao_aumento": 100.0,
       "gatilho": {
         "rede": "Imprensa",
-        "fonte": "Diário da Manhã",
-        "hora": "2026-12-27T19:15:00Z",
-        "titulo": "Pedido de visita a Bolsonaro opõe Carlos e Silas Malafaia nas redes sociais",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9YVTV1endmNl84UUhVWnBpcHVZSnpKWDY3Rm5Zci00UXUwZFF6RE1EN0d4V1FTYzF0Y0xGZ0RncndseUJ3RnFRWS1yeHRqN0U4U2FwaVRvOERqSUVJdnNYaXRnQmRRNTZ4U2p6NWhZVWZOMlQ2MXk2cTdSNGs?oc=5",
+        "fonte": "O GLOBO",
+        "hora": "2026-12-28T10:31:57Z",
+        "titulo": "Ministro da articulação política de Lula diz que ataque dos EUA a Cuba fere a soberania de 'toda a América Latina'",
+        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPMmo2QnRwb0tiV2I4dk1TQ0M0Z2lWTGVMZS1DSi0xSWZuRVdoS1JoRlNzRGlLaXk2LVV4RjQ0RGE5TW5QelBsVnR2ckdUOUQ1eUR1LWtZRlNfakxHS2h5ZTRXZVhEOUNiaXotcVJuRk9LOXJvVHg4aHhORmZrSVBXaFdYM2Nkd3JhWTF4YjBVVjBEYTVtWk5aVTlVR3Njc0NYMjFjaEh4RWZZVHhaaDBmNW9KcVYtSTFIRFF4a3ZjMTdPV18tTzFYVnpDaEpNelJQVGdVd1M1ZTFlc0t5bE52RkJCbmZEeFJpNEFpVU1NWk4yRkN5V3NuSFQ2LUHSAYsCQVVfeXFMUDFPNGZ2Z0kyaVFjQmplZGFiVUVlQ0NmeXMxWWdqcGZqY1REXzhTVVFqTFphWEtoSGE2eUgxZTQtM2NFQktoOHc0WFl6RGFxWm1lb05pMHZZdHRWMXhTeXlQSWhJQnNWVkxPZXppWHFLVlppdnEzeU9US2R4LWFVeU5MbVNFX1gyVnlaZGtZZE1BYmRva3doTFpJZ1VoTDJrSllyUGg1R2FBM09FQ3lvZEpVMk5yaV9tM2ZTb09EbmtxWlVQMU1FU0RFSkpSZUgyQUpfeDZxS3prM0VfdUw4NmNWcjJVOVdYdmJTTUxBdlBWaDhoSG0yOFlQd0stdzl5T0ZnTTRqSzlIRHdj?oc=5",
         "peso": 1.0
       }
     },
     {
-      "termo": "visita a Bolsonaro",
-      "razao_aumento": 83.3,
+      "termo": "Trump",
+      "razao_aumento": 76.9,
+      "gatilho": {
+        "rede": "X",
+        "fonte": "Recife",
+        "hora": "2026-12-28T18:56:17Z",
+        "titulo": "Trump",
+        "url": "https://x.com/search?q=Trump",
+        "peso": 5.7
+      }
+    },
+    {
+      "termo": "direito internacional",
+      "razao_aumento": 66.7,
       "gatilho": {
         "rede": "Imprensa",
-        "fonte": "Diário da Manhã",
-        "hora": "2026-12-27T19:15:00Z",
-        "titulo": "Pedido de visita a Bolsonaro opõe Carlos e Silas Malafaia nas redes sociais",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9YVTV1endmNl84UUhVWnBpcHVZSnpKWDY3Rm5Zci00UXUwZFF6RE1EN0d4V1FTYzF0Y0xGZ0RncndseUJ3RnFRWS1yeHRqN0U4U2FwaVRvOERqSUVJdnNYaXRnQmRRNTZ4U2p6NWhZVWZOMlQ2MXk2cTdSNGs?oc=5",
+        "fonte": "O GLOBO",
+        "hora": "2026-12-28T11:21:14Z",
+        "titulo": "Governo Lula condena ataque dos EUA a Cuba e diz que ação viola direito internacional e normas da ONU",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRE5jOWRTOGhkejVtZXBxSTZhX3N0eVYwMVEyZG56TjF3NVc5d3V6TlZwbGNEVUxBbHJWaWRqWC00RFNQT3NxaUhCWUNpbGxkdExob083VV9NSTJOT2hDblB3T2J1RmVIMXl0azFaWFBQT19ocTE0QndHMHpLVWNjTzQ5SmZuejdhLUhwQ1V3V1BHV0VXWWNkWG1ROHdvVDY4RVpjVTJ5a09aeUxjcGp4Z1RTYVN4aUJYYzBWWGNFaGJJeF8wZndzZDNRMl9GbnhUZkFOUUFZS1NHc0NoOEJIdFNYLU9PaFFKbGpEcUxR0gH8AUFVX3lxTE93bXVtZDI0UFNRVFNRMno3aEpRR3JqNEhpZF9KcWl4Q2xKWmg2cmNFMUtuOTV6WUY3NVI0Zjhka2F2Vy1PYXVWUzFoRjVMMDVVM1FGUUpIcTdqLUV1MzVqRzFwZlhvRjFDMGZTU3UyamItRkl4ZTlPbkhhRURLeWxrMXNSZW0tVk9pc25vb2wxdnpyTnlZVUFYUjNqTDhiUVN3M2psTnZHMXVrZVh0N1NkeVFMVGh2NlpaVXVFSGhCN1g5cUg2cXFsYzBHc1phRlhlOWlNOGl2U3BpYm4tdjE2T0dqb1FXcnJvRW44MnV0OWQ3LWVmOTZ5RnVyNQ?oc=5",
         "peso": 1.0
       }
     },
     {
-      "termo": "incitar atentado",
-      "razao_aumento": 64.9,
+      "termo": "segunda noite",
+      "razao_aumento": 66.7,
       "gatilho": {
         "rede": "Imprensa",
-        "fonte": "Agência Brasil",
-        "hora": "2026-12-27T13:17:00Z",
-        "titulo": "PF prende advogado investigado por incitar atentado contra Lula",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOUZTbFJwR1FQUFByWU1HOGtxcWtrRjg5aVVHejJyUXVmWFZaRTMxUWw3X1p2ZF9uM2hZZmhiM1M4SFEza0FsWGFIYWtld1JxWm5UZlJENU9SaDNQR2FNMkZZRGdxTDZ6OXN3RGVzQ09jYUVHbDZ1M3NVVURhV3lydzVzOFVuVmpwRDZPSmVKampSYnFBUlU2cnhFTjBwQlBjVzJxeWZtVUtHV29pV1lLbUpaNXZCVzh5dEplRQ?oc=5",
+        "fonte": "Folha PE",
+        "hora": "2026-12-27T22:36:00Z",
+        "titulo": "Virada Recife 2027: segunda noite de festa vai do pagode ao brega",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTWlSUlpTYXd6MldxREdkeUF1bnZ3NGp1cm1jVmdKbUlTWXpCeU5xaVBjVl9wNXJaM19NMkt6LThqUDh0clBaMTlFc2NxWEphUHBhV3pjejhUeTAzMmh2OElaWDZKSGVHYzF6MzlBeGQ5RTBxRnRWVHRvYk1WdG5vZThFRldmd20xdFoydWNrTTBmNnZZQmxOYnJDZVIzUElkamUyR3B5YkNEVHdmNFBDczVCRdIBtwFBVV95cUxNMXJHeDRSX05DS0JKQ1JNNjdIVzU1OGI0NWkxVkVHcTBybGlzSU8wUXJ6Q29FeFFvZFh6T3gxbVYyS2toT21vYjByRVA0WnprWTlPQkxLbDNOdmd5SUlvNC1iUVNiQ3Zfc3htVlFtWjlFZXdCRF9kbWZFWF9SU2Y5MnRsckxsTEpCWDZaMTFpZ1JnOFVvYXc2Ry1acmxlOHRJeGtHYTMxUzYxZGRPVEpZcl85dzhsRlk?oc=5",
         "peso": 1.0
       }
     },
     {
-      "termo": "neste domingo",
-      "razao_aumento": 48.7,
+      "termo": "condena ataque",
+      "razao_aumento": 66.7,
       "gatilho": {
         "rede": "Imprensa",
-        "fonte": "TV Guararapes",
-        "hora": "2026-12-27T16:57:00Z",
-        "titulo": "Virada Recife tem segunda noite neste domingo (27) no Pina",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPS3QyMlRhVUU2M1J2YjFES1dBd3poSkFwWS1fUHRMNzg5dm0wSzU5d2NGelZ2czJTc0JwVm1leHdlNnI3V1ppbWJzSnluak9SVFBTelY2UFRFcFA0WEFqUkhUWkRKTWZSVTBLWERzVl9idFZyTEkxeHJrZnhmN0k4Rk9CWGM5cjZ1QmxMaHRXS3MzazJTcjJGQnM3M01ZVmxuRFQ1SWpRNTNOaGtOYnd4RUNB?oc=5",
+        "fonte": "O GLOBO",
+        "hora": "2026-12-28T11:21:14Z",
+        "titulo": "Governo Lula condena ataque dos EUA a Cuba e diz que ação viola direito internacional e normas da ONU",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRE5jOWRTOGhkejVtZXBxSTZhX3N0eVYwMVEyZG56TjF3NVc5d3V6TlZwbGNEVUxBbHJWaWRqWC00RFNQT3NxaUhCWUNpbGxkdExob083VV9NSTJOT2hDblB3T2J1RmVIMXl0azFaWFBQT19ocTE0QndHMHpLVWNjTzQ5SmZuejdhLUhwQ1V3V1BHV0VXWWNkWG1ROHdvVDY4RVpjVTJ5a09aeUxjcGp4Z1RTYVN4aUJYYzBWWGNFaGJJeF8wZndzZDNRMl9GbnhUZkFOUUFZS1NHc0NoOEJIdFNYLU9PaFFKbGpEcUxR0gH8AUFVX3lxTE93bXVtZDI0UFNRVFNRMno3aEpRR3JqNEhpZF9KcWl4Q2xKWmg2cmNFMUtuOTV6WUY3NVI0Zjhka2F2Vy1PYXVWUzFoRjVMMDVVM1FGUUpIcTdqLUV1MzVqRzFwZlhvRjFDMGZTU3UyamItRkl4ZTlPbkhhRURLeWxrMXNSZW0tVk9pc25vb2wxdnpyTnlZVUFYUjNqTDhiUVN3M2psTnZHMXVrZVh0N1NkeVFMVGh2NlpaVXVFSGhCN1g5cUg2cXFsYzBHc1phRlhlOWlNOGl2U3BpYm4tdjE2T0dqb1FXcnJvRW44MnV0OWQ3LWVmOTZ5RnVyNQ?oc=5",
         "peso": 1.0
       }
     },
     {
-      "termo": "Pedido de visita",
-      "razao_aumento": 47.6,
+      "termo": "Lula condena",
+      "razao_aumento": 66.7,
       "gatilho": {
         "rede": "Imprensa",
-        "fonte": "InfoMoney",
-        "hora": "2026-12-27T17:19:00Z",
-        "titulo": "Malafaia e Carlos Bolsonaro trocam farpas por pedido de visita ao ex-presidente",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQVp4NThuQzVPLWp1N2dOMmxtOEVKMWVOUVlqVFdoekZ1Sl9JMURobFNlSERFZzBqTjhmOVduNmdqVUdidG1nTm9Gbmp3NDc3UUJWSTBqUGJoSHBEUFFldWNjU2NISFZPREtpNUU4a3ZVSktRUWJkNi1DLUtadExhRU1KakJjVWNaNzFhR0hGeDRlWFBabXVPZmJqUDI4NklwZUlQTk4zVU1xdU1fbFE0b2RqN0lFRUhpbFHSAb8BQVVfeXFMUEg5Yy05RWpNSlU4SlBkSGZNU0t1X2xYLV83QWQzVXNramVQNjhWbi12dkZrRVJSMmUyaTJfcmF6UERrMktUNnRpTHlmMGRSczBDOWlmQVQwazltcGlvXzdZLVJwLWJvVHBBNi04VXdHY2ZLVEZIc05FdW5tZEtzd204ZE5Kb2lIVkNIcUtXeTRjd2hDVXR4dmpOWGFXVDNJWjhnVVRlaUd2MVBlQmJ6VEU3SHJtUXNjRUJRWFQ4cFE?oc=5",
+        "fonte": "O GLOBO",
+        "hora": "2026-12-28T11:21:14Z",
+        "titulo": "Governo Lula condena ataque dos EUA a Cuba e diz que ação viola direito internacional e normas da ONU",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRE5jOWRTOGhkejVtZXBxSTZhX3N0eVYwMVEyZG56TjF3NVc5d3V6TlZwbGNEVUxBbHJWaWRqWC00RFNQT3NxaUhCWUNpbGxkdExob083VV9NSTJOT2hDblB3T2J1RmVIMXl0azFaWFBQT19ocTE0QndHMHpLVWNjTzQ5SmZuejdhLUhwQ1V3V1BHV0VXWWNkWG1ROHdvVDY4RVpjVTJ5a09aeUxjcGp4Z1RTYVN4aUJYYzBWWGNFaGJJeF8wZndzZDNRMl9GbnhUZkFOUUFZS1NHc0NoOEJIdFNYLU9PaFFKbGpEcUxR0gH8AUFVX3lxTE93bXVtZDI0UFNRVFNRMno3aEpRR3JqNEhpZF9KcWl4Q2xKWmg2cmNFMUtuOTV6WUY3NVI0Zjhka2F2Vy1PYXVWUzFoRjVMMDVVM1FGUUpIcTdqLUV1MzVqRzFwZlhvRjFDMGZTU3UyamItRkl4ZTlPbkhhRURLeWxrMXNSZW0tVk9pc25vb2wxdnpyTnlZVUFYUjNqTDhiUVN3M2psTnZHMXVrZVh0N1NkeVFMVGh2NlpaVXVFSGhCN1g5cUg2cXFsYzBHc1phRlhlOWlNOGl2U3BpYm4tdjE2T0dqb1FXcnJvRW44MnV0OWQ3LWVmOTZ5RnVyNQ?oc=5",
         "peso": 1.0
       }
     },
     {
-      "termo": "Sai fora",
-      "razao_aumento": 45.1,
+      "termo": "Governo Lula condena",
+      "razao_aumento": 66.7,
       "gatilho": {
         "rede": "Imprensa",
-        "fonte": "Vero Notícias",
-        "hora": "2026-12-27T17:19:27Z",
-        "titulo": "Nikolas Ferreira rebate recado de Jair Renan Bolsonaro: “Sai fora”",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQal9lSW9kTGZSd0FzTVpjWVJtSi1pMThNTVNoUkpxODdvVHlsVE1naGNiQ3RkOWltRXR4V1lsX2JXREdrSTU4MTJqejVBU2IyX0tWQlBHQzRsVmhkSjNIVV9hVmEwZ0doWHEtci1TUjZOYjlvWjAyNkR0aXdqaE0taU1YUWVRY3JqbnpPV0paaHZjNHVrVnNVYXVvc0lmcTQ?oc=5",
-        "peso": 1.0
-      }
-    },
-    {
-      "termo": "recado de Jair",
-      "razao_aumento": 43.6,
-      "gatilho": {
-        "rede": "Imprensa",
-        "fonte": "Vero Notícias",
-        "hora": "2026-12-27T17:19:27Z",
-        "titulo": "Nikolas Ferreira rebate recado de Jair Renan Bolsonaro: “Sai fora”",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQal9lSW9kTGZSd0FzTVpjWVJtSi1pMThNTVNoUkpxODdvVHlsVE1naGNiQ3RkOWltRXR4V1lsX2JXREdrSTU4MTJqejVBU2IyX0tWQlBHQzRsVmhkSjNIVV9hVmEwZ0doWHEtci1TUjZOYjlvWjAyNkR0aXdqaE0taU1YUWVRY3JqbnpPV0paaHZjNHVrVnNVYXVvc0lmcTQ?oc=5",
+        "fonte": "O GLOBO",
+        "hora": "2026-12-28T11:21:14Z",
+        "titulo": "Governo Lula condena ataque dos EUA a Cuba e diz que ação viola direito internacional e normas da ONU",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRE5jOWRTOGhkejVtZXBxSTZhX3N0eVYwMVEyZG56TjF3NVc5d3V6TlZwbGNEVUxBbHJWaWRqWC00RFNQT3NxaUhCWUNpbGxkdExob083VV9NSTJOT2hDblB3T2J1RmVIMXl0azFaWFBQT19ocTE0QndHMHpLVWNjTzQ5SmZuejdhLUhwQ1V3V1BHV0VXWWNkWG1ROHdvVDY4RVpjVTJ5a09aeUxjcGp4Z1RTYVN4aUJYYzBWWGNFaGJJeF8wZndzZDNRMl9GbnhUZkFOUUFZS1NHc0NoOEJIdFNYLU9PaFFKbGpEcUxR0gH8AUFVX3lxTE93bXVtZDI0UFNRVFNRMno3aEpRR3JqNEhpZF9KcWl4Q2xKWmg2cmNFMUtuOTV6WUY3NVI0Zjhka2F2Vy1PYXVWUzFoRjVMMDVVM1FGUUpIcTdqLUV1MzVqRzFwZlhvRjFDMGZTU3UyamItRkl4ZTlPbkhhRURLeWxrMXNSZW0tVk9pc25vb2wxdnpyTnlZVUFYUjNqTDhiUVN3M2psTnZHMXVrZVh0N1NkeVFMVGh2NlpaVXVFSGhCN1g5cUg2cXFsYzBHc1phRlhlOWlNOGl2U3BpYm4tdjE2T0dqb1FXcnJvRW44MnV0OWQ3LWVmOTZ5RnVyNQ?oc=5",
         "peso": 1.0
       }
     }
@@ -333,271 +393,271 @@
     {
       "termo": "Bolsonaro",
       "peso_relativo": 100.0,
-      "fatia_pct": 23.49,
-      "fontes_distintas": 31
+      "fatia_pct": 20.94,
+      "fontes_distintas": 36
     },
     {
       "termo": "Lula",
-      "peso_relativo": 87.5,
-      "fatia_pct": 20.55,
-      "fontes_distintas": 22
+      "peso_relativo": 92.5,
+      "fatia_pct": 19.37,
+      "fontes_distintas": 28
     },
     {
       "termo": "Flávio",
       "peso_relativo": 62.5,
-      "fatia_pct": 14.68,
-      "fontes_distintas": 19
+      "fatia_pct": 13.09,
+      "fontes_distintas": 25
+    },
+    {
+      "termo": "Cuba",
+      "peso_relativo": 57.5,
+      "fatia_pct": 12.04,
+      "fontes_distintas": 14
     },
     {
       "termo": "Flávio Bolsonaro",
       "peso_relativo": 55.0,
-      "fatia_pct": 12.92,
-      "fontes_distintas": 18
+      "fatia_pct": 11.52,
+      "fontes_distintas": 22
     },
     {
-      "termo": "Raquel",
-      "peso_relativo": 32.5,
-      "fatia_pct": 7.63,
-      "fontes_distintas": 12
+      "termo": "Moraes",
+      "peso_relativo": 37.5,
+      "fatia_pct": 7.85,
+      "fontes_distintas": 15
     },
     {
-      "termo": "Virada",
-      "peso_relativo": 27.5,
-      "fatia_pct": 6.46,
-      "fontes_distintas": 10
-    },
-    {
-      "termo": "Lyra",
-      "peso_relativo": 25.0,
-      "fatia_pct": 5.87,
-      "fontes_distintas": 10
-    },
-    {
-      "termo": "Raquel Lyra",
-      "peso_relativo": 25.0,
-      "fatia_pct": 5.87,
-      "fontes_distintas": 10
-    },
-    {
-      "termo": "Carlos",
-      "peso_relativo": 25.0,
-      "fatia_pct": 5.87,
-      "fontes_distintas": 10
-    },
-    {
-      "termo": "Virada Recife",
-      "peso_relativo": 25.0,
-      "fatia_pct": 5.87,
+      "termo": "Trump",
+      "peso_relativo": 34.2,
+      "fatia_pct": 7.17,
       "fontes_distintas": 9
     },
     {
       "termo": "Malafaia",
+      "peso_relativo": 32.5,
+      "fatia_pct": 6.81,
+      "fontes_distintas": 13
+    },
+    {
+      "termo": "Raquel",
+      "peso_relativo": 27.5,
+      "fatia_pct": 5.76,
+      "fontes_distintas": 9
+    },
+    {
+      "termo": "mil pessoas",
+      "peso_relativo": 27.5,
+      "fatia_pct": 5.76,
+      "fontes_distintas": 10
+    },
+    {
+      "termo": "Malafaia a Bolsonaro",
+      "peso_relativo": 25.0,
+      "fatia_pct": 5.24,
+      "fontes_distintas": 10
+    },
+    {
+      "termo": "Virada",
+      "peso_relativo": 25.0,
+      "fatia_pct": 5.24,
+      "fontes_distintas": 9
+    },
+    {
+      "termo": "Virada Recife",
+      "peso_relativo": 25.0,
+      "fatia_pct": 5.24,
+      "fontes_distintas": 9
+    },
+    {
+      "termo": "Lyra",
+      "peso_relativo": 22.5,
+      "fatia_pct": 4.71,
+      "fontes_distintas": 7
+    },
+    {
+      "termo": "Raquel Lyra",
+      "peso_relativo": 22.5,
+      "fatia_pct": 4.71,
+      "fontes_distintas": 7
+    },
+    {
+      "termo": "governo Lula",
       "peso_relativo": 20.0,
-      "fatia_pct": 4.7,
+      "fatia_pct": 4.19,
       "fontes_distintas": 8
     },
     {
-      "termo": "Kassab",
-      "peso_relativo": 18.2,
-      "fatia_pct": 4.29,
+      "termo": "visita de Malafaia",
+      "peso_relativo": 20.0,
+      "fatia_pct": 4.19,
       "fontes_distintas": 8
-    },
-    {
-      "termo": "Alepe",
-      "peso_relativo": 17.5,
-      "fatia_pct": 4.11,
-      "fontes_distintas": 5
-    },
-    {
-      "termo": "Cuba",
-      "peso_relativo": 16.8,
-      "fatia_pct": 3.93,
-      "fontes_distintas": 2
-    },
-    {
-      "termo": "Cidades",
-      "peso_relativo": 15.0,
-      "fatia_pct": 3.52,
-      "fontes_distintas": 6
-    },
-    {
-      "termo": "PF prende",
-      "peso_relativo": 15.0,
-      "fatia_pct": 3.52,
-      "fontes_distintas": 5
-    },
-    {
-      "termo": "prende advogado",
-      "peso_relativo": 15.0,
-      "fatia_pct": 3.52,
-      "fontes_distintas": 5
-    },
-    {
-      "termo": "PF prende advogado",
-      "peso_relativo": 15.0,
-      "fatia_pct": 3.52,
-      "fontes_distintas": 5
-    },
-    {
-      "termo": "STF",
-      "peso_relativo": 15.0,
-      "fatia_pct": 3.52,
-      "fontes_distintas": 6
-    },
-    {
-      "termo": "Jair",
-      "peso_relativo": 15.0,
-      "fatia_pct": 3.52,
-      "fontes_distintas": 5
     },
     {
       "termo": "Pina",
-      "peso_relativo": 15.0,
-      "fatia_pct": 3.52,
-      "fontes_distintas": 6
+      "peso_relativo": 20.0,
+      "fatia_pct": 4.19,
+      "fontes_distintas": 7
     },
     {
-      "termo": "Recife 2027",
-      "peso_relativo": 15.0,
-      "fatia_pct": 3.52,
-      "fontes_distintas": 6
-    },
-    {
-      "termo": "frank ocean",
-      "peso_relativo": 15.0,
-      "fatia_pct": 3.52,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "Natal",
-      "peso_relativo": 14.5,
-      "fatia_pct": 3.41,
-      "fontes_distintas": 2
-    },
-    {
-      "termo": "Harry",
-      "peso_relativo": 13.5,
-      "fatia_pct": 3.17,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "Potter",
-      "peso_relativo": 13.5,
-      "fatia_pct": 3.17,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "Harry Potter",
-      "peso_relativo": 13.5,
-      "fatia_pct": 3.17,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "EU AMO",
-      "peso_relativo": 12.8,
-      "fatia_pct": 2.99,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "Ministério",
-      "peso_relativo": 12.5,
-      "fatia_pct": 2.94,
-      "fontes_distintas": 5
-    },
-    {
-      "termo": "Renan",
-      "peso_relativo": 12.5,
-      "fatia_pct": 2.94,
-      "fontes_distintas": 5
-    },
-    {
-      "termo": "atentado contra Lula",
-      "peso_relativo": 12.5,
-      "fatia_pct": 2.94,
-      "fontes_distintas": 4
-    },
-    {
-      "termo": "redes sociais",
-      "peso_relativo": 12.5,
-      "fatia_pct": 2.94,
-      "fontes_distintas": 4
-    },
-    {
-      "termo": "Nikolas",
-      "peso_relativo": 12.5,
-      "fatia_pct": 2.94,
-      "fontes_distintas": 5
-    },
-    {
-      "termo": "Carlos Bolsonaro",
-      "peso_relativo": 12.5,
-      "fatia_pct": 2.94,
-      "fontes_distintas": 5
-    },
-    {
-      "termo": "Virada Recife 2027",
-      "peso_relativo": 12.5,
-      "fatia_pct": 2.94,
-      "fontes_distintas": 5
-    },
-    {
-      "termo": "Trump",
-      "peso_relativo": 12.3,
-      "fatia_pct": 2.88,
-      "fontes_distintas": 2
-    },
-    {
-      "termo": "Feliz",
-      "peso_relativo": 12.0,
-      "fatia_pct": 2.82,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "Feliz Natal",
-      "peso_relativo": 12.0,
-      "fatia_pct": 2.82,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "Saiko",
-      "peso_relativo": 11.2,
-      "fatia_pct": 2.64,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "Adson",
-      "peso_relativo": 10.5,
-      "fatia_pct": 2.47,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "Ministério das Cidades",
-      "peso_relativo": 10.0,
-      "fatia_pct": 2.35,
-      "fontes_distintas": 4
-    },
-    {
-      "termo": "incitar atentado",
-      "peso_relativo": 10.0,
-      "fatia_pct": 2.35,
+      "termo": "Estados",
+      "peso_relativo": 19.5,
+      "fatia_pct": 4.08,
       "fontes_distintas": 3
     },
     {
-      "termo": "Sai fora",
-      "peso_relativo": 10.0,
-      "fatia_pct": 2.35,
+      "termo": "Unidos",
+      "peso_relativo": 19.5,
+      "fatia_pct": 4.08,
+      "fontes_distintas": 3
+    },
+    {
+      "termo": "Estados Unidos",
+      "peso_relativo": 19.5,
+      "fatia_pct": 4.08,
+      "fontes_distintas": 3
+    },
+    {
+      "termo": "ataque dos EUA",
+      "peso_relativo": 17.5,
+      "fatia_pct": 3.66,
+      "fontes_distintas": 6
+    },
+    {
+      "termo": "EUA a Cuba",
+      "peso_relativo": 17.5,
+      "fatia_pct": 3.66,
+      "fontes_distintas": 5
+    },
+    {
+      "termo": "finalidade política",
+      "peso_relativo": 15.0,
+      "fatia_pct": 3.14,
+      "fontes_distintas": 6
+    },
+    {
+      "termo": "Kassab",
+      "peso_relativo": 12.5,
+      "fatia_pct": 2.62,
       "fontes_distintas": 4
     },
     {
-      "termo": "Jair Renan",
-      "peso_relativo": 10.0,
-      "fatia_pct": 2.35,
+      "termo": "Petrolina",
+      "peso_relativo": 12.5,
+      "fatia_pct": 2.62,
       "fontes_distintas": 4
     },
     {
-      "termo": "Mangabeira",
+      "termo": "Moraes vê",
+      "peso_relativo": 12.5,
+      "fatia_pct": 2.62,
+      "fontes_distintas": 5
+    },
+    {
+      "termo": "Jair",
+      "peso_relativo": 12.5,
+      "fatia_pct": 2.62,
+      "fontes_distintas": 5
+    },
+    {
+      "termo": "Silas",
+      "peso_relativo": 12.5,
+      "fatia_pct": 2.62,
+      "fontes_distintas": 5
+    },
+    {
+      "termo": "Silas Malafaia",
+      "peso_relativo": 12.5,
+      "fatia_pct": 2.62,
+      "fontes_distintas": 5
+    },
+    {
+      "termo": "visita de Silas",
+      "peso_relativo": 12.5,
+      "fatia_pct": 2.62,
+      "fontes_distintas": 5
+    },
+    {
+      "termo": "Senado",
+      "peso_relativo": 12.5,
+      "fatia_pct": 2.62,
+      "fontes_distintas": 5
+    },
+    {
+      "termo": "governo Trump",
+      "peso_relativo": 12.5,
+      "fatia_pct": 2.62,
+      "fontes_distintas": 5
+    },
+    {
+      "termo": "Paulo",
+      "peso_relativo": 11.5,
+      "fatia_pct": 2.41,
+      "fontes_distintas": 2
+    },
+    {
+      "termo": "China",
+      "peso_relativo": 11.2,
+      "fatia_pct": 2.36,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "Ditadura",
+      "peso_relativo": 10.5,
+      "fatia_pct": 2.2,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "América",
+      "peso_relativo": 10.2,
+      "fatia_pct": 2.15,
+      "fontes_distintas": 3
+    },
+    {
+      "termo": "Latina",
+      "peso_relativo": 10.2,
+      "fatia_pct": 2.15,
+      "fontes_distintas": 3
+    },
+    {
+      "termo": "América Latina",
+      "peso_relativo": 10.2,
+      "fatia_pct": 2.15,
+      "fontes_distintas": 3
+    },
+    {
+      "termo": "Cidades",
       "peso_relativo": 10.0,
-      "fatia_pct": 2.35,
+      "fatia_pct": 2.09,
+      "fontes_distintas": 4
+    },
+    {
+      "termo": "direito internacional",
+      "peso_relativo": 10.0,
+      "fatia_pct": 2.09,
+      "fontes_distintas": 4
+    },
+    {
+      "termo": "PL",
+      "peso_relativo": 10.0,
+      "fatia_pct": 2.09,
+      "fontes_distintas": 3
+    },
+    {
+      "termo": "vê finalidade",
+      "peso_relativo": 10.0,
+      "fatia_pct": 2.09,
+      "fontes_distintas": 4
+    },
+    {
+      "termo": "veta visita",
+      "peso_relativo": 10.0,
+      "fatia_pct": 2.09,
+      "fontes_distintas": 4
+    },
+    {
+      "termo": "Moraes vê finalidade",
+      "peso_relativo": 10.0,
+      "fatia_pct": 2.09,
       "fontes_distintas": 4
     }
   ]
