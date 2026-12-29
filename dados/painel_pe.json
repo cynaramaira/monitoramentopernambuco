@@ -1,165 +1,165 @@
 {
-  "atualizado_em": "2026-12-29T02:55:52Z",
-  "total_analisado": 160,
+  "atualizado_em": "2026-12-29T10:51:42Z",
+  "total_analisado": 170,
   "x_recife": [
     {
-      "termo": "Estados Unidos",
+      "termo": "Cuba",
       "posicao": 1,
       "variacao": "=",
       "direcao": "igual",
-      "url": "https://x.com/search?q=Estados%20Unidos",
+      "url": "https://x.com/search?q=Cuba",
       "ruido": false
     },
     {
-      "termo": "#PICANTAE",
+      "termo": "Cuba",
       "posicao": 2,
+      "variacao": "-1",
+      "direcao": "cai",
+      "url": "https://x.com/search?q=Cuba",
+      "ruido": false
+    },
+    {
+      "termo": "Cuba",
+      "posicao": 3,
+      "variacao": "-2",
+      "direcao": "cai",
+      "url": "https://x.com/search?q=Cuba",
+      "ruido": false
+    },
+    {
+      "termo": "Cuba",
+      "posicao": 4,
+      "variacao": "-3",
+      "direcao": "cai",
+      "url": "https://x.com/search?q=Cuba",
+      "ruido": false
+    },
+    {
+      "termo": "ethel",
+      "posicao": 5,
       "variacao": "=",
       "direcao": "igual",
-      "url": "https://x.com/search?q=%23PICANTAE",
+      "url": "https://x.com/search?q=ethel",
+      "ruido": false
+    },
+    {
+      "termo": "lana",
+      "posicao": 6,
+      "variacao": "=",
+      "direcao": "igual",
+      "url": "https://x.com/search?q=lana",
+      "ruido": false
+    },
+    {
+      "termo": "Havana",
+      "posicao": 7,
+      "variacao": "=",
+      "direcao": "igual",
+      "url": "https://x.com/search?q=Havana",
       "ruido": false
     },
     {
       "termo": "#V_Birthday",
-      "posicao": 3,
+      "posicao": 8,
       "variacao": "=",
       "direcao": "igual",
       "url": "https://x.com/search?q=%23V_Birthday",
       "ruido": false
     },
     {
+      "termo": "#PICANTAE",
+      "posicao": 9,
+      "variacao": "+2",
+      "direcao": "sobe",
+      "url": "https://x.com/search?q=%23PICANTAE",
+      "ruido": false
+    },
+    {
+      "termo": "Rússia",
+      "posicao": 10,
+      "variacao": "-1",
+      "direcao": "cai",
+      "url": "https://x.com/search?q=R%C3%BAssia",
+      "ruido": false
+    },
+    {
+      "termo": "Os EUA",
+      "posicao": 11,
+      "variacao": "-1",
+      "direcao": "cai",
+      "url": "https://x.com/search?q=Os%20EUA",
+      "ruido": false
+    },
+    {
       "termo": "#Vday",
-      "posicao": 4,
-      "variacao": "=",
-      "direcao": "igual",
+      "posicao": 12,
+      "variacao": "+1",
+      "direcao": "sobe",
       "url": "https://x.com/search?q=%23Vday",
       "ruido": false
     },
     {
-      "termo": "#HappyBirthdayV",
-      "posicao": 5,
+      "termo": "Epstein",
+      "posicao": 13,
+      "variacao": "-1",
+      "direcao": "cai",
+      "url": "https://x.com/search?q=Epstein",
+      "ruido": false
+    },
+    {
+      "termo": "Fidel",
+      "posicao": 14,
       "variacao": "=",
       "direcao": "igual",
-      "url": "https://x.com/search?q=%23HappyBirthdayV",
+      "url": "https://x.com/search?q=Fidel",
       "ruido": false
     },
     {
       "termo": "STREAM FOR V",
-      "posicao": 6,
+      "posicao": 15,
       "variacao": "=",
       "direcao": "igual",
       "url": "https://x.com/search?q=STREAM%20FOR%20V",
       "ruido": false
     },
     {
-      "termo": "Barletta",
-      "posicao": 7,
+      "termo": "#HappyBirthdayV",
+      "posicao": 16,
       "variacao": "=",
       "direcao": "igual",
-      "url": "https://x.com/search?q=Barletta",
+      "url": "https://x.com/search?q=%23HappyBirthdayV",
       "ruido": false
     },
     {
-      "termo": "Kehlani",
-      "posicao": 8,
-      "variacao": "+4",
-      "direcao": "sobe",
-      "url": "https://x.com/search?q=Kehlani",
-      "ruido": false
-    },
-    {
-      "termo": "#HappyBirthdayTaehyung",
-      "posicao": 9,
-      "variacao": "-1",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=%23HappyBirthdayTaehyung",
-      "ruido": false
-    },
-    {
-      "termo": "Ascendente",
-      "posicao": 10,
-      "variacao": "NOVO",
-      "direcao": "novo",
-      "url": "https://x.com/search?q=Ascendente",
-      "ruido": false
-    },
-    {
-      "termo": "Cocielo",
-      "posicao": 11,
-      "variacao": "+3",
-      "direcao": "sobe",
-      "url": "https://x.com/search?q=Cocielo",
-      "ruido": false
-    },
-    {
-      "termo": "Conselho de Segurança da ONU",
-      "posicao": 12,
-      "variacao": "-3",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=Conselho%20de%20Seguran%C3%A7a%20da%20ONU",
-      "ruido": false
-    },
-    {
-      "termo": "luan pereira",
-      "posicao": 13,
-      "variacao": "+6",
-      "direcao": "sobe",
-      "url": "https://x.com/search?q=luan%20pereira",
-      "ruido": false
-    },
-    {
-      "termo": "Dibrados",
-      "posicao": 14,
-      "variacao": "NOVO",
-      "direcao": "novo",
-      "url": "https://x.com/search?q=Dibrados",
-      "ruido": false
-    },
-    {
-      "termo": "Dodi",
-      "posicao": 15,
-      "variacao": "+18",
-      "direcao": "sobe",
-      "url": "https://x.com/search?q=Dodi",
-      "ruido": false
-    },
-    {
-      "termo": "Canadá e México",
-      "posicao": 16,
-      "variacao": "NOVO",
-      "direcao": "novo",
-      "url": "https://x.com/search?q=Canad%C3%A1%20e%20M%C3%A9xico",
-      "ruido": false
-    },
-    {
-      "termo": "Ditador",
+      "termo": "Ditadura",
       "posicao": 17,
+      "variacao": "+1",
+      "direcao": "sobe",
+      "url": "https://x.com/search?q=Ditadura",
+      "ruido": false
+    },
+    {
+      "termo": "Taiwan",
+      "posicao": 18,
       "variacao": "-1",
       "direcao": "cai",
-      "url": "https://x.com/search?q=Ditador",
+      "url": "https://x.com/search?q=Taiwan",
       "ruido": false
     },
     {
-      "termo": "ONE LABEL EXPLAIN",
-      "posicao": 18,
-      "variacao": "-8",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=ONE%20LABEL%20EXPLAIN",
-      "ruido": false
-    },
-    {
-      "termo": "JYPE INVESTIGATE YOUR STAFF",
+      "termo": "Ucrânia",
       "posicao": 19,
-      "variacao": "-8",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=JYPE%20INVESTIGATE%20YOUR%20STAFF",
+      "variacao": "=",
+      "direcao": "igual",
+      "url": "https://x.com/search?q=Ucr%C3%A2nia",
       "ruido": false
     },
     {
-      "termo": "Diná",
+      "termo": "Miami",
       "posicao": 20,
-      "variacao": "NOVO",
-      "direcao": "novo",
-      "url": "https://x.com/search?q=Din%C3%A1",
+      "variacao": "+1",
+      "direcao": "sobe",
+      "url": "https://x.com/search?q=Miami",
       "ruido": false
     }
   ],
@@ -167,14 +167,14 @@
     {
       "termo": "Pernambuco",
       "volume": "Últimas 12h",
-      "manchete": "OAB: Pernambuco receberá a 5ª Conferência Nacional da Mulher Advogada, em março de 2027",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaG5nRWtqYW5lRzdFalRabmFWeXNCYm1qcm80NzE2YTFQM193b3FGampick5ybW1NMzBVMTNtd2w4ZHVGdE9TV2xUT1k3aXp5NWw5ckVLUEw1WUZJaFZVdElYeTNzakdOTFhzTzVweUhWS21qb0VCamk4LXBsRWI3QVhZbnZKYmZVMnFYT0NuUGpnT0Z4OWVJbDVaZFg3MnNkb1RQQTVuZWV6NXVSNEZzZDNBVF9SQjZy?oc=5"
+      "manchete": "G1: Estudante desaparecida em viagem do Recife a João Pessoa tinha feito outras corridas com mototaxista suspeito, diz família",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNbVBPNVVzWFdUVjFkbW1kTmZGZkxnc0dqckswa0ZsNHNibUtjUjdjcnF3cjNCcXpsTURwWW5hbzVWNzY4ODVYb3NpQlhUQjNuM292QnpHOUFpRXNsTWtSM3lkV2FhNXFuQS1YLUM0eHFCcmt3WTktUmhXTGFsSkNPUmh3NTBjM3paUXk1WDk2WWhGRE9Tb0pKbUVmbVFsbl9vTklTcFl0alEtczhRZHN4MjcwUWc4dkNVWGhReXhNYXBRaE52ZDVfeTc1ZEdkUlQ2SXNKZWV6V1c4el9iempwb2dlNTdhTERoTzBSajBXb0pwWmRZX0M4ZHFMTnJtOGlsWjhkQmdia01HVGVOX1HSAZwCQVVfeXFMTjh4WmxLb3laTmV6bHpSbWVjMFJKT3EzTFFpMkUybDNyVV9PZzNvZkdCYUhXR1M2TFlxMTQ4b2F1X0ZVSElmSmZGTVhzd1B5clFHQzhyY0Nxc1VfcHVvZUItblpmd01rUkZscGlnSlZkZmdEQm1sM05JRzhRQmpuODdnZDZ0azFuZlhSWmJrVnFNeFhKcGY4Q0RHNTRmdU9yVWNjN3k2aFV1d3pqUkpfS3ROWTJFUXQwRDRiaFg4WjBuSjcyUzRNdnU5WkRabWJzaFk2aHk3NHgtT2o0WWdQNWM1NGlQRU5BekNPRXZzb3dCMldIWlJJRVBGM2VxY3dCYUpVY1JWb05SQV96RktRZVdYMTlLVW1GZEkzRXQ?oc=5"
     },
     {
       "termo": "Pernambuco",
       "volume": "Últimas 12h",
-      "manchete": "G1: Vídeo: Entenda como está a vacinação contra a Covid-19 em Pernambuco | NE2",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUW41b0tFenY4U25fTWlkazFYZlpsR1NoWWJBWFowRkplZE1nZzlQTVVsUFBlU21fbjB6SjlVVlpySzZiZ0o5LWg5Tld6V3VOYm9Hd0wtTkdHaVdVbFV1czR0QXgwYVRMUWYxSXFfTDRNczdXZ3M0dUd5cXRLRFdUZ3Z6UlBRXzVZMGhza2U5c0VNcW94TXVlQ0R0NnNxSUNaS1RuU29wWXNoQzhqVm5CeTJBY3JQR3pxN09UT0xn?oc=5"
+      "manchete": "Folha PE: Pedro Campos na linha de frente da oposição ao governo de Pernambuco",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZTZYR0RCMWlPLWZfSEloc0pRd1ZCUERZc2xCcDZUUVh4eG9hQVA4NzFHcWZhWFV1MlI2M2pFWUtNb3lEbTVKMXp1cnN2SjBvNUY1emxzSGZqd09tT0NTLW5abEt4ZXk5ZFNpUjBwWkxWbzFqMkY4MGpKRlFfMmVybzNSSkZRbDduRnVncGRJZkVNbmQtdExreXh2QW9iNzlvcXZhUGtJRHUxWUpGMjExTVBEOFVNYVlHd2cyRjBFUDc3Ri1HT2Jv?oc=5"
     },
     {
       "termo": "Pernambuco",
@@ -185,44 +185,20 @@
     {
       "termo": "Pernambuco",
       "volume": "Últimas 12h",
-      "manchete": "Qconcursos Folha Dirigida: Universidade Federal de Pernambuco retifica concurso para professor titular-livre",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYlVKbDEta3NzN3RhLWt3WWk3aDNyRDhXdkljSWJhNHl5bVZRWGtyX2xkeWJ6andyU3hmSHdZMDJnRXRub05YdDlFbXpzTmxUZTZQcnA0SHBwbzVZRUM0Y18tWnpFSno2bi1GWl9NVHhGQU52RmRndmdpbVZYSHdZdzc3Wk9tdHEyZjkxRmEzQ2xVVG1uVGNvTnotMmZDMWdNNzVuaXU0VXZBY0Zpay1iR1hB?oc=5"
-    },
-    {
-      "termo": "Pernambuco",
-      "volume": "Últimas 12h",
-      "manchete": "Panrotas: Grupo Praia dos Carneiros anuncia investimento de R$ 48 milhões em Pernambuco",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdDhjYzVhaGZvOGM1elp2LUtoTG16OE5qM1VNQ0JBd2hURm5HOUhlMmx3NFVmbEhYWmFnRE5LR0xuSUdQcXVQb21FanVQLWhSUEhBNHp6RmJFeGVsR2phYlR5c1RQQ2swR1pCdnZxQkEtVmF1QVpRX2FTX2dWc2hMM04wSldYeDRkSXYyLVBHcmUzNWdoWmJkX0c3ak45YnBiS2E0c29GQUNrNDFha2wtZjVJdEdfdGRwNER6RzYyTEhZbTBuajhZekItV0NGQkVFSUtwaEV2VjZ3YzlPNDMyRWlB?oc=5"
+      "manchete": "Blog do Mário Flávio: Pernambuco tem 32 reservatórios em colapso e sete estão completamente secos",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaGdONldKb0NLR0toUEJPWHN2anJTTUM4VDBSQTR0dlo4MU5PaWV2dkVIaWd3aFgyTVhoX0otbDN0RUg1M0RhS1VpX3JMZk5pelZJRzNxUzg5SDUwWFpuVXdKalR5X0pNWHI1c19UU0t3TmwzYmVMU20zUjZjVU9jR21XSFFZZ09tZ3hWNkVnZmIwTG93NVQ4N3ZOS1BzWVYtek1HRVcwMFdmRGl2b3c?oc=5"
     },
     {
       "termo": "Recife",
       "volume": "Últimas 12h",
-      "manchete": "UOL Notícias: Mulher desaparece após sair do Recife para João Pessoa; polícia investiga",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNeEVXY2V5Yy1SV0dzN2tQanBzZnJvdUJLbnpQa1hVREhBTDVnbzN5dWVSVFF2Y3JyajgyUzFfOTc4ejBjeTZuTnFYSDJKUnJxQzJIRGZsR1hzUFNrOHF3c3BPSzdpZkVrU09KWW5Mdnc5QTFLdVdGUmtEVzQwZ01oRUdZdDdKX3BvdFR4dVVhUjF4RUotV0VtSFM5aUFoYVRwajZyUUNfMno1NGgyNENSdUc4UGRuQmtQenpmeXQyZDQtQmZjTG1BRTBwUVhJS0VjUmFZMHkzMFZPM00?oc=5"
+      "manchete": "Clima ao vivo: Clima ao Vivo em Recife | Câmera do tempo - veja agora - Clima ao Vivo",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5QVk01b05lbHMxdzJqT0hsWHN4emlLZzVuX0QwbmIta1FHVWRMQUx1N3RLUE5lQm91bEpBYWNuYnRvR294Uk9UbVdjNzVVMHZUSXlnZHBMdVh4MjkyT2x1Ty10YWdwVXpqXzlOeHVDdVl1alM5VFRRWTNxX1I?oc=5"
     },
     {
       "termo": "Recife",
       "volume": "Últimas 12h",
-      "manchete": "IFPE: IFPE Recife forma 70 novos profissionais para o setor de energias renováveis e transição energética",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNV2hmSzZnUWlLU0hYQkZQZmZwTTB2WkJzNG5GN1FoRFZBNzRCVkl6YTI0RlVrTVd6M0VCSzQzS2RFUWprWHB4YTlvUk1zR21JTkxOMHNOdWR0NnFlMmdRMUtqUUt4ZVdXWWYxbWFPTER1SUlVamsxYmRidjJrRHEzeG40a2VmeENkTGtmaG5tbndYNGZHUnE3OVlJSmszQlJzdEMyWnE0dFhjSGVrLXNnQXhnQnhyOFlxS01YWUxwSm9IODM1b1poenh0SHJLR1ljakNTT1JyTHZmV2s?oc=5"
-    },
-    {
-      "termo": "Recife",
-      "volume": "Últimas 12h",
-      "manchete": "Folha PE: Estudantes da UFPE vencem desafio de inovação da Prefeitura do Recife",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQc05YNG5PQ1dkd1NoejZKQ1hZNjl3NWNYRVk0czlVX1d3MXNXVklJRVNEZm5sZ0tEcjZzbVZyV1dNZTctWVFDTGN1dmdMTDNKVVNMNWhzZjVfeFc4YmRKVmlOSFJheTRzMW9HMzVVanphNGtjSy1paXNFZUdEMFVSTWk0b2FRbkJxVnZyOEM4MHgwZDA1ZGFhXzduM0UtQll2a0tva3ZVbFhSejBOMlNyTTI0SDRxcjlCVDNxRVpyYUJjN1lfcEd5RXpkNERadw?oc=5"
-    },
-    {
-      "termo": "Recife",
-      "volume": "Últimas 12h",
-      "manchete": "Blog Cenário: Prefeitura do Recife encerra 2026 com momento de fé e agradecimento",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdEVjR1RjQnZ4T3czRnhZZnRDc2tRbVA3UDVMbmVBOXRsYkI1aTNoT2FzLVQ2LUNMaFRadVVYUGJ4cUNGQlI0Vi1ZaG5XUWk5VEU2Zm82NWN0bVlWQTRFelNoQkVJNGVyZHRNRTUzTnhLSWVVSjJES1RPZ2tYQ3hVdkd2YmM4MXowZl9ndzZaR09MZlE0TUZlY2VUelJDMTAxV2RBd01ma3Q?oc=5"
-    },
-    {
-      "termo": "Recife",
-      "volume": "Últimas 12h",
-      "manchete": "Canal Rural: A pouco mais de 80 km do Recife, a Suíça Pernambucana tem uma escadaria de 365 degraus, um para cada dia do ano, e noites de julho que beiram os 16°C",
-      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPbVJUOUJoT3ctUlNwelRyMEdUU25YTTMwMDA1cUZoTVhhOWRDNlF2eVRJX0JsbzRUYm8wamFkOXNuM1BFRDYzWkozbW1wdm1wMlRab0RJUUV4RkRSWVN4SkhBeHhmOFlnUlR6S3BFd05HTFJtRHFYYjctQ1R6amVPWE5CUV9OaDg2T3ljYkNnc3NYU3Y4ZWh5SmZ1SkRHLWlhUGNPZGdKTkJpa0pwX19sdWMyYzc5bDNoY2E0OG1SS25fckM4bWlGUmthOWptanpMU2lmdGE3MEJnMEdFLXNEdDZrNGdHZzlySXZ0WkJ1OFoxSnV1V2g4TmhNZ0poZUxnbVRHRkVxbWg1Yi05UW5pMFBRWlZyc3ptdTR3akN6NEw2V3ZMNHdn?oc=5"
+      "manchete": "RioMar Recife: Vem aí RioMar de Folia: confira programação completa",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaVlTNnI4TUl3NmlNUDR5YTk4d3FzRE5zTWFXNW9aQkdBX19hN2VjWjN4MmhYQ3hiRHZWdGlSVTRpVEg5TmZHRmRmOXVtbm44VmNIMlVENFRxQTVvQzh5OS11dzZ6VjNTM1VDSGhTSnByZ05kUk1LenhxRFp4azI5MXpPdmxFY2UwYU5MUGk5NFpqdG8?oc=5"
     },
     {
       "termo": "Região Metropolitana do Recife",
@@ -233,38 +209,14 @@
     {
       "termo": "Região Metropolitana do Recife",
       "volume": "Últimas 12h",
-      "manchete": "G1: Três PMs são presos por suspeita de envolvimento em sumiço de jovem em Petrolina",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSy1rRmM2U3RWQVVNRGJHWTNmcDdfc2JMZHdmRF9IOWtUMkhwZ21YeEpUSmFDc1k1UXZTTU8xc25TRVQ2ZXk1eE5Dd3V2aU0zUWxFZVY5TVkxTnNtVG5VWVc3NGNPaksycDFBTnFvV1pwTHF1b2VicjY4REp0bkdHVl9IN1o2MEZpZXFXdkhYRm9YUDExN3pjOW83SEFRbUnSAa4BQVVfeXFMTWtJWEVna25ubHY4OXd6dVR4ZHhxeHBxMUtoYkw2a1hCbXVYeC1uVUJaSVo1Z2hMcGRRdUFLcG93aENYQ2NGZFFPSmZwZ1lUa0lPQ1hFUU02enA0RFVfSHVnYlRIczJ6X3dhTGx3bnY4V0lhTlRuYjRWRVBCSUtXYXdMMlVoUFhmWElyeFVMSEwyamo4aVp3ZEtJczZVOHVlZF9SdjJZYU5fSzYzWUlR?oc=5"
+      "manchete": "Terra: Pernambuco terá calor de até 38°C e possibilidade de chuva nesta terça-feira (29)",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQOTRIX3QzcG5qOHpaNmN0RzJNbzhKaWtSSU5KMzNOSVRVZ242WmRFWExNS29ib2tVVm82SjFoQzNoQUlERW5qTzlFNnhpR0lyR1d4eDRCVVFHc0ozMUxWQmhlVmlYM2hTMl9OUE1nUnJTaVVlUzJzcHRhU3RFSHUyUGJYQ2lzODNkSUt0cFQwdmp4OUo3TENOeXdzU3VzZ3oxdTlPalR5aEdfcy1QUFBzejI3djFGUWk4ZEQxak0yMDg5TEhBNGU0SHBadm0zQjk1OFVDU0xxd0MyUEU2cEZmYmNTUDZrUDRzSVh3ZnJnbS1HQm9hQko1UlZDOXFEWUM5U0FSeFFIcw?oc=5"
     },
     {
       "termo": "Região Metropolitana do Recife",
       "volume": "Últimas 12h",
-      "manchete": "Terra: Obras em 35 estações BRT vão oferecer climatização; a primeira será a do Forte do Brum",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQU1MyQmJsOFh2QXNaM2N1OU1DUi15VzhtVUNoc29VTkppWnpCbXJCLUJQUE9RbTA5VTNUUHNVUGx0QjlabjhDOWdVVWJlQTBOdVA2UHR0RE5MSzZSaGpmQ0VXV2l3VHVOd1o2OUJ5UUlZNWxJZzF5Qm9HYWFEMDZ5NGtocklDTExDbWZYTDNZUVBwbXJSQkRkdUFTdFlRMy1VX3NNUmZMRG1adTdFV1R4QURTZmVtZG1fS2VRRHVZQXpoOFV1RFBTaHAtTmY1dEs3UXBWbE8xZGc1RWRERnhSNFBLNnlBZ1Z0V0RsZ3U1QWdpcjlWQXp2dA?oc=5"
-    },
-    {
-      "termo": "Região Metropolitana do Recife",
-      "volume": "Últimas 12h",
-      "manchete": "Jornal do Commercio: Mototaxista é preso após desaparecimento de estudante durante viagem para João Pessoa",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVDJYMElxY2xmUlVRTzJaQ0RtbmFnX1hPem9xemFHcldKdVVnbDhGRy0wMDBBTEw4WlEwSFNEN1Z6MlQzNDVHWXllcHpwRy05cy10cXlQcEYwT0d0V0VqeUFzdEUtRHBwMDkzWVNzNGpVZzJNcmZQR0cyb1ExTV9zVVRaOFlxZ2ZtR1lkTnVYY1pvc1U4eTBfQW5nTzNrUnppLVFtaFRtNW9jYlF5NEJoUDZ6bUUyZnpKT0NoV1ZxQVdrS3BmcjV4WmtqbGdEdw?oc=5"
-    },
-    {
-      "termo": "Alepe",
-      "volume": "Últimas 12h",
-      "manchete": "Folha de Pernambuco: Luciano Duque apresenta balanço do primeiro mandato",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMFRsWHVQU3FpZEd1QnpMeS1seHk3T2dHZGtmYlB1dGFNdk1EajlPd0czY1hsNlltRnFtb0xfNDBuQndUNzV2V2ppbC1meXY0WDhHdHdXYmRqcGplSG92Z19lWXJneThRTEl2cXVYRHhZc2ZLVGx1SnM1aEd0SkhWM0xzcnpCSE8yU0E5RnM5YnBGUkFTZmIteEZINVE4aWlLeXhVSEpESjdVZmJX?oc=5"
-    },
-    {
-      "termo": "Alepe",
-      "volume": "Últimas 12h",
-      "manchete": "Márcio Didier: Luciano Duque destaca leis aprovadas e mais de R$ 30 milhões destinados a Pernambuco em balanço do mandato",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9XYndVbERHNEpwUFBmQmlKTHlSenlZXzVnN0ZOMUxCZ1I0UVp6b28wVExyRGMyOXZGelFfYTYwdjNTTlRxT2lXTE4xb3pyUmJJNmpxclVYV3hmbXZPZ3dNeS1qRlZpdjZQcXpWbVd3?oc=5"
-    },
-    {
-      "termo": "Governo de Pernambuco",
-      "volume": "Últimas 12h",
-      "manchete": "Compesa PE: OBRA DE ESGOTO DE PORTO DE GALINHAS CHEGA A 95% E VAI BENEFICIAR MORADORES E TURISTAS",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPODFxMTU5a3dsMFNoUjdMcHlXMHNQcTlsOXJNSTE3emR1dWZGRzVSenctMU5RY1c1YWt3aDROVUdOUGJ2RURQTTFXNTctYWZNUkFWM2s0c2pIUmJhN2tScnYtcDVnQy1feGJiajVCQ0pqM1RDYzJ2SUlGaU1SdnhyM2NYbWdsbWlUMVZWRnZacERFUG9VVWVSOHdWQlpBTWcyMjIxMDE2alM2UlpVZ2F2NUkwUjFfbVhx?oc=5"
+      "manchete": "PE Notícias: Governadora entrega carreta de qualificação profissional voltada para mulheres no Recife",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPenJxamFuRkphQmQxZExkcF9hODRsU01yQ0cxTFBOemhYcmtabXhCczREU3o1X2cwdFRMTnR2TmhJWEFHeFhIMVg4WDcwMkpNRjNmRjRoSnpkQ01UNEM1V0pId3BkeFhMcTVibThkWWxzMFJjRTJRVnFjSXl0dDA1MXZrbUFNa2R6aHZXQ3E2aEpYU29URTF3R3ByTlRJMjdrN1ljVDdDeUs0R20tcU5UR0NMNE1UMEVaZXhTOA?oc=5"
     },
     {
       "termo": "Governo de Pernambuco",
@@ -275,104 +227,74 @@
     {
       "termo": "Governo de Pernambuco",
       "volume": "Últimas 12h",
-      "manchete": "Márcio Didier: Raquel entrega carreta de qualificação profissional para mulheres com investimento de R$ 2,2 milhões",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5lbVd4dEcwRTlKSFVfeGJxVlB4UjFMX2tsUXlZdzA4UmNqSlpzd3ZFVTZTMmg1VDFQOFdGaUtvNWlpc1dZd3dJaTNRVmN6U1JReElHNWNSTVhaUXY3MEx2dXdJSWVpOHUya2swTzZnOXRjeEsyWEhzeDEtVGJUakE?oc=5"
-    },
-    {
-      "termo": "Governo de Pernambuco",
-      "volume": "Últimas 12h",
-      "manchete": "FalaPE: Governadora Raquel Lyra entrega carreta de qualificação profissional para pernambucanas",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbDRKQUFZdlg5MUNDUlY4ZU5Xa2xuOWQ0NncxVU1UMGRWNFZEMFFlQmY1VGNidE1UcVNlZ3BlQWRKdkFYWmFkOEFyQWhraVdHVzlnRlNKcXVTTVJFLXpMbmc1MGx2Y29Xb2hPTXpvbnRzajFPNWNvdWIzNFFoNEF3WlNwbmh4RU9nMHdDalNnZFhIdlg2VlZQR2hSajE4SmNNSjhkaGFnV0RZaVE?oc=5"
+      "manchete": "CBN Recife: Balanço 2026: Balcão de Direitos registra mais de 23 mil atendimentos em Pernambuco",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVEM4UTd2S0VueGp3OE1LcXFBYU15N045TGY5c3hFcGx3ODBMWVRaelZBQ1FZMEIxbl9fTVV1ckxka1RidnEySENQZGN3ZVdFUmtQaVZ3UjNoQzhYbFVKRGF4RmROUEJjdTh6OTBhRTRfcEwxNEc1YXprUXItMzVZc2k2X0NNYi10SFhXTmNFWVBzcVhMVzZuUl9FQ0NhZmhmbFlGckxXYVpzMzU2ZjNCeGQxMHpnT2E4eTcxZ2hXYXFfMTBOdDJtSjBMUkJPQXZ0?oc=5"
     }
   ],
   "picos": [
     {
-      "termo": "Conselho",
-      "razao_aumento": 94.6,
-      "gatilho": {
-        "rede": "X",
-        "fonte": "Recife",
-        "hora": "2026-12-29T01:52:14Z",
-        "titulo": "Conselho de Segurança da ONU",
-        "url": "https://x.com/search?q=Conselho%20de%20Seguran%C3%A7a%20da%20ONU",
-        "peso": 2.7
-      }
-    },
-    {
-      "termo": "Segurança",
-      "razao_aumento": 94.6,
-      "gatilho": {
-        "rede": "X",
-        "fonte": "Recife",
-        "hora": "2026-12-29T01:52:14Z",
-        "titulo": "Conselho de Segurança da ONU",
-        "url": "https://x.com/search?q=Conselho%20de%20Seguran%C3%A7a%20da%20ONU",
-        "peso": 2.7
-      }
-    },
-    {
-      "termo": "Conselho de Segurança",
-      "razao_aumento": 94.6,
-      "gatilho": {
-        "rede": "X",
-        "fonte": "Recife",
-        "hora": "2026-12-29T01:52:14Z",
-        "titulo": "Conselho de Segurança da ONU",
-        "url": "https://x.com/search?q=Conselho%20de%20Seguran%C3%A7a%20da%20ONU",
-        "peso": 2.7
-      }
-    },
-    {
-      "termo": "Segurança da ONU",
-      "razao_aumento": 94.6,
-      "gatilho": {
-        "rede": "X",
-        "fonte": "Recife",
-        "hora": "2026-12-29T01:52:14Z",
-        "titulo": "Conselho de Segurança da ONU",
-        "url": "https://x.com/search?q=Conselho%20de%20Seguran%C3%A7a%20da%20ONU",
-        "peso": 2.7
-      }
-    },
-    {
-      "termo": "veta visita",
-      "razao_aumento": 78.9,
+      "termo": "Valdemar",
+      "razao_aumento": 90.9,
       "gatilho": {
         "rede": "Imprensa",
-        "fonte": "G1",
-        "hora": "2026-12-28T14:32:06Z",
-        "titulo": "Moraes vê finalidade política e veta visita de Silas Malafaia a Jair Bolsonaro",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNb0xpdi1nUkg3N255WjlkamMyRzZSbzRjdkhWcHlKcy0ydGN6cDFWdFY4M2Rib0pQdWJ2U2N6ajdjZnkyVGwwVFdySjdsUTY0Ym9mWU9IQmhVdXJUSEZ1Ql95ZWJJU3hyaTRnSUc5bE1NM08yQzRUMWc0SGtHYmxnVmpWYVhGM1Uyc1ZBa2VkSnZYMkk1WDNKSkVlbkFxUy1LUC1KVlZQRE9Kc01NVjdtNkVPVVZTSUk0NkVmNGJ5bnNLdWtMdjJWVENjUVdEd9IB3AFBVV95cUxOZmJYS1BQcjlGN0NzczExMS1nOTVNTmpycENjWF9YWXBQU3V2ak5fdTBUdkpJNXZSNHZkVXIyay04NWpITkc2V09ycEJqSFFOenBEWDllU1FQY3pEb2sxTGhocjNraXF4ZnpFVGVhaUpYMmZVajQyTHNxVTNhMHV3Skk2Z1o2OGNac043YmxmeG5VUVFMcTY3OU5CYjlIMnRHNUtqZWxNSU5qSG1QVnQ2ZnpRdjdxZXNKMXNURHNnLXNmVWVXeDQ1T3ZhQTB0M0ZjZjNOVUUyMEhOVEVB?oc=5",
+        "fonte": "O GLOBO",
+        "hora": "2026-12-28T14:43:10Z",
+        "titulo": "Após nova ofensiva dos filhos de Bolsonaro contra Nikolas, aliados de Valdemar tentam conter racha no PL",
+        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPOGRwbzUtSDhyQm5FQXBCeHQ1Z2FuUGlxdjRBaGNtRGF4akRBdXYzSEJ0Wlp5NVNQLU9HRktEZmozQkk0YzI5OWhfZEZaVkg5a3JGWU5ScVhCc2pieEhOTmhMeFB6cVZKaDh0RzdrNmZRZFBUcnhVVE1DQTVMRHdMVDlqbG5OVENNcFg1VloxRDBndC1Rc2Y1WXRxa2c2V1ZsRTF4X280emJKZWxKbURFZ3kyTGhkcVdDb3pJZE9lNzY5UUpHQTJFRTFpUWJOTzNjaThYQXBXZGZpOHo1cDZlZ0doek9QWU9TemtWSVVBZEduNklJ0gGDAkFVX3lxTE1mRTMtRWs2WHBJaXQ3T1lHSmtOM1ZKalpDNTlZNjZiRkhMamxRVFZNVnlNRHFUSUxtQk11WUY4NUQ5ZVJOc3d0MzJMZ1BGYlBPMnQ2R19fT2MtWGRUN2xQUUtndm1lcl9ma2tLTDllM0tfRGZKYjRvLVZVNjh4XzcwYnBMLXQxaHNvMV95ekJVN1E1dW5OOVIwaWNXYUpiQzE0Z3ZhZnNyZHBmbktLemZVRW5ZNG1obW43Q3p3OUFrcUs1S1psRFNOTHFQNWVNRHhnQ0Z2RXl1RFZybGR2WU1ZVzNaaU51bExuVlozdWhfSk5NekN2aHBYQ0hjeHlNb1VHb1U?oc=5",
         "peso": 1.0
       }
     },
     {
-      "termo": "finalidade política",
-      "razao_aumento": 78.9,
+      "termo": "filhos do ex",
+      "razao_aumento": 90.9,
       "gatilho": {
         "rede": "Imprensa",
-        "fonte": "G1",
-        "hora": "2026-12-28T14:32:06Z",
-        "titulo": "Moraes vê finalidade política e veta visita de Silas Malafaia a Jair Bolsonaro",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNb0xpdi1nUkg3N255WjlkamMyRzZSbzRjdkhWcHlKcy0ydGN6cDFWdFY4M2Rib0pQdWJ2U2N6ajdjZnkyVGwwVFdySjdsUTY0Ym9mWU9IQmhVdXJUSEZ1Ql95ZWJJU3hyaTRnSUc5bE1NM08yQzRUMWc0SGtHYmxnVmpWYVhGM1Uyc1ZBa2VkSnZYMkk1WDNKSkVlbkFxUy1LUC1KVlZQRE9Kc01NVjdtNkVPVVZTSUk0NkVmNGJ5bnNLdWtMdjJWVENjUVdEd9IB3AFBVV95cUxOZmJYS1BQcjlGN0NzczExMS1nOTVNTmpycENjWF9YWXBQU3V2ak5fdTBUdkpJNXZSNHZkVXIyay04NWpITkc2V09ycEJqSFFOenBEWDllU1FQY3pEb2sxTGhocjNraXF4ZnpFVGVhaUpYMmZVajQyTHNxVTNhMHV3Skk2Z1o2OGNac043YmxmeG5VUVFMcTY3OU5CYjlIMnRHNUtqZWxNSU5qSG1QVnQ2ZnpRdjdxZXNKMXNURHNnLXNmVWVXeDQ1T3ZhQTB0M0ZjZjNOVUUyMEhOVEVB?oc=5",
+        "fonte": "Folha de S.Paulo",
+        "hora": "2026-12-28T19:38:00Z",
+        "titulo": "Moraes rejeita visita de Malafaia a Bolsonaro após pastor criticar filhos do ex-presidente",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaEJuNndNUlg5NEs3LU9EZWMycV9vS01vcnJiLTgxSE51NWRpMXY5dFZ0Zy1JOUFqcHJra3U4di1MSkY4ZFBKZWR4ODBHNmgwN0RQOGQ1bmZaekVKUDUzeTFZWXFKNTg0V2c4aXNXSFViblp5bDFUX1JEQlVmM05sZDRPdGJiSnluNU5IMWJXNEROVVFoNTBLN1AyRU1ZNy1HSVBYeVdMQkVrNThyYTBuZkNDbXpma0p4Y18xNVF5bkM2a3JEZFlIcG95NjVpYVpCSW5NQ1F3OA?oc=5",
         "peso": 1.0
       }
     },
     {
-      "termo": "mil pessoas",
-      "razao_aumento": 76.9,
+      "termo": "Bruno",
+      "razao_aumento": 86.2,
       "gatilho": {
         "rede": "Imprensa",
-        "fonte": "Blog Cenário",
-        "hora": "2026-12-28T10:00:00Z",
-        "titulo": "Prefeitura aponta público de 327 mil pessoas na segunda noite da Virada Recife",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORDd1WlNGUjd3ZjBGREF6UVNpWlhac3Vrbkh0bnZLa1pRNG5jeVA3UjJuVWJJczJobjREMzVQOEN4YlRydjRDdEJFQ1hTYnVtelBKZ0JXZldhQ2NNVFl0ZDk4QTdNTlZHdHF4Z2NhS3pCTU5ZSWhnTXlrYWxHQ09Sdk91UkxTUlFJV3huV2JBUFpfTU8wYndobHQzdnNXTkxWejdPY0hHNExoSVNzdTBIb1N5MkN4X1E?oc=5",
+        "fonte": "Farol da Bahia",
+        "hora": "2026-12-28T22:14:57Z",
+        "titulo": "Vídeo: Questionado sobre arrependimento por apoiar Flávio Bolsonaro, Bruno Reis diz: “Apoiamos com tranquilidade”",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPNHg2NVhBeHRxeDZBc3lQRzBIQzJaVmNSQzZRLUZhQzBFNURpdjNCODl0YnRSNGwzQzhtVU0zZDZ1TlhBbDdRNmlOSEhEVldFT2R6ZTBBbTdJaWRoTEF4U0VsLWZ2bFFVdlpJVV9hZTNPenpvOUQyLWFacVVGSXNuaVZPLUJBNjQ5bF83SDU0T1NLSXgxUkZrQTlja1NJbi1nQjdvcTVGWGFHTVdlLUdRSmFaTlZwenVkSHJFLUdwNE9VTXhsNWZhTm0xd19pUzBDcllwTEdPTU5VbmlKYjBUcjVR?oc=5",
         "peso": 1.0
       }
     },
     {
-      "termo": "Petrolina",
-      "razao_aumento": 71.4,
+      "termo": "Reis",
+      "razao_aumento": 69.0,
+      "gatilho": {
+        "rede": "Imprensa",
+        "fonte": "Farol da Bahia",
+        "hora": "2026-12-28T22:14:57Z",
+        "titulo": "Vídeo: Questionado sobre arrependimento por apoiar Flávio Bolsonaro, Bruno Reis diz: “Apoiamos com tranquilidade”",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPNHg2NVhBeHRxeDZBc3lQRzBIQzJaVmNSQzZRLUZhQzBFNURpdjNCODl0YnRSNGwzQzhtVU0zZDZ1TlhBbDdRNmlOSEhEVldFT2R6ZTBBbTdJaWRoTEF4U0VsLWZ2bFFVdlpJVV9hZTNPenpvOUQyLWFacVVGSXNuaVZPLUJBNjQ5bF83SDU0T1NLSXgxUkZrQTlja1NJbi1nQjdvcTVGWGFHTVdlLUdRSmFaTlZwenVkSHJFLUdwNE9VTXhsNWZhTm0xd19pUzBDcllwTEdPTU5VbmlKYjBUcjVR?oc=5",
+        "peso": 1.0
+      }
+    },
+    {
+      "termo": "Bruno Reis",
+      "razao_aumento": 69.0,
+      "gatilho": {
+        "rede": "Imprensa",
+        "fonte": "Farol da Bahia",
+        "hora": "2026-12-28T22:14:57Z",
+        "titulo": "Vídeo: Questionado sobre arrependimento por apoiar Flávio Bolsonaro, Bruno Reis diz: “Apoiamos com tranquilidade”",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPNHg2NVhBeHRxeDZBc3lQRzBIQzJaVmNSQzZRLUZhQzBFNURpdjNCODl0YnRSNGwzQzhtVU0zZDZ1TlhBbDdRNmlOSEhEVldFT2R6ZTBBbTdJaWRoTEF4U0VsLWZ2bFFVdlpJVV9hZTNPenpvOUQyLWFacVVGSXNuaVZPLUJBNjQ5bF83SDU0T1NLSXgxUkZrQTlja1NJbi1nQjdvcTVGWGFHTVdlLUdRSmFaTlZwenVkSHJFLUdwNE9VTXhsNWZhTm0xd19pUzBDcllwTEdPTU5VbmlKYjBUcjVR?oc=5",
+        "peso": 1.0
+      }
+    },
+    {
+      "termo": "acompanhar desaparecimento",
+      "razao_aumento": 66.7,
       "gatilho": {
         "rede": "Imprensa",
         "fonte": "Blog Nossa Voz",
@@ -381,277 +303,301 @@
         "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1GUWhpNFdLbkYwVW9jYTUtRzhYTmlQTkZkNVR6SjBXOXhsNDZhRGJjdVpTSGw0eEV0SS1UZEVDVjFHMEFtWHo0RWxOSU5NV1U?oc=5",
         "peso": 1.0
       }
+    },
+    {
+      "termo": "desaparecimento de jovem",
+      "razao_aumento": 66.7,
+      "gatilho": {
+        "rede": "Imprensa",
+        "fonte": "Blog Nossa Voz",
+        "hora": "2026-12-28T12:19:34Z",
+        "titulo": "Governadora Raquel Lyra envia representantes para acompanhar desaparecimento de jovem após abordagem policial em Petrolina",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1GUWhpNFdLbkYwVW9jYTUtRzhYTmlQTkZkNVR6SjBXOXhsNDZhRGJjdVpTSGw0eEV0SS1UZEVDVjFHMEFtWHo0RWxOSU5NV1U?oc=5",
+        "peso": 1.0
+      }
+    },
+    {
+      "termo": "ex presidente",
+      "razao_aumento": 64.7,
+      "gatilho": {
+        "rede": "Imprensa",
+        "fonte": "Folha de S.Paulo",
+        "hora": "2026-12-28T19:38:00Z",
+        "titulo": "Moraes rejeita visita de Malafaia a Bolsonaro após pastor criticar filhos do ex-presidente",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaEJuNndNUlg5NEs3LU9EZWMycV9vS01vcnJiLTgxSE51NWRpMXY5dFZ0Zy1JOUFqcHJra3U4di1MSkY4ZFBKZWR4ODBHNmgwN0RQOGQ1bmZaekVKUDUzeTFZWXFKNTg0V2c4aXNXSFViblp5bDFUX1JEQlVmM05sZDRPdGJiSnluNU5IMWJXNEROVVFoNTBLN1AyRU1ZNy1HSVBYeVdMQkVrNThyYTBuZkNDbXpma0p4Y18xNVF5bkM2a3JEZFlIcG95NjVpYVpCSW5NQ1F3OA?oc=5",
+        "peso": 1.0
+      }
     }
   ],
   "nuvem": [
     {
       "termo": "Bolsonaro",
       "peso_relativo": 100.0,
-      "fatia_pct": 21.18,
-      "fontes_distintas": 34
+      "fatia_pct": 19.43,
+      "fontes_distintas": 33
     },
     {
       "termo": "Lula",
-      "peso_relativo": 83.7,
-      "fatia_pct": 17.73,
-      "fontes_distintas": 25
-    },
-    {
-      "termo": "Flávio",
-      "peso_relativo": 58.1,
-      "fatia_pct": 12.32,
-      "fontes_distintas": 25
+      "peso_relativo": 87.8,
+      "fatia_pct": 17.06,
+      "fontes_distintas": 20
     },
     {
       "termo": "Cuba",
-      "peso_relativo": 53.5,
-      "fatia_pct": 11.33,
-      "fontes_distintas": 15
+      "peso_relativo": 73.2,
+      "fatia_pct": 14.22,
+      "fontes_distintas": 18
+    },
+    {
+      "termo": "Flávio",
+      "peso_relativo": 56.1,
+      "fatia_pct": 10.9,
+      "fontes_distintas": 23
     },
     {
       "termo": "Flávio Bolsonaro",
-      "peso_relativo": 51.2,
-      "fatia_pct": 10.84,
-      "fontes_distintas": 22
+      "peso_relativo": 48.8,
+      "fatia_pct": 9.48,
+      "fontes_distintas": 20
     },
     {
       "termo": "Raquel",
-      "peso_relativo": 34.9,
-      "fatia_pct": 7.39,
-      "fontes_distintas": 13
+      "peso_relativo": 39.0,
+      "fatia_pct": 7.58,
+      "fontes_distintas": 14
     },
     {
       "termo": "Moraes",
-      "peso_relativo": 34.9,
-      "fatia_pct": 7.39,
+      "peso_relativo": 36.6,
+      "fatia_pct": 7.11,
       "fontes_distintas": 13
     },
     {
       "termo": "Malafaia",
-      "peso_relativo": 34.9,
-      "fatia_pct": 7.39,
+      "peso_relativo": 36.6,
+      "fatia_pct": 7.11,
       "fontes_distintas": 13
     },
     {
       "termo": "Lyra",
-      "peso_relativo": 30.2,
-      "fatia_pct": 6.4,
-      "fontes_distintas": 11
+      "peso_relativo": 34.1,
+      "fatia_pct": 6.64,
+      "fontes_distintas": 12
     },
     {
       "termo": "Raquel Lyra",
-      "peso_relativo": 27.9,
-      "fatia_pct": 5.91,
-      "fontes_distintas": 10
+      "peso_relativo": 31.7,
+      "fatia_pct": 6.16,
+      "fontes_distintas": 11
     },
     {
       "termo": "ataque dos EUA",
-      "peso_relativo": 25.6,
-      "fatia_pct": 5.42,
+      "peso_relativo": 24.4,
+      "fatia_pct": 4.74,
       "fontes_distintas": 9
     },
     {
-      "termo": "Conselho",
-      "peso_relativo": 24.9,
-      "fatia_pct": 5.27,
-      "fontes_distintas": 7
-    },
-    {
-      "termo": "Segurança",
-      "peso_relativo": 24.9,
-      "fatia_pct": 5.27,
-      "fontes_distintas": 7
-    },
-    {
-      "termo": "Conselho de Segurança",
-      "peso_relativo": 24.9,
-      "fatia_pct": 5.27,
-      "fontes_distintas": 7
-    },
-    {
-      "termo": "Segurança da ONU",
-      "peso_relativo": 24.9,
-      "fatia_pct": 5.27,
-      "fontes_distintas": 7
-    },
-    {
-      "termo": "Estados",
-      "peso_relativo": 20.9,
-      "fatia_pct": 4.43,
-      "fontes_distintas": 4
-    },
-    {
-      "termo": "Unidos",
-      "peso_relativo": 20.9,
-      "fatia_pct": 4.43,
-      "fontes_distintas": 4
-    },
-    {
-      "termo": "Estados Unidos",
-      "peso_relativo": 20.9,
-      "fatia_pct": 4.43,
-      "fontes_distintas": 4
-    },
-    {
       "termo": "EUA a Cuba",
-      "peso_relativo": 20.9,
-      "fatia_pct": 4.43,
-      "fontes_distintas": 7
-    },
-    {
-      "termo": "mil pessoas",
-      "peso_relativo": 20.9,
-      "fatia_pct": 4.43,
+      "peso_relativo": 22.0,
+      "fatia_pct": 4.27,
       "fontes_distintas": 8
     },
     {
+      "termo": "qualificação profissional",
+      "peso_relativo": 19.5,
+      "fatia_pct": 3.79,
+      "fontes_distintas": 8
+    },
+    {
+      "termo": "carreta de qualificação",
+      "peso_relativo": 19.5,
+      "fatia_pct": 3.79,
+      "fontes_distintas": 8
+    },
+    {
+      "termo": "Campos",
+      "peso_relativo": 19.5,
+      "fatia_pct": 3.79,
+      "fontes_distintas": 6
+    },
+    {
+      "termo": "governo Lula",
+      "peso_relativo": 19.5,
+      "fatia_pct": 3.79,
+      "fontes_distintas": 7
+    },
+    {
       "termo": "Virada",
-      "peso_relativo": 18.6,
-      "fatia_pct": 3.94,
+      "peso_relativo": 19.5,
+      "fatia_pct": 3.79,
       "fontes_distintas": 7
     },
     {
       "termo": "Virada Recife",
-      "peso_relativo": 18.6,
-      "fatia_pct": 3.94,
+      "peso_relativo": 19.5,
+      "fatia_pct": 3.79,
       "fontes_distintas": 7
     },
     {
-      "termo": "Governo Lula",
-      "peso_relativo": 16.3,
-      "fatia_pct": 3.45,
+      "termo": "mil pessoas",
+      "peso_relativo": 19.5,
+      "fatia_pct": 3.79,
+      "fontes_distintas": 7
+    },
+    {
+      "termo": "entrega carreta",
+      "peso_relativo": 17.1,
+      "fatia_pct": 3.32,
+      "fontes_distintas": 7
+    },
+    {
+      "termo": "João",
+      "peso_relativo": 17.1,
+      "fatia_pct": 3.32,
+      "fontes_distintas": 6
+    },
+    {
+      "termo": "João Campos",
+      "peso_relativo": 17.1,
+      "fatia_pct": 3.32,
+      "fontes_distintas": 6
+    },
+    {
+      "termo": "Estados",
+      "peso_relativo": 17.1,
+      "fatia_pct": 3.32,
+      "fontes_distintas": 6
+    },
+    {
+      "termo": "Unidos",
+      "peso_relativo": 17.1,
+      "fatia_pct": 3.32,
+      "fontes_distintas": 6
+    },
+    {
+      "termo": "Estados Unidos",
+      "peso_relativo": 17.1,
+      "fatia_pct": 3.32,
       "fontes_distintas": 6
     },
     {
       "termo": "Malafaia a Bolsonaro",
-      "peso_relativo": 16.3,
-      "fatia_pct": 3.45,
+      "peso_relativo": 17.1,
+      "fatia_pct": 3.32,
       "fontes_distintas": 7
     },
     {
       "termo": "visita de Malafaia",
-      "peso_relativo": 16.3,
-      "fatia_pct": 3.45,
+      "peso_relativo": 17.1,
+      "fatia_pct": 3.32,
       "fontes_distintas": 7
     },
     {
-      "termo": "Senado",
-      "peso_relativo": 16.3,
-      "fatia_pct": 3.45,
+      "termo": "Pina",
+      "peso_relativo": 17.1,
+      "fatia_pct": 3.32,
       "fontes_distintas": 6
     },
     {
-      "termo": "entrega carreta",
-      "peso_relativo": 14.0,
-      "fatia_pct": 2.96,
-      "fontes_distintas": 6
+      "termo": "Conselho",
+      "peso_relativo": 14.6,
+      "fatia_pct": 2.84,
+      "fontes_distintas": 5
     },
     {
-      "termo": "qualificação profissional",
-      "peso_relativo": 14.0,
-      "fatia_pct": 2.96,
-      "fontes_distintas": 6
+      "termo": "Segurança",
+      "peso_relativo": 14.6,
+      "fatia_pct": 2.84,
+      "fontes_distintas": 5
     },
     {
-      "termo": "carreta de qualificação",
-      "peso_relativo": 14.0,
-      "fatia_pct": 2.96,
-      "fontes_distintas": 6
+      "termo": "Conselho de Segurança",
+      "peso_relativo": 14.6,
+      "fatia_pct": 2.84,
+      "fontes_distintas": 5
+    },
+    {
+      "termo": "Segurança da ONU",
+      "peso_relativo": 14.6,
+      "fatia_pct": 2.84,
+      "fontes_distintas": 5
     },
     {
       "termo": "veta visita",
-      "peso_relativo": 14.0,
-      "fatia_pct": 2.96,
+      "peso_relativo": 14.6,
+      "fatia_pct": 2.84,
       "fontes_distintas": 6
     },
     {
       "termo": "Jair",
-      "peso_relativo": 14.0,
-      "fatia_pct": 2.96,
+      "peso_relativo": 14.6,
+      "fatia_pct": 2.84,
       "fontes_distintas": 6
     },
     {
       "termo": "Jair Bolsonaro",
-      "peso_relativo": 14.0,
-      "fatia_pct": 2.96,
+      "peso_relativo": 14.6,
+      "fatia_pct": 2.84,
       "fontes_distintas": 6
     },
     {
-      "termo": "Pina",
-      "peso_relativo": 14.0,
-      "fatia_pct": 2.96,
-      "fontes_distintas": 5
-    },
-    {
-      "termo": "PICANTAE",
-      "peso_relativo": 13.3,
-      "fatia_pct": 2.81,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "Birthday",
-      "peso_relativo": 12.6,
-      "fatia_pct": 2.66,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "V Birthday",
-      "peso_relativo": 12.6,
-      "fatia_pct": 2.66,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "Vday",
-      "peso_relativo": 11.9,
-      "fatia_pct": 2.51,
-      "fontes_distintas": 1
-    },
-    {
       "termo": "Lyra entrega",
-      "peso_relativo": 11.6,
-      "fatia_pct": 2.46,
+      "peso_relativo": 12.2,
+      "fatia_pct": 2.37,
       "fontes_distintas": 5
     },
     {
       "termo": "Raquel Lyra entrega",
-      "peso_relativo": 11.6,
-      "fatia_pct": 2.46,
+      "peso_relativo": 12.2,
+      "fatia_pct": 2.37,
       "fontes_distintas": 5
     },
     {
       "termo": "Lyra entrega carreta",
-      "peso_relativo": 11.6,
-      "fatia_pct": 2.46,
+      "peso_relativo": 12.2,
+      "fatia_pct": 2.37,
       "fontes_distintas": 5
     },
     {
-      "termo": "João",
-      "peso_relativo": 11.6,
-      "fatia_pct": 2.46,
-      "fontes_distintas": 4
+      "termo": "Bruno",
+      "peso_relativo": 12.2,
+      "fatia_pct": 2.37,
+      "fontes_distintas": 5
     },
     {
-      "termo": "Campos",
-      "peso_relativo": 11.6,
-      "fatia_pct": 2.46,
-      "fontes_distintas": 4
-    },
-    {
-      "termo": "João Campos",
-      "peso_relativo": 11.6,
-      "fatia_pct": 2.46,
-      "fontes_distintas": 4
+      "termo": "Marques",
+      "peso_relativo": 12.2,
+      "fatia_pct": 2.37,
+      "fontes_distintas": 5
     },
     {
       "termo": "Silas",
-      "peso_relativo": 11.6,
-      "fatia_pct": 2.46,
+      "peso_relativo": 12.2,
+      "fatia_pct": 2.37,
       "fontes_distintas": 5
     },
     {
       "termo": "Silas Malafaia",
-      "peso_relativo": 11.6,
-      "fatia_pct": 2.46,
+      "peso_relativo": 12.2,
+      "fatia_pct": 2.37,
+      "fontes_distintas": 5
+    },
+    {
+      "termo": "PL",
+      "peso_relativo": 12.2,
+      "fatia_pct": 2.37,
+      "fontes_distintas": 3
+    },
+    {
+      "termo": "finalidade política",
+      "peso_relativo": 12.2,
+      "fatia_pct": 2.37,
+      "fontes_distintas": 5
+    },
+    {
+      "termo": "Malafaia a Jair",
+      "peso_relativo": 12.2,
+      "fatia_pct": 2.37,
       "fontes_distintas": 5
     }
   ]
