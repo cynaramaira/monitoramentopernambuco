@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2027-01-01T03:46:21Z",
-  "total_analisado": 143,
+  "atualizado_em": "2027-01-01T12:44:14Z",
+  "total_analisado": 168,
   "x_recife": [
     {
       "termo": "Feliz Ano Novo",
@@ -11,155 +11,155 @@
       "ruido": false
     },
     {
-      "termo": "Feliz Ano Novo",
+      "termo": "Feliz 2027",
       "posicao": 2,
-      "variacao": "-1",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=Feliz%20Ano%20Novo",
+      "variacao": "=",
+      "direcao": "igual",
+      "url": "https://x.com/search?q=Feliz%202027",
+      "ruido": false
+    },
+    {
+      "termo": "Happy New Year",
+      "posicao": 3,
+      "variacao": "+1",
+      "direcao": "sobe",
+      "url": "https://x.com/search?q=Happy%20New%20Year",
       "ruido": false
     },
     {
       "termo": "Que 2027",
-      "posicao": 3,
+      "posicao": 4,
+      "variacao": "+1",
+      "direcao": "sobe",
+      "url": "https://x.com/search?q=Que%202027",
+      "ruido": false
+    },
+    {
+      "termo": "Que 2027",
+      "posicao": 5,
       "variacao": "=",
       "direcao": "igual",
       "url": "https://x.com/search?q=Que%202027",
       "ruido": false
     },
     {
-      "termo": "Happy New Year",
-      "posicao": 4,
-      "variacao": "=",
-      "direcao": "igual",
-      "url": "https://x.com/search?q=Happy%20New%20Year",
-      "ruido": false
-    },
-    {
-      "termo": "Simone Mendes",
-      "posicao": 5,
-      "variacao": "=",
-      "direcao": "igual",
-      "url": "https://x.com/search?q=Simone%20Mendes",
-      "ruido": false
-    },
-    {
-      "termo": "#ShowdaViradaNaGlobo",
+      "termo": "Marina",
       "posicao": 6,
-      "variacao": "=",
-      "direcao": "igual",
-      "url": "https://x.com/search?q=%23ShowdaViradaNaGlobo",
+      "variacao": "NOVO",
+      "direcao": "novo",
+      "url": "https://x.com/search?q=Marina",
       "ruido": false
     },
     {
-      "termo": "#NFLnoSportv",
+      "termo": "#SuperHistoricStorm",
       "posicao": 7,
-      "variacao": "=",
-      "direcao": "igual",
-      "url": "https://x.com/search?q=%23NFLnoSportv",
-      "ruido": false
-    },
-    {
-      "termo": "2027 É NOSSO",
-      "posicao": 8,
-      "variacao": "NOVO",
-      "direcao": "novo",
-      "url": "https://x.com/search?q=2027%20%C3%89%20NOSSO",
-      "ruido": false
-    },
-    {
-      "termo": "Happy 2027",
-      "posicao": 9,
-      "variacao": "+4",
-      "direcao": "sobe",
-      "url": "https://x.com/search?q=Happy%202027",
-      "ruido": false
-    },
-    {
-      "termo": "AMO VCS",
-      "posicao": 10,
-      "variacao": "NOVO",
-      "direcao": "novo",
-      "url": "https://x.com/search?q=AMO%20VCS",
-      "ruido": false
-    },
-    {
-      "termo": "garrett graham",
-      "posicao": 11,
-      "variacao": "NOVO",
-      "direcao": "novo",
-      "url": "https://x.com/search?q=garrett%20graham",
+      "variacao": "-4",
+      "direcao": "cai",
+      "url": "https://x.com/search?q=%23SuperHistoricStorm",
       "ruido": false
     },
     {
       "termo": "Copacabana",
-      "posicao": 12,
-      "variacao": "-3",
+      "posicao": 8,
+      "variacao": "-2",
       "direcao": "cai",
       "url": "https://x.com/search?q=Copacabana",
       "ruido": false
     },
     {
-      "termo": "AMO VOCÊS",
+      "termo": "Happy 2027",
+      "posicao": 9,
+      "variacao": "=",
+      "direcao": "igual",
+      "url": "https://x.com/search?q=Happy%202027",
+      "ruido": false
+    },
+    {
+      "termo": "namjoon",
+      "posicao": 10,
+      "variacao": "NOVO",
+      "direcao": "novo",
+      "url": "https://x.com/search?q=namjoon",
+      "ruido": false
+    },
+    {
+      "termo": "#RunBTSNoBrasil",
+      "posicao": 11,
+      "variacao": "NOVO",
+      "direcao": "novo",
+      "url": "https://x.com/search?q=%23RunBTSNoBrasil",
+      "ruido": false
+    },
+    {
+      "termo": "Trump",
+      "posicao": 12,
+      "variacao": "NOVO",
+      "direcao": "novo",
+      "url": "https://x.com/search?q=Trump",
+      "ruido": false
+    },
+    {
+      "termo": "Réveillon",
       "posicao": 13,
       "variacao": "NOVO",
       "direcao": "novo",
-      "url": "https://x.com/search?q=AMO%20VOC%C3%8AS",
+      "url": "https://x.com/search?q=R%C3%A9veillon",
       "ruido": false
     },
     {
-      "termo": "POW POW",
+      "termo": "#ShowDaViradaNaGlobo",
       "posicao": 14,
-      "variacao": "NOVO",
-      "direcao": "novo",
-      "url": "https://x.com/search?q=POW%20POW",
+      "variacao": "+2",
+      "direcao": "sobe",
+      "url": "https://x.com/search?q=%23ShowDaViradaNaGlobo",
       "ruido": false
     },
     {
-      "termo": "VAI CORINTHIANS",
+      "termo": "#nflnosportv",
       "posicao": 15,
       "variacao": "NOVO",
       "direcao": "novo",
-      "url": "https://x.com/search?q=VAI%20CORINTHIANS",
-      "ruido": true
+      "url": "https://x.com/search?q=%23nflnosportv",
+      "ruido": false
     },
     {
-      "termo": "Um 2027",
+      "termo": "pedro sampaio",
       "posicao": 16,
-      "variacao": "NOVO",
-      "direcao": "novo",
-      "url": "https://x.com/search?q=Um%202027",
+      "variacao": "-9",
+      "direcao": "cai",
+      "url": "https://x.com/search?q=pedro%20sampaio",
       "ruido": false
     },
     {
-      "termo": "BEM VINDO 2027",
+      "termo": "Começando 2027",
       "posicao": 17,
-      "variacao": "NOVO",
-      "direcao": "novo",
-      "url": "https://x.com/search?q=BEM%20VINDO%202027",
+      "variacao": "-9",
+      "direcao": "cai",
+      "url": "https://x.com/search?q=Come%C3%A7ando%202027",
       "ruido": false
     },
     {
-      "termo": "PÁ PÁ",
+      "termo": "#LoversAndGangstersEP10",
       "posicao": 18,
       "variacao": "NOVO",
       "direcao": "novo",
-      "url": "https://x.com/search?q=P%C3%81%20P%C3%81",
+      "url": "https://x.com/search?q=%23LoversAndGangstersEP10",
       "ruido": false
     },
     {
-      "termo": "Felizzz",
+      "termo": "Álvaro",
       "posicao": 19,
       "variacao": "NOVO",
       "direcao": "novo",
-      "url": "https://x.com/search?q=Felizzz",
+      "url": "https://x.com/search?q=%C3%81lvaro",
       "ruido": false
     },
     {
-      "termo": "Adeus 2026",
+      "termo": "Obrigada 2026",
       "posicao": 20,
-      "variacao": "-2",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=Adeus%202026",
+      "variacao": "NOVO",
+      "direcao": "novo",
+      "url": "https://x.com/search?q=Obrigada%202026",
       "ruido": false
     }
   ],
@@ -167,62 +167,92 @@
     {
       "termo": "Pernambuco",
       "volume": "Últimas 12h",
-      "manchete": "Secretaria de Educação e Esportes de Pernambuco (SEE): Governo de Pernambuco recebe a sexta parcela dos precatórios do Fundef",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQjdUYVF6R2pfcUtLY3lPTnRTZnBRalNNS1VJOXg2eHEwV0R2aVRXSlVPWkNUeFJHRDhGNzJBdHB5aFFEWW84VHhJazdIUTBvUk1OclNTckpIaGpvRFRIeUNDRENoMU10eXF3R2loYmxoNWtBRHJ1Nkxkc3dPLTA1SnFObGMwMU9uMk9Ub0ZxQ1JxbTYzeERWYVZjdnFkeFJidXRUQjdJUXI?oc=5"
+      "manchete": "G1: Estudante desaparecida em viagem de moto de PE para PB: veja o que se sabe sobre caso",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUjYzS3pXZ0tWc2VIXzNTSzQyeUlPVlc4S3VzQ2Y4NjNHNjMwUWYxR3gwZzZpRmRqcmZtdDF0WFlSX3hYQWF3WmFWQTJTTTY2cS1menRWWF9wMTFEc19YRU0yV3lZbzZhMFpLSG51aEJZSmI4TGplc2NBVWR2NmtobHlvUXJRcWRaVk5lTlV2MUxLU25VVGdMWDZwek1ScTVjY2xoYW9OdzA5aDNQTDE0UWN5ckF1bkpGeG9MVTFTaFdKYnU1d0dweXhYUmZFaU9XY00yWWtWWS1JVHc40gHrAUFVX3lxTE1YZ1NoQ21SM0JYcldJaVBqTEdHU3IwT3FEbUZwVUF5Y082YTJYSzNIMmNROXJaN2NDT0thd3ZVbXdCS254a2VHSWVIQ21KX1dCbFZhWE1vU2IyLXd6UWVYTVFOODdwcWV5TXBaZGk5ZzZXdnVjWE9nV3hoSjd6SVBDb0hLSERnNVppWlVOZnI3bTM0Q24xSElKVFcySjdPWXRHbE5wSHBlTUVjdUlIcnEweGtZX1RkU2luaFBTMU4ySVpBd2xCalBiUGNQNTFyVWRwVHV2U0ZvUG1DNjB5TzUzMlZzaXNWcjdIVVU?oc=5"
     },
     {
       "termo": "Pernambuco",
       "volume": "Últimas 12h",
-      "manchete": "G1: IPVA e Licenciamento 2027: veja prazos, descontos e formas de pagamento em Pernambuco",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZW5EWjAxdm5zRE9fOGpPR3pwbEZET2FTUVZ2QXB0QnRrR2ZnMjNNUWx1WHFYbHJEOEFtTFhnRlZhOEV4VzZxNVk1cUVqTlJCODE5dWw4dkRTTmY4eVdHQ2xIU2tNeUk2TUxwaHlaTVg0NWxwQ0hJRUFUVUM0bjBtRFEtTDdpMnZ5Vk0ySzIyWEdoRkpNcnlNOWloUG1WLUJuQXY3cFFqUlhwN2g0ckp6RXdQc2k2T3VsVThGNUc4dURUU1dIeThLdnpWTEYzVVUzNHFXcnhCLXJKQkHSAeoBQVVfeXFMTzUycjEzVWFUQVFGVVpQeGdhVnBudjJzRUFRbUQwY0VNMG1BdXRUN0lwNHdqa3ltajFfanBNYUR2SUxJY05XbDJfQjdCUkxHWU1wVzBKWW9qQlhkZlRfYmprOUM4Z2tfYjJvXzFDbV9LS3BuSllaSTB3aDBnem5uY2U4cUFsLW1pUHN0dEp1eEttMFViSjBVNG9VSmd5YnJGNEZKZE8tdHV5ZTBHVFFvOTRYdTBXWHBSa29PWWRRTGFMRGFoSWhwUTJGRXlNanBqeDNFUFVuQUxMS0tVMURFOGJEa041enpIQlNn?oc=5"
+      "manchete": "Edenevaldo Alves: Governo de Pernambuco recebe a sexta parcela dos precatórios do Fundef",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTWlrUkR4M1MtM1dWVXdZelZCbGZPNGxWSjNuZGFJQktxTHRONjNaeDhQWDRVdzJJcFFsYXFxMTU2MkVBOWMtUzVnZkl1cmxPMTdTZjliZFVCRzVQbmwyeFp0dFkwdktXM0pwNU96MUZISXNuSHp2SXdvRlczVmxtR3BPb2NPblBEa2lqTjdJWEVER2tFa2xtdEs4UG0tc09Kbjc5VQ?oc=5"
+    },
+    {
+      "termo": "Pernambuco",
+      "volume": "Últimas 12h",
+      "manchete": "Diario de Pernambuco: Pernambuco entra em 2027 com os olhos voltados para as eleições de 2028",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeVlnbFo4akR5NGVHYnhGc1RxVk56XzJaaEUxUDY3Zi1VaGZNQmR5R1Y2UUh6aUxXTVlOTnd3Mml1cmYwMDNGMDFRUE9aT3JKM2FFV21wMmN4YThEbXpHRE95NmZ2QXhrNUltWEQ2Mk8wTEJPOVJmMk9xY29sd1ZwU2xoVENyRG5ydUUxM1NaRmNCbEZTbFpQZ2Y3UXo5TTEyM2VNMVpHOFpDWUxHTnU0VVgweGJ3bWpPODR1VmtEQmhmVkNLalpyTnlweWlvOERjUmJyU0syVlhjUdIB3wFBVV95cUxNQWZJMUJFbXhrd29IRi1tOW9Xd2JfVXh1dnpIQUd3UTRndEJRLWFncThMNFFETlJ2ekZkMk5qWjlNQWhreVdfUGhuaW5hTm9PX0FBWkQxeV9PSTNEeUVEUERNaDd6UU1VRjFjS2poWlNPZ3BGWEg2LTJNSjNpOVBsNXpOZU9aeU1FTC03RndUSEtBMEEySkFEbWx6aUxQQXV0MXJQcDRfbHBjWFl5TC1lcWlFUDdCYnM1ZU80ZkRQcTM5UDRFUWVnV21BMjdLdm5GUG1jdmdHUE9TY0JrV3Zv?oc=5"
+    },
+    {
+      "termo": "Pernambuco",
+      "volume": "Últimas 12h",
+      "manchete": "Folha de Pernambuco: Pernambuco perde ministérios no governo Lula 4, mas encolhe sem perder o fôlego",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVEIwSWRpbmI3cDVSYlljbHVPUExCcTItaHcwdDk2TU5tUzZFOHJDSXJ6aTZ2M1VKd1pyRFNRSllsUzlGeUdkUWY1VjFkQWpaLTdKb0k1Z01IMVNVNl9GbjR1S1VHamhvVEFrbzdsamh0S1JVQU9MUW91MV9TN3BleDFzTlhJNXdyNnM1TmVPU2ZwTjhxbl83emhhNi1sNlJXYmY4aC1ucGt1Y0V4Yzl3clJ5UHFva21aUE84MjhlOTEtZW1HUl81enBVVUpMWUlXMW9TbQ?oc=5"
     },
     {
       "termo": "Recife",
       "volume": "Últimas 12h",
-      "manchete": "Qconcursos Folha Dirigida: Secretaria de Educação do Recife PE abre processo seletivo com 300 vagas",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcEpFNG5NOGZaUmtSajJlbU1vemd5UGpjVkFLM1E2azdvUDBicWFSaXBsV0pYU0VRaGVmdWIyeGJ5VFd6UTFiN1J2MXBYZlRHc3lFaGJ5eUNqYUNDQ0pqMW5JMDNtUHJhcTlQZkIxQW5FVzRCU2RZa254eE5ZNUxCMEZad3BRUk13ZE1yZnp6N0N2dGhVMExtaTBuMjktSFVQdFlsaDhR?oc=5"
-    },
-    {
-      "termo": "Recife",
-      "volume": "Últimas 12h",
-      "manchete": "G1: Aluguel de barracas por R$ 300, foto com Sonic e venda de leques: empreendedores aproveitam Réveillon do Recife para completar renda",
-      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPdl9PcHR4UDdBd2lkRTB4UVV2ZnkySThOT0FqMmtEV3RaeDBIOG1pY2xQUkNNa0dnWTVYT09qRHRCRVF6THNlR3hoQ2p1bHRVRjgtZWtNQWpMVHpidEZzUG0tcEVwcklIRFRCRWMwQWlQY1phWnFJc3hhaHF2bFpuMk5pdl8xSm1KQXdhVk5pZmt2NlhGZDVlR2E1aWtkSGVGZW1ja0hZakVpcG9naEFhdWF4eXRabjJwZ1ZpX0ZmakRUa3VncnQ0Rlo1NnlYMEp0OHE1YWc0WHFWcTRaRzRRb29SbjRYNld1M0tpclNPY3lhRjFnd1pYWUdmMlRYVFpveEVOTWduUWM4a0poNzE5QVdObmZzLThH0gGnAkFVX3lxTE5talVOaHJ6NVFtbUxpV2t2eTY5WUthM0FDSWtQOVpyRDQxNHRvdF84RE45bHkzcFVTWlFHbmw3emlxSU9yM2t2eGpmNDhXXzVQaWFEWm9HdEpoVFJkZElkVXRWSGdPeVFxTDJXNFhzcm0tSFRzbHlsbmhXLTVKTU5HS2hMUE5xMUNqdjQzQUh4Rk1vRTFfbFZEc0tVUnd5S1NlcGwzTndSdmowZmwwUEJXb0JMdU9lenE4N2ZjSnVOWjliMWYzOHVXaXpLMDlmbFNuMVdfbU45REoxemxQR1M4SXRjRnFITEVENmhBWTFqQzlWRE9Lc1daaExtaWxOV0JZU2hnLUxQZ1lSeEJRaE1LWGp6d2dpNmFoM3VvN2xJSlZrUmYwWmM?oc=5"
-    },
-    {
-      "termo": "Recife",
-      "volume": "Últimas 12h",
-      "manchete": "TV Guararapes: Veja como chegar, trânsito e o que levar para a Virada Recife 2027",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYnJGQjAyNlRFaThjcExfSmpSVk5udVhyU3hFalRQQTl6MVhNOUROenlKcVpsLVdxOW5pM2xRWGNuS2VubUdld3ZpemtyR0JTZW5zakVWOUlYeUxyQUd4UnNBeHNEdXZRU1dPdlFKemxrQnpLb2NfUlhHMVNfSi14V3NVSXdmLXdNaWtxQm5XU3d3VkRTX3VnanROMFV3OUJweXRIN3d5OUYxaWsxcWpBbjRNTHNWQjdBZTRzRnZramVpZw?oc=5"
-    },
-    {
-      "termo": "Recife",
-      "volume": "Últimas 12h",
-      "manchete": "CBN Recife: Recife lança edital para selecionar oito novos Patrimônios Vivos da cultura",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWlBsb1g5ZUZVakpvOXMxa2xXRkxHSTlkWXp0RktTaXY3MEZudWl4d3RiM0QxbkRCc2cwbVBRMDlYRG9MekpOc2pTdXhzdUg2Y3RRV3ZUelJ3YmFJX2c3eFFTcFQ2ZDRHSmhRc181YTRHQzRvQ0plM3VBOFRWZXh1RGRHTGRiMUJCZmM4OHVZS3FKWmFSNGxweFp5Y3VGM3dMWUVzVGlRdU5BY1J4OWxXNERPMXIwTlVBSGFMeVkwdDhhekc1VDY4?oc=5"
-    },
-    {
-      "termo": "Região Metropolitana do Recife",
-      "volume": "Últimas 12h",
-      "manchete": "FalaPE: Prefeitura de Caruaru fica em primeiro lugar na Escala Brasil Transparente entre os municípios do Nordeste que não são capitais",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbk4tU1lKVmhpWndwd0VNUVM3THZDdnc4bUdlMHUxakhQZzVuVVFnNEFMcWVZMml1bG9QQ2hGRzlQZmZjZENPcHh0U3pSQlhvTU9HMlA4a1ZOMTdxYmdUOXRrN09jdm9RMnlZUUxnaTdTYXBycUh6YXZIX2xCMFJKSlF3dmhISFROTFRKWXh0Y08xNHEwa1VlTkNWX3BldEFzc2JMcVIxdlAydE56NzhHX0Z0WFB4akI5cEtZaV9EaEJMRkc0a2ZZLTQ2dWRXSkJTSkxSaTlLRzVwdi1XLTZaMw?oc=5"
-    },
-    {
-      "termo": "Região Metropolitana do Recife",
-      "volume": "Últimas 12h",
-      "manchete": "Jornal do Commercio: Polícia Civil afirma traçar novas rotas de busca por estudante desaparecida",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObXY0eVB2REwtUTN4amc0YS1qc250LTZnVFZLaFBXOWhjcTNDOEM0RGFaNzg5bFM1Z2FWV0hIaXlKRnFpTmhIaEpvTlJjbW9FM2dIanktM0xqSWdMRzI5SHJnbjVHaUZ6bkwwUUkzNlMzb3BNbjU0V0NRSnZBc0VodTdDY0FZSjYwT3IzcXJ3RU9saEg4ajhNdjEyeHVWTEJsTVY4TVBQRlM1dTJyVjJqYWR0RmxwOTJRUkJLc1A5c1c?oc=5"
+      "manchete": "Folha de Pernambuco: Virada Recife reúne 1,5 milhão de pessoas em três dias de shows na Praia do Pina",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRzA2VjVkR3pDaGRTS1dpdjYxR0ZpMU9ZWWlmMmJTOVZpNHVSWHlMUVgtRWtNUFdESHZZZ0R5UmdYa3J3OGlyQThRcHZvSk91a2xQSm0zOW5Oa3l2bmFiMF82Qm4zb2pCTWF2bnpYWU1IS01NOUtJQ196N3FCSVJLOFgzWFRNUHZ5UVV6TGlXZHdJWHVDcjF0bW5jNVlXb3BSd3B0UEpvVnJfZWJuQjhjbtIBtAFBVV95cUxPTGFxNGdmU0p3cWQ5aTBKWlVyc0hpOE1OXzBKUUNpZW1zOUNsdmRMLXJsT2VzdUlOUWhpMG1iS3F6V2xsS3ByMnlxcFJpU2Y3cEpDRlVtNkdLM3Y2LVJ1eENfajdOVnd1VFBhSktMUy1CUG9jU0ZXQ2NmU1czV0xyVVplazlYdTNDVXhCRDBrRzJnb1I4WmQ3YUFNR04xdkdYR3JmSzNPVHF2ajJCYlY5cEktNmU?oc=5"
     },
     {
       "termo": "Alepe",
       "volume": "Últimas 12h",
-      "manchete": "Portal Fala News: Novo vazamento em Tapacurá deixa 124 bairros sem água em áreas do Recife, Jaboatão e Camaragibe",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRnhYV2w1eG1nNThBVDIzWnhnMHV4cVBKWk0yTDV4WVU4anNzbGpVUVpGOHRuOWRtRXhwOHgydG5JeVBzVExvajFGNldTYXZtd2NVa1J2MDI0c05ob2gzU05UTkxGSWZPRDhSYW12QS1KUHBNWWUxbUZRa0JRbnRrUjBHVXkyNElzams3UHc0elBrVEN6cDJoU0NBNFFBbTlB?oc=5"
+      "manchete": "Folha de Pernambuco: Segundo mandato de Raquel Lyra pode ser marcado por relação pacificada com Legislativo",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOb2ZMZUhXNy1qZDJ1ZnhIdks4S2oyeEhrZVlRTjBxWTZEcnNJbEQyNjJfMThsYlp6SXRwTi15UkVuLTdqSHdOZ0x1ejJzZzBRQXdqQlJGeGh4bFplT2Q2bnlmeVpmSUI2SWxHMUtnU1hTSDd3NDA3di1IakFBczdUMGcxZ3NBUHVKbUp2THAxSVd4UlBYaWdUMHNLTGZTaDFHZUc5SDJSMmFuQzZZa1hXbXM5NDVSU00?oc=5"
+    },
+    {
+      "termo": "Alepe",
+      "volume": "Últimas 12h",
+      "manchete": "Blog do Mário Flávio: Luciano Duque é o campeão do mata-mata dos deputados estaduais do Blog do MF",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQa0dLN0lMT3ZyTEUzUkx4cFp2SGNtRU1OWjVCeGNSQVI3VGpucmN0cjdaSzdJc21IUHYyMGgxZVlQcUFmX0s3Nk4wd2VBU1hoM2MtMDBldVlHUFF5REVFb0tRNGhXQ1k1QnBTRjZmTzVJWlF3cktwbTlGSUZORzNGMU8wQUlIZmFGVjh0a1ZoRkd6ZkEyYVJQUjl2VFBhdTVTM0pTTVZ6bHl5OWpTaDlz?oc=5"
+    },
+    {
+      "termo": "Alepe",
+      "volume": "Últimas 12h",
+      "manchete": "Blog do Mário Flávio: Em áudio a Zé Queiroz, Lula elogia Wolney e diz que vai continuar cuidando dele",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcHFwNzBKSVFXVk5yQnczeE9uNi15V0JDT3lGOEpNMmx5Qmp5TXpLOEZrb3paMEZBd3NXaW1wNmRGOW9GRFVjb0d2ek1VQ05RYWVtbC1peEZrMnhZRERwVTlmZG96cE93WVdOMnMybUtRb3hxdUUyQTdQdER6WWdEb25fLVlzMlNRTHNBR0NKb3dqeUJxaFNuRWpuZFFxbTZUcl9mdm93Qk15ZGRNeHBGUFZ3?oc=5"
     }
   ],
   "picos": [
     {
+      "termo": "após decisão",
+      "razao_aumento": 71.4,
+      "gatilho": {
+        "rede": "Imprensa",
+        "fonte": "Aliados Brasil",
+        "hora": "2026-12-31T21:14:00Z",
+        "titulo": "Flávio Bolsonaro diz que Moraes “deixou de ser juiz há muito tempo” após decisão contra Jair Bolsonaro",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxORGg3eHB3c3BLb2E2dEVOVXRFM2lHVjEwQ08wdUwwODgxSmRseWJTYmxVbTZuTm5mNHRTeDQxZzlWSzhuVExxUDBIalp2Nm43ZDhGMGg2WS1fbFZFSVlBS3dHWDZ0X2I5UU14c1pkc2pfaEtaVDViWTllbWdvV29mY3JDRFlpVVdTMXUzN3lVX0pjSUNqYTEzLXJrcFpTbnhZaTJQUjN1a2RrNUpkN2Y4Y050clJKb2thZnEwR1ozZkt2UUZLQnV4S01jZU1laGkzUk85RXlYbmxseXBpYl9BeUR3?oc=5",
+        "peso": 1.0
+      }
+    },
+    {
+      "termo": "Michelle a passarem",
+      "razao_aumento": 52.6,
+      "gatilho": {
+        "rede": "Imprensa",
+        "fonte": "SBT News",
+        "hora": "2026-12-31T13:29:52Z",
+        "titulo": "Moraes autoriza irmãos de Michelle a passarem a virada com Bolsonaro",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPc0hnM1BQSHlVWExDRG82RC1pd0ZHSGhTSkxQd1RxUUZ3YjlSLThvVm1LZUc2Z2g3dXNkWEllNndxZ3M0XzR1UGJVU3RBNHNKNHhWNlZ5RXU0VUZZUjBDVmI2US13SkF5TEpoaU9IT3JLN0VXQjBrOVVTN2RVNmg4VExQdFota1ZvbXlGeks1ZFdjdlBYZlZndzNONVBLUkVkWmtuUFNlUFZpY0gzY0NVR2lCWG44ZU1q?oc=5",
+        "peso": 1.0
+      }
+    },
+    {
+      "termo": "passarem Réveillon",
+      "razao_aumento": 52.6,
+      "gatilho": {
+        "rede": "Imprensa",
+        "fonte": "Metrópoles",
+        "hora": "2026-12-31T19:16:00Z",
+        "titulo": "Moraes autoriza irmãos de Michelle a passarem Réveillon com Bolsonaro",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORGR4cDQ4aW1YM0tvM2cwQy1QaDBYdGNHNHNxblZ2X1JSbjVjUko0TEc3Tlh6MlRyZWZXZ3BDRG9SZ3VqVk83Z0VoOUliUHZTT1VoZEhjb210RDNwdExJVEdfUHdza2RjYnA1S2dnZGUtbXdIN0ZES0Q2eGJIMXRJQk9hcHZxVjJ1Z1VXX1ZkRHJfdmlMT2RHai0xaV9JaEJFWGtzaW9mNTRNSVAyT1hxUzdqR0o4Umk3Xzgxa3RKaw?oc=5",
+        "peso": 1.0
+      }
+    },
+    {
       "termo": "Réveillon com Bolsonaro",
-      "razao_aumento": 150.0,
+      "razao_aumento": 45.5,
       "gatilho": {
         "rede": "Imprensa",
         "fonte": "Band",
@@ -233,8 +263,32 @@
       }
     },
     {
+      "termo": "recebe R",
+      "razao_aumento": 40.0,
+      "gatilho": {
+        "rede": "Imprensa",
+        "fonte": "cnf.net.br",
+        "hora": "2026-12-31T14:32:32Z",
+        "titulo": "Governo de Pernambuco recebe R$ 440 milhões da sexta parcela do Fundef",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZDNkQW5acWRJVUtpYWFUNmgtclQzNmQ3eU9tTnlBd2RFTjM3Q1RsbTBybExkejZaVkJkY1QzRk4wME9JVm9ZcEx2SEFfQlZhS2FfRUZTV0FGUmREUmxYRXBPSXpxc1VwZkc1cmdsRVFHa3Axdkt5ZXlCTDBOeDdjemhmdzNnNUg4cjlJb1NvS1VfcWxSUkRJT21iM3lnLWJQZ1E?oc=5",
+        "peso": 1.0
+      }
+    },
+    {
+      "termo": "Pernambuco recebe R",
+      "razao_aumento": 40.0,
+      "gatilho": {
+        "rede": "Imprensa",
+        "fonte": "cnf.net.br",
+        "hora": "2026-12-31T14:32:32Z",
+        "titulo": "Governo de Pernambuco recebe R$ 440 milhões da sexta parcela do Fundef",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZDNkQW5acWRJVUtpYWFUNmgtclQzNmQ3eU9tTnlBd2RFTjM3Q1RsbTBybExkejZaVkJkY1QzRk4wME9JVm9ZcEx2SEFfQlZhS2FfRUZTV0FGUmREUmxYRXBPSXpxc1VwZkc1cmdsRVFHa3Axdkt5ZXlCTDBOeDdjemhmdzNnNUg4cjlJb1NvS1VfcWxSUkRJT21iM3lnLWJQZ1E?oc=5",
+        "peso": 1.0
+      }
+    },
+    {
       "termo": "autoriza irmãos",
-      "razao_aumento": 136.4,
+      "razao_aumento": 35.8,
       "gatilho": {
         "rede": "Imprensa",
         "fonte": "SBT News",
@@ -246,346 +300,286 @@
     },
     {
       "termo": "Moraes autoriza irmãos",
-      "razao_aumento": 136.4,
+      "razao_aumento": 35.8,
       "gatilho": {
         "rede": "Imprensa",
         "fonte": "SBT News",
         "hora": "2026-12-31T13:29:52Z",
         "titulo": "Moraes autoriza irmãos de Michelle a passarem a virada com Bolsonaro",
         "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPc0hnM1BQSHlVWExDRG82RC1pd0ZHSGhTSkxQd1RxUUZ3YjlSLThvVm1LZUc2Z2g3dXNkWEllNndxZ3M0XzR1UGJVU3RBNHNKNHhWNlZ5RXU0VUZZUjBDVmI2US13SkF5TEpoaU9IT3JLN0VXQjBrOVVTN2RVNmg4VExQdFota1ZvbXlGeks1ZFdjdlBYZlZndzNONVBLUkVkWmtuUFNlUFZpY0gzY0NVR2lCWG44ZU1q?oc=5",
-        "peso": 1.0
-      }
-    },
-    {
-      "termo": "Michelle",
-      "razao_aumento": 59.3,
-      "gatilho": {
-        "rede": "Imprensa",
-        "fonte": "SBT News",
-        "hora": "2026-12-31T13:29:52Z",
-        "titulo": "Moraes autoriza irmãos de Michelle a passarem a virada com Bolsonaro",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPc0hnM1BQSHlVWExDRG82RC1pd0ZHSGhTSkxQd1RxUUZ3YjlSLThvVm1LZUc2Z2g3dXNkWEllNndxZ3M0XzR1UGJVU3RBNHNKNHhWNlZ5RXU0VUZZUjBDVmI2US13SkF5TEpoaU9IT3JLN0VXQjBrOVVTN2RVNmg4VExQdFota1ZvbXlGeks1ZFdjdlBYZlZndzNONVBLUkVkWmtuUFNlUFZpY0gzY0NVR2lCWG44ZU1q?oc=5",
-        "peso": 1.0
-      }
-    },
-    {
-      "termo": "Moraes autoriza",
-      "razao_aumento": 59.0,
-      "gatilho": {
-        "rede": "Imprensa",
-        "fonte": "SBT News",
-        "hora": "2026-12-31T13:29:52Z",
-        "titulo": "Moraes autoriza irmãos de Michelle a passarem a virada com Bolsonaro",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPc0hnM1BQSHlVWExDRG82RC1pd0ZHSGhTSkxQd1RxUUZ3YjlSLThvVm1LZUc2Z2g3dXNkWEllNndxZ3M0XzR1UGJVU3RBNHNKNHhWNlZ5RXU0VUZZUjBDVmI2US13SkF5TEpoaU9IT3JLN0VXQjBrOVVTN2RVNmg4VExQdFota1ZvbXlGeks1ZFdjdlBYZlZndzNONVBLUkVkWmtuUFNlUFZpY0gzY0NVR2lCWG44ZU1q?oc=5",
-        "peso": 1.0
-      }
-    },
-    {
-      "termo": "irmãos de Michelle",
-      "razao_aumento": 55.5,
-      "gatilho": {
-        "rede": "Imprensa",
-        "fonte": "SBT News",
-        "hora": "2026-12-31T13:29:52Z",
-        "titulo": "Moraes autoriza irmãos de Michelle a passarem a virada com Bolsonaro",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPc0hnM1BQSHlVWExDRG82RC1pd0ZHSGhTSkxQd1RxUUZ3YjlSLThvVm1LZUc2Z2g3dXNkWEllNndxZ3M0XzR1UGJVU3RBNHNKNHhWNlZ5RXU0VUZZUjBDVmI2US13SkF5TEpoaU9IT3JLN0VXQjBrOVVTN2RVNmg4VExQdFota1ZvbXlGeks1ZFdjdlBYZlZndzNONVBLUkVkWmtuUFNlUFZpY0gzY0NVR2lCWG44ZU1q?oc=5",
-        "peso": 1.0
-      }
-    },
-    {
-      "termo": "Bolsonaro após",
-      "razao_aumento": 55.5,
-      "gatilho": {
-        "rede": "Imprensa",
-        "fonte": "Plox",
-        "hora": "2026-12-31T13:28:00Z",
-        "titulo": "Vídeo de Lula rebatendo Flávio Bolsonaro após ser chamado de ‘nove dedos’ volta a viralizar",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNM0txN3NRQjBKSEktVlF3SzZ3d0VwZEdZY1RyZlh4aGdWT185QXFUdDNFRDdSYW0zU2NzRjBxTEttVzlyVm9lZzVtUFU1RlhmVHFLWWRmanc2aWpoN0VhdWtEZmtvSi16a09EUXhDRHZtSFo4OGFxZGxVMERfSkN2NGlyQ2FGSjRLcC1CUmJFTjRfOW5CNzBlU3B0S0s?oc=5",
-        "peso": 1.0
-      }
-    },
-    {
-      "termo": "sexta parcela",
-      "razao_aumento": 48.1,
-      "gatilho": {
-        "rede": "Imprensa",
-        "fonte": "Blog Cenário",
-        "hora": "2026-12-31T14:00:17Z",
-        "titulo": "Pernambuco recebe cerca de R$ 440 milhões da sexta parcela dos precatórios do Fundef",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMUYzUHlBT0l3M2lpT2N4TFV3QV81aVRrcDJtOHFmUkJNbHFDQ3FjenRhYmZDVzRSUU11UFdiNE43cjRacHN1VFZsUmVqVkhycGplQTNQcDgyeFlzLUR1RmdRdE1YSDZkRy05MVVTcnNxd1gyOHM4bS1IVjVvS0VMZTAwSGU0MmJteF94REpvUUtjdEt1THh3TGwwdy1ISUtVTVFYMWlNdDBfbFV3eVM3YmlERG4zSGkxT210YUlB?oc=5",
         "peso": 1.0
       }
     }
   ],
   "nuvem": [
     {
-      "termo": "Bolsonaro",
-      "peso_relativo": 100.0,
-      "fatia_pct": 23.22,
-      "fontes_distintas": 36
-    },
-    {
-      "termo": "João",
-      "peso_relativo": 60.5,
-      "fatia_pct": 14.04,
-      "fontes_distintas": 21
-    },
-    {
       "termo": "Lula",
-      "peso_relativo": 60.5,
-      "fatia_pct": 14.04,
-      "fontes_distintas": 25
+      "peso_relativo": 100.0,
+      "fatia_pct": 19.52,
+      "fontes_distintas": 33
     },
     {
-      "termo": "Campos",
-      "peso_relativo": 58.1,
-      "fatia_pct": 13.5,
-      "fontes_distintas": 20
-    },
-    {
-      "termo": "João Campos",
-      "peso_relativo": 58.1,
-      "fatia_pct": 13.5,
-      "fontes_distintas": 20
+      "termo": "Bolsonaro",
+      "peso_relativo": 95.1,
+      "fatia_pct": 18.57,
+      "fontes_distintas": 34
     },
     {
       "termo": "Moraes",
-      "peso_relativo": 53.5,
-      "fatia_pct": 12.42,
+      "peso_relativo": 53.7,
+      "fatia_pct": 10.48,
       "fontes_distintas": 20
     },
     {
       "termo": "Flávio",
-      "peso_relativo": 53.5,
-      "fatia_pct": 12.42,
-      "fontes_distintas": 23
+      "peso_relativo": 46.3,
+      "fatia_pct": 9.05,
+      "fontes_distintas": 19
     },
     {
-      "termo": "Flávio Bolsonaro",
-      "peso_relativo": 46.5,
-      "fatia_pct": 10.8,
-      "fontes_distintas": 20
+      "termo": "João",
+      "peso_relativo": 43.9,
+      "fatia_pct": 8.57,
+      "fontes_distintas": 17
+    },
+    {
+      "termo": "João Campos",
+      "peso_relativo": 43.9,
+      "fatia_pct": 8.57,
+      "fontes_distintas": 17
+    },
+    {
+      "termo": "Campos",
+      "peso_relativo": 41.5,
+      "fatia_pct": 8.1,
+      "fontes_distintas": 16
     },
     {
       "termo": "Raquel",
-      "peso_relativo": 44.2,
-      "fatia_pct": 10.26,
+      "peso_relativo": 36.6,
+      "fatia_pct": 7.14,
       "fontes_distintas": 12
     },
     {
+      "termo": "Flávio Bolsonaro",
+      "peso_relativo": 36.6,
+      "fatia_pct": 7.14,
+      "fontes_distintas": 15
+    },
+    {
       "termo": "Lyra",
-      "peso_relativo": 37.2,
-      "fatia_pct": 8.64,
+      "peso_relativo": 29.3,
+      "fatia_pct": 5.71,
       "fontes_distintas": 11
     },
     {
       "termo": "Raquel Lyra",
-      "peso_relativo": 37.2,
-      "fatia_pct": 8.64,
+      "peso_relativo": 29.3,
+      "fatia_pct": 5.71,
       "fontes_distintas": 11
     },
     {
-      "termo": "Ciência",
-      "peso_relativo": 37.2,
-      "fatia_pct": 8.64,
-      "fontes_distintas": 15
-    },
-    {
-      "termo": "Tecnologia",
-      "peso_relativo": 30.2,
-      "fatia_pct": 7.02,
-      "fontes_distintas": 12
-    },
-    {
       "termo": "Michelle",
-      "peso_relativo": 27.9,
-      "fatia_pct": 6.48,
+      "peso_relativo": 29.3,
+      "fatia_pct": 5.71,
       "fontes_distintas": 12
     },
     {
       "termo": "irmãos de Michelle",
-      "peso_relativo": 25.6,
-      "fatia_pct": 5.94,
-      "fontes_distintas": 11
+      "peso_relativo": 29.3,
+      "fatia_pct": 5.71,
+      "fontes_distintas": 12
     },
     {
-      "termo": "Ciência e Tecnologia",
-      "peso_relativo": 23.3,
-      "fatia_pct": 5.4,
-      "fontes_distintas": 9
-    },
-    {
-      "termo": "Moraes autoriza",
-      "peso_relativo": 23.3,
-      "fatia_pct": 5.4,
-      "fontes_distintas": 10
-    },
-    {
-      "termo": "Réveillon",
-      "peso_relativo": 20.9,
-      "fatia_pct": 4.86,
-      "fontes_distintas": 9
-    },
-    {
-      "termo": "Virada",
-      "peso_relativo": 19.8,
-      "fatia_pct": 4.59,
-      "fontes_distintas": 5
+      "termo": "Marina",
+      "peso_relativo": 28.0,
+      "fatia_pct": 5.48,
+      "fontes_distintas": 6
     },
     {
       "termo": "Ministério",
-      "peso_relativo": 18.6,
-      "fatia_pct": 4.32,
+      "peso_relativo": 26.8,
+      "fatia_pct": 5.24,
+      "fontes_distintas": 10
+    },
+    {
+      "termo": "Ciência",
+      "peso_relativo": 26.8,
+      "fatia_pct": 5.24,
+      "fontes_distintas": 11
+    },
+    {
+      "termo": "Moraes autoriza",
+      "peso_relativo": 26.8,
+      "fatia_pct": 5.24,
+      "fontes_distintas": 11
+    },
+    {
+      "termo": "Réveillon",
+      "peso_relativo": 25.4,
+      "fatia_pct": 4.95,
+      "fontes_distintas": 9
+    },
+    {
+      "termo": "Fundef",
+      "peso_relativo": 22.0,
+      "fatia_pct": 4.29,
+      "fontes_distintas": 9
+    },
+    {
+      "termo": "Pernambuco recebe",
+      "peso_relativo": 22.0,
+      "fatia_pct": 4.29,
+      "fontes_distintas": 9
+    },
+    {
+      "termo": "Tecnologia",
+      "peso_relativo": 22.0,
+      "fatia_pct": 4.29,
+      "fontes_distintas": 9
+    },
+    {
+      "termo": "Ciência e Tecnologia",
+      "peso_relativo": 19.5,
+      "fatia_pct": 3.81,
+      "fontes_distintas": 8
+    },
+    {
+      "termo": "Virada",
+      "peso_relativo": 17.3,
+      "fatia_pct": 3.38,
+      "fontes_distintas": 5
+    },
+    {
+      "termo": "sexta parcela",
+      "peso_relativo": 17.1,
+      "fatia_pct": 3.33,
       "fontes_distintas": 7
     },
     {
       "termo": "Ministério da Ciência",
-      "peso_relativo": 18.6,
-      "fatia_pct": 4.32,
+      "peso_relativo": 17.1,
+      "fatia_pct": 3.33,
       "fontes_distintas": 7
-    },
-    {
-      "termo": "Fundef",
-      "peso_relativo": 16.3,
-      "fatia_pct": 3.78,
-      "fontes_distintas": 7
-    },
-    {
-      "termo": "Pernambuco recebe",
-      "peso_relativo": 16.3,
-      "fatia_pct": 3.78,
-      "fontes_distintas": 7
-    },
-    {
-      "termo": "sexta parcela",
-      "peso_relativo": 14.0,
-      "fatia_pct": 3.24,
-      "fontes_distintas": 6
     },
     {
       "termo": "parcela dos precatórios",
-      "peso_relativo": 14.0,
-      "fatia_pct": 3.24,
+      "peso_relativo": 14.6,
+      "fatia_pct": 2.86,
       "fontes_distintas": 6
     },
     {
       "termo": "precatórios do Fundef",
-      "peso_relativo": 14.0,
-      "fatia_pct": 3.24,
+      "peso_relativo": 14.6,
+      "fatia_pct": 2.86,
       "fontes_distintas": 6
     },
     {
+      "termo": "Brasil",
+      "peso_relativo": 14.6,
+      "fatia_pct": 2.86,
+      "fontes_distintas": 4
+    },
+    {
       "termo": "Réveillon com Bolsonaro",
-      "peso_relativo": 14.0,
-      "fatia_pct": 3.24,
+      "peso_relativo": 14.6,
+      "fatia_pct": 2.86,
       "fontes_distintas": 6
     },
     {
       "termo": "Feliz",
-      "peso_relativo": 14.0,
-      "fatia_pct": 3.24,
+      "peso_relativo": 14.6,
+      "fatia_pct": 2.86,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "Feliz 2027",
+      "peso_relativo": 13.9,
+      "fatia_pct": 2.71,
       "fontes_distintas": 1
     },
     {
       "termo": "Happy",
-      "peso_relativo": 11.9,
-      "fatia_pct": 2.75,
+      "peso_relativo": 13.2,
+      "fatia_pct": 2.57,
       "fontes_distintas": 1
     },
     {
       "termo": "Year",
-      "peso_relativo": 11.9,
-      "fatia_pct": 2.75,
+      "peso_relativo": 13.2,
+      "fatia_pct": 2.57,
       "fontes_distintas": 1
     },
     {
       "termo": "Happy New",
-      "peso_relativo": 11.9,
-      "fatia_pct": 2.75,
+      "peso_relativo": 13.2,
+      "fatia_pct": 2.57,
       "fontes_distintas": 1
     },
     {
       "termo": "New Year",
-      "peso_relativo": 11.9,
-      "fatia_pct": 2.75,
+      "peso_relativo": 13.2,
+      "fatia_pct": 2.57,
       "fontes_distintas": 1
     },
     {
       "termo": "Happy New Year",
-      "peso_relativo": 11.9,
-      "fatia_pct": 2.75,
+      "peso_relativo": 13.2,
+      "fatia_pct": 2.57,
       "fontes_distintas": 1
     },
     {
-      "termo": "ministro da Ciência",
-      "peso_relativo": 11.6,
-      "fatia_pct": 2.7,
-      "fontes_distintas": 5
-    },
-    {
-      "termo": "Eduardo",
-      "peso_relativo": 11.6,
-      "fatia_pct": 2.7,
+      "termo": "Silva",
+      "peso_relativo": 12.2,
+      "fatia_pct": 2.38,
       "fontes_distintas": 3
     },
     {
-      "termo": "Recife 2027",
-      "peso_relativo": 11.6,
-      "fatia_pct": 2.7,
+      "termo": "Marina Silva",
+      "peso_relativo": 12.2,
+      "fatia_pct": 2.38,
+      "fontes_distintas": 3
+    },
+    {
+      "termo": "ministérios a partidos",
+      "peso_relativo": 12.2,
+      "fatia_pct": 2.38,
       "fontes_distintas": 5
     },
     {
-      "termo": "Simone",
-      "peso_relativo": 11.2,
-      "fatia_pct": 2.59,
+      "termo": "Virada Recife",
+      "peso_relativo": 12.2,
+      "fatia_pct": 2.38,
+      "fontes_distintas": 4
+    },
+    {
+      "termo": "Super",
+      "peso_relativo": 10.2,
+      "fatia_pct": 2.0,
       "fontes_distintas": 1
     },
     {
-      "termo": "Mendes",
-      "peso_relativo": 11.2,
-      "fatia_pct": 2.59,
+      "termo": "Historic",
+      "peso_relativo": 10.2,
+      "fatia_pct": 2.0,
       "fontes_distintas": 1
     },
     {
-      "termo": "Simone Mendes",
-      "peso_relativo": 11.2,
-      "fatia_pct": 2.59,
+      "termo": "Storm",
+      "peso_relativo": 10.2,
+      "fatia_pct": 2.0,
       "fontes_distintas": 1
     },
     {
-      "termo": "Showda",
-      "peso_relativo": 10.5,
-      "fatia_pct": 2.43,
+      "termo": "Super Historic",
+      "peso_relativo": 10.2,
+      "fatia_pct": 2.0,
       "fontes_distintas": 1
     },
     {
-      "termo": "Globo",
-      "peso_relativo": 10.5,
-      "fatia_pct": 2.43,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "Showda Virada",
-      "peso_relativo": 10.5,
-      "fatia_pct": 2.43,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "Virada Na Globo",
-      "peso_relativo": 10.5,
-      "fatia_pct": 2.43,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "NFLno",
-      "peso_relativo": 9.8,
-      "fatia_pct": 2.27,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "Sportv",
-      "peso_relativo": 9.8,
-      "fatia_pct": 2.27,
+      "termo": "Historic Storm",
+      "peso_relativo": 10.2,
+      "fatia_pct": 2.0,
       "fontes_distintas": 1
     }
   ]
