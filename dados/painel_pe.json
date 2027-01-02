@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2027-01-01T20:50:46Z",
-  "total_analisado": 124,
+  "atualizado_em": "2027-01-02T01:57:46Z",
+  "total_analisado": 121,
   "x_recife": [
     {
       "termo": "Nordeste",
@@ -11,170 +11,170 @@
       "ruido": false
     },
     {
-      "termo": "Arthur Sales",
+      "termo": "Israel",
       "posicao": 2,
-      "variacao": "=",
-      "direcao": "igual",
-      "url": "https://x.com/search?q=Arthur%20Sales",
+      "variacao": "NOVO",
+      "direcao": "novo",
+      "url": "https://x.com/search?q=Israel",
       "ruido": false
     },
     {
-      "termo": "Mamelodi Sundowns",
+      "termo": "Teerã",
       "posicao": 3,
-      "variacao": "=",
-      "direcao": "igual",
-      "url": "https://x.com/search?q=Mamelodi%20Sundowns",
+      "variacao": "-1",
+      "direcao": "cai",
+      "url": "https://x.com/search?q=Teer%C3%A3",
+      "ruido": false
+    },
+    {
+      "termo": "Iran",
+      "posicao": 4,
+      "variacao": "+3",
+      "direcao": "sobe",
+      "url": "https://x.com/search?q=Iran",
+      "ruido": false
+    },
+    {
+      "termo": "Mojtaba Khamenei",
+      "posicao": 5,
+      "variacao": "+1",
+      "direcao": "sobe",
+      "url": "https://x.com/search?q=Mojtaba%20Khamenei",
+      "ruido": false
+    },
+    {
+      "termo": "Mashhad",
+      "posicao": 6,
+      "variacao": "-1",
+      "direcao": "cai",
+      "url": "https://x.com/search?q=Mashhad",
+      "ruido": false
+    },
+    {
+      "termo": "O Irã",
+      "posicao": 7,
+      "variacao": "+6",
+      "direcao": "sobe",
+      "url": "https://x.com/search?q=O%20Ir%C3%A3",
+      "ruido": false
+    },
+    {
+      "termo": "#EducaçãoSemCortes",
+      "posicao": 8,
+      "variacao": "-4",
+      "direcao": "cai",
+      "url": "https://x.com/search?q=%23Educa%C3%A7%C3%A3oSemCortes",
+      "ruido": false
+    },
+    {
+      "termo": "Tel Aviv",
+      "posicao": 9,
+      "variacao": "NOVO",
+      "direcao": "novo",
+      "url": "https://x.com/search?q=Tel%20Aviv",
+      "ruido": false
+    },
+    {
+      "termo": "Lyris",
+      "posicao": 10,
+      "variacao": "NOVO",
+      "direcao": "novo",
+      "url": "https://x.com/search?q=Lyris",
+      "ruido": false
+    },
+    {
+      "termo": "Luiz Gustavo",
+      "posicao": 11,
+      "variacao": "-3",
+      "direcao": "cai",
+      "url": "https://x.com/search?q=Luiz%20Gustavo",
+      "ruido": false
+    },
+    {
+      "termo": "Ulisses",
+      "posicao": 12,
+      "variacao": "NOVO",
+      "direcao": "novo",
+      "url": "https://x.com/search?q=Ulisses",
+      "ruido": false
+    },
+    {
+      "termo": "Igor Gomes",
+      "posicao": 13,
+      "variacao": "-1",
+      "direcao": "cai",
+      "url": "https://x.com/search?q=Igor%20Gomes",
+      "ruido": false
+    },
+    {
+      "termo": "IRGC",
+      "posicao": 14,
+      "variacao": "NOVO",
+      "direcao": "novo",
+      "url": "https://x.com/search?q=IRGC",
+      "ruido": false
+    },
+    {
+      "termo": "Bagdá",
+      "posicao": 15,
+      "variacao": "-1",
+      "direcao": "cai",
+      "url": "https://x.com/search?q=Bagd%C3%A1",
+      "ruido": false
+    },
+    {
+      "termo": "Oriente Médio",
+      "posicao": 16,
+      "variacao": "NOVO",
+      "direcao": "novo",
+      "url": "https://x.com/search?q=Oriente%20M%C3%A9dio",
+      "ruido": false
+    },
+    {
+      "termo": "Axios",
+      "posicao": 17,
+      "variacao": "-7",
+      "direcao": "cai",
+      "url": "https://x.com/search?q=Axios",
+      "ruido": false
+    },
+    {
+      "termo": "Gadi Eisenkot",
+      "posicao": 18,
+      "variacao": "NOVO",
+      "direcao": "novo",
+      "url": "https://x.com/search?q=Gadi%20Eisenkot",
+      "ruido": false
+    },
+    {
+      "termo": "Aroldo",
+      "posicao": 19,
+      "variacao": "-8",
+      "direcao": "cai",
+      "url": "https://x.com/search?q=Aroldo",
       "ruido": false
     },
     {
       "termo": "Dia 1",
-      "posicao": 4,
-      "variacao": "=",
-      "direcao": "igual",
-      "url": "https://x.com/search?q=Dia%201",
-      "ruido": false
-    },
-    {
-      "termo": "Caio Paulista",
-      "posicao": 5,
-      "variacao": "=",
-      "direcao": "igual",
-      "url": "https://x.com/search?q=Caio%20Paulista",
-      "ruido": false
-    },
-    {
-      "termo": "Mega da Virada",
-      "posicao": 6,
-      "variacao": "=",
-      "direcao": "igual",
-      "url": "https://x.com/search?q=Mega%20da%20Virada",
-      "ruido": false
-    },
-    {
-      "termo": "Veiga",
-      "posicao": 7,
-      "variacao": "=",
-      "direcao": "igual",
-      "url": "https://x.com/search?q=Veiga",
-      "ruido": false
-    },
-    {
-      "termo": "Iowa",
-      "posicao": 8,
-      "variacao": "+9",
-      "direcao": "sobe",
-      "url": "https://x.com/search?q=Iowa",
-      "ruido": false
-    },
-    {
-      "termo": "Apolo",
-      "posicao": 9,
-      "variacao": "+3",
-      "direcao": "sobe",
-      "url": "https://x.com/search?q=Apolo",
-      "ruido": false
-    },
-    {
-      "termo": "emilly vick",
-      "posicao": 10,
-      "variacao": "NOVO",
-      "direcao": "novo",
-      "url": "https://x.com/search?q=emilly%20vick",
-      "ruido": false
-    },
-    {
-      "termo": "mc carol",
-      "posicao": 11,
-      "variacao": "-2",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=mc%20carol",
-      "ruido": false
-    },
-    {
-      "termo": "Rafael Guanaes",
-      "posicao": 12,
-      "variacao": "-2",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=Rafael%20Guanaes",
-      "ruido": false
-    },
-    {
-      "termo": "Notre Dame",
-      "posicao": 13,
-      "variacao": "NOVO",
-      "direcao": "novo",
-      "url": "https://x.com/search?q=Notre%20Dame",
-      "ruido": false
-    },
-    {
-      "termo": "1 de Janeiro",
-      "posicao": 14,
-      "variacao": "-3",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=1%20de%20Janeiro",
-      "ruido": false
-    },
-    {
-      "termo": "África do Sul",
-      "posicao": 15,
-      "variacao": "-7",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=%C3%81frica%20do%20Sul",
-      "ruido": false
-    },
-    {
-      "termo": "Artur Jorge",
-      "posicao": 16,
-      "variacao": "-2",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=Artur%20Jorge",
-      "ruido": false
-    },
-    {
-      "termo": "Acertei 3",
-      "posicao": 17,
-      "variacao": "-4",
-      "direcao": "cai",
-      "url": "https://x.com/search?q=Acertei%203",
-      "ruido": false
-    },
-    {
-      "termo": "#booktwt",
-      "posicao": 18,
-      "variacao": "+1",
-      "direcao": "sobe",
-      "url": "https://x.com/search?q=%23booktwt",
-      "ruido": false
-    },
-    {
-      "termo": "Olá 2027",
-      "posicao": 19,
-      "variacao": "+3",
-      "direcao": "sobe",
-      "url": "https://x.com/search?q=Ol%C3%A1%202027",
-      "ruido": false
-    },
-    {
-      "termo": "Começando 2027",
       "posicao": 20,
-      "variacao": "+4",
-      "direcao": "sobe",
-      "url": "https://x.com/search?q=Come%C3%A7ando%202027",
+      "variacao": "-1",
+      "direcao": "cai",
+      "url": "https://x.com/search?q=Dia%201",
       "ruido": false
     }
   ],
   "google_trends": [
     {
-      "termo": "previsão do tempo campinas",
+      "termo": "thays ferreira",
       "volume": "▲ 200+",
-      "manchete": "Previsão do tempo hoje para Nova Olinda (CE): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
-      "url": "https://g1.globo.com/ce/ceara/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-nova-olinda-ce-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml"
+      "manchete": "Estudante desaparecida em viagem de moto de PE para PB: veja o que se sabe sobre o caso",
+      "url": "https://g1.globo.com/pe/pernambuco/noticia/2027/01/01/estudante-desaparecida-em-viagem-de-moto-de-pe-para-pb-veja-o-que-se-sabe-sobre-caso.ghtml"
     },
     {
       "termo": "Pernambuco",
       "volume": "Últimas 12h",
-      "manchete": "G1: Mega da Virada: 19 apostas feitas em PE ganham prêmios de até R$ 81,4 mil na quina",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWGJDcnA4bUpqZldUQzBjUnVlT0VfT09XMXNWYVluZEx0bC1kLTRKaThsX0FrYVlHVG5MQ0RZWTR4NUp1dW1tcHNIbVpnbVRpV014N0lPWGFfS1RGRE00TDY1SFZyd3pNVTVpUWJEN3ZKbk5HWF8tZWk0aFlDOWV2aG5NeHdPcF9pV0pCVDZfdXJkSHFieW1tODV2S2N5SjNJMTRISkhNcVdwbDNKX1J5YmhUQ0JIZXpNMkJDU2FJaWVrR3NxblJJSjBvMkM0VzhLd2pKatIB4wFBVV95cUxOSHgxZ0tTNkhGd3JoeWFZSktZLUJSSEFLZXRFbDAwdzBXa090MjdTNWlOQ3NrX2RGOG4wLUdKZnM4Mmhndkx1a2lod09WbzNLUWxLdTlzVDlQRU9CTHFtQWxhbmhkQW9HSE1pR0FETkpzN3ZpU3BkZmJTdTA0WDcxY2FoOXFnaWNSR3VjbzF4U2kwVDVycjNXQkNEYjUtcE1YRlRRRmZoYnFNRUxDTzlzU2hoTUxSVnRNS203azUzMFBvWVR1amhhUDVJcDVqWHdEQ2RrOXJ0M0g4dU1NaFJoQUEtVQ?oc=5"
+      "manchete": "G1: Novos pertences de estudante desaparecida em viagem de moto são encontrados em canavial",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOR3BDYXNFdHBpUFFjRzJhU1hhdEo2YmJLdEt2OUkzTjkwVl9mdDBfd3pEWVdMeHhVQ3A1V1ZWdkJtSDBJSHFBYXk1bnVSbkR3UjRTdTgzSXc0QXM3U3FEb2g2b0U0VG1SOVNOR0JQcDNTWXpSaDFvaWNrZG1nWDNTV3E3TW9KRkN0RHh2ZXVmVmpWc0h1UHB6aDVlRWxIaXdveHFVS1hiQVdmWklBSlNKSm1XT0lBM3hZbE90cTYxUVg3ZTlxcjlBMGstUVk4RTBrbHMyYWpPanE0V2J3N29RZ9IB7wFBVV95cUxPbGNaT0lKREZSaEhLM0Z2cm1nNndoOHdkeENlUUVkRWN5N2xOZjdUY2NjV1NYbEMtdEJzQ2NDbU9pQ0xoM0llVG0zbGo3WU5zQl8zV3ZNcHk1QmpVUTU2ZjM1SmY2dHFzRmoydmlPZldOeFc1al9KMXhoRkt2Uk1KTDlrcGdXdWQ2dmJjbExWQXRDLWdkdC1lUjVFaTdWUF93bDFKbkxlOHVjV0UyRW9NS25Eei0wSS0zVXY3SmtpcjQwdXFJLXUxaHo1aEVYYUo5ZVdWbmFmNlRkMmpobzd6b095dUU3c3R6WnpnWWR4SQ?oc=5"
     },
     {
       "termo": "Pernambuco",
@@ -197,8 +197,8 @@
     {
       "termo": "Pernambuco",
       "volume": "Últimas 12h",
-      "manchete": "Jamildo: Pernambuco cria 2,4 mil empregos em novembro; Recife responde por metade",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYnRCQjkteFo2YkRWLXhjLVV4aVR6bUlRdlRDNXRXelhKeUZwU3NrOGRJVUVrQ2loZjYwUm9GQmxVV1RSRXZGVEhsYm52MVRfSW11c2t1M0dJOHp3XzRmYTRnUVg5ZmpUSUp5RXBSLXkwWEVHOUxyaER5NnpjN0RnS2VuWmdSbWZHQzUzQkdOZXNlLWpYVjFycjlWVTlTRkxLTC1QUUN2WdIBrAFBVV95cUxOVjJFT284TUJLNFQ0TWdxS01US2poZVUwYmRNc3B3QXZwc05xRG5vbHVjY3FralVFWllfejhWa1BSVmFwZE1QOUhtVkZVRDAzQ0lxLXNhcnhBTmtES3BWSWZ2YVR2NzRuclYxdnl0ajlqMVNqY0xyeUxkbkt2eUJGby1SRHhNWHNIWmZKck5zTU14YXlEMXNIalIzUDNVOXJBLWRnMUhwbmcwWk1f?oc=5"
+      "manchete": "OAB-PE: Nota de pesar - Lucas Wesley - OAB-PE",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA4aDEzZHM3UTRoTGEwSTVoYmM5ZHNvckZlUXV4Q3c3b1lTeFpPTzU1MjFneFB3UXotVTM4Ym9PeDJ6U1ZSWkc3UEx5dzhScnYtV1NIV2k0VHU5R3BsWVhCREZ1ekRPakdhRlhJU0ZZdw?oc=5"
     },
     {
       "termo": "Recife",
@@ -209,14 +209,14 @@
     {
       "termo": "Recife",
       "volume": "Últimas 12h",
-      "manchete": "RioMar Recife: Teatro RioMar tem programação diversa para temporada de férias de janeiro",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSDBsMXVyUHFXNnAtRWpmSW5qTnh0Qk5OcHM0QkQ2R1p4eGZvODlMUEJMMnJXRENFWm91LThza3dZZC1RVlJoM2NrZ0xyMnNhWmZVZ0k0OGFyNDRqLTloYkNSUmNVYWZLTGstdEowNThpSHNqblVKWFZJWmFldUo0dmlCaGx3NnZ2eGVjVjlNZVVOeW5rT2FUbjFNaERna25iQnI1WTNoR3NwN3MxU29Ueg?oc=5"
+      "manchete": "Folha de Pernambuco: Criança é atingida por disparo de arma de fogo durante festa de Réveillon em condomínio no Recife",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZUZ6b2dHUnB2YWZ2aU91YXlpRzl0S29DS1cwaDM3LVdJam5mYWM0Wmc4X1VnVGNJVWtXRDRRRldmcVFSR2VyRWk1ZzBhR2tBNVNDSTZNYzd3dUVOQjdqZDZhck1FenVoc25uZUM3NWhhX1lDS3VOdG1ZTzd1SDNXTzRuZDcwS1lMTXFHX2RyMGp5b3hDZ3NONFd3Q2lublJDY1hJVkVsQ1pKVkFQejc40gGzAUFVX3lxTE0wYU45UDVEVVhzWDlkcTBHMjFXSHNmeEQwVjJSUjd3QTNWTURTcWdFazd3aWxHd29jeU9seGdRd0htVG1zVnFRcFhxRVBwaERxd2NsTV9OZXpZMDNEblpXSmRiVGVxaWh4T3VGVmQ5QzRWMVlIcEdaNmFCSERzdk9pUkkwMGlhUGNURTRvSjJUOUZxMHQ5RU5sMzlZOE03SGhkblhOaDZST19NWXZRTWlGX0JB?oc=5"
     },
     {
       "termo": "Recife",
       "volume": "Últimas 12h",
-      "manchete": "Jornal da Paraíba: Novos pertences de desaparecida em viagem do Recife a João Pessoa são encontrados em canavial",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQWxOUU9HM2FnMFBMVXBySzdzZVUtU3lsNGFSQW1iSHhMMjVHRWM3NXBfbHlkQVNUUXpNOFhCSXhBcDJEX0xFMUNySUN6YXc4ejBORDlWak5VaFI1a1Y4OGU0d1RFYW1fdWY5YmlrMjZlQVdSRXFyTWh4dFVkeHlraUhXamxISXhJaVUzZ3BDSUZGN05XV0ZaVHpSRHZTeUVhUFNKNTZlOUdxYkVjc3hoQXFLbGQ1MHFhSzZzdVpzSUIwZjNSdDRJblRnRXNVdHfSAdcBQVVfeXFMTndmNUF2Y2I2Y1FRQXRaV0hnM3ZpYzgxRmFRWDc3bEUwd1RfM2NYa0EyX3lQeGlQdlp5akFEdTJPLVJ0bjhJSmo5RXJvbmhXOWZsdW1HMERkc0d6MUV2QlpLd0FNQXVlNDVLTHFiRExrYnhnc3JZaFEydi1MaHBUZ3lkUTFxLWRRdjdjbUFUdmtKelVMX1VSbWNRUUIyU0MweFVpd2xTRHY2Q0pTTVBlUU5iZFpSTV9JUm5RY09PNk5oNkJHWjFpVnBEMFNjQnZFLU5qUlZCSmc?oc=5"
+      "manchete": "Blog Edmar Lyra: Recife divulga calendário de tributos de 2027, e IPTU vence em 10 de fevereiro",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUV90TE0yRFVJWWxkOGExZmtneGljdnE1OFNYR2swdkotMW9QaVZyNHZ3My1JNGt0ZklSM1ZGbFFSS1ZLS2E1VGxHdExZb3phQ0Vhc1l6ZVBSVmhNUGs2OFBEekhvVW9zMWpCR2lrclRvX2pyQWx2cnFSNjR0N2pPUllocFhhUnhKLWcxdDM4V01CZHVSOFdxWjlkeUlJSGFCc0VIMHBDSQ?oc=5"
     },
     {
       "termo": "Recife",
@@ -227,8 +227,8 @@
     {
       "termo": "Recife",
       "volume": "Últimas 12h",
-      "manchete": "Blog Edmar Lyra: Virada Recife 2027 reúne 1,5 milhão de pessoas em três dias de festa na Praia do Pina",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQjVPTzVDcUxGRVB5OWc2MnRFVG4wUHlfMHVfaDlBYkNUakVWaHloX2pyMDREb2RqUlBPSWxfTmpVX3h5M0p1UTdCV0dwUWVPMktwdHBFYjdxdWtEd1cydnppOFdENmltV3NKQ3hhNzQyLTZUdmE1TXNhaFRMMm1LaGZHTUVra2ZKSllRTXpkRmViWnI1T09Bbmp3QjFuOXM1dTNzVy10b1dBR01BUThMag?oc=5"
+      "manchete": "RioMar Recife: Angry Birds 3 é a grande estreia da semana no Cinemark",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOM1ZoVzdaekE2RDE0dnBaNDFLTVc5SUpHVU1ScHE1MFI4Q2JYSmx0ak5yM1gxWHZnWGZoM1pfa1JUUlktM2N5al9MdGgzRE5uV3JrdFVWemxoYjZHQnZlVVZGY0lKVHp0ajNMRXl3S3REdE1RbXJEd0s2Mm1UajYxRHBGTFhVdFFoQUpkSEpuMWxrdTk1ZWxV?oc=5"
     },
     {
       "termo": "Região Metropolitana do Recife",
@@ -239,38 +239,38 @@
     {
       "termo": "Região Metropolitana do Recife",
       "volume": "Últimas 12h",
+      "manchete": "TV Guararapes: Buscas por jovem desaparecida em Igarassu encontram novos objetos",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNV0pYUGFvWmRzdlBfenBsNTFORkJLM19td2VCa3JzMWxLdTYxRDIzckZ4N1ZYclM0bGFVLU1kMGxMVEdvOVhCTEFvTnF3dFlmTFJka1hhbzByZXVfejZTTTUzTklQb3Z3VHJlbjFOdnhmWUVjSmhBM19Ya2dUR21jeG5KUVkxVXBEWlhGbVFJc3dvcUM5X2lYbGZsUVVkQXRFcEhlRGpGSndjN0Q2dGIwaWJGR2xGb2VRNFZzTUkxTnhPdw?oc=5"
+    },
+    {
+      "termo": "Região Metropolitana do Recife",
+      "volume": "Últimas 12h",
+      "manchete": "Terra: Novas tarifas de ônibus do Grande Recife começam a valer nesta sexta-feira (1º); veja valores",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOREowS0dsYjVxQVlxbVZ5bFhMZFIyMUZ3SmRqczItdmxacVNCRzNXQldhOUNqcFBkZ3VzZzZncnM1cE5iTHExaXNOZ0pwc3RYa1U4MEFHdEpuVHV3bDNRYk9hOExOT0Z0blV3Q2d2QUEtelo2TU5udlktemtoOHZ2cFBjcktBd0xPMHpjYTc0MUJrQko0cXR4R1o1SlE5RjRnRHZaUV9UQmhENTZPQ2M3U20taEZ4bkNub2h0S3JnQXBUMDdKc3d4cXRqdHFwSlpPOEY2dHM4LVVkRkdrODJBUkh3eTJzem5SVHFRY2ZDeDBpOFNIOTRFNkJMakZ1Zw?oc=5"
+    },
+    {
+      "termo": "Região Metropolitana do Recife",
+      "volume": "Últimas 12h",
+      "manchete": "Blog do Mário Flávio: Ano começa com ônibus mais caro no Grande Recife, embarque reajustado nas rodoviárias e gasolina com imposto maior em fevereiro",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQSHAtMjlMSmFsNGZYZ3gydXpORHRDMjNqMFRoV2ZYcGwxX2FHRXg1d0hOWnlYNmNoNHZacktjN2IwNVB3NW9iWmxTeUhsc0JmcUQwSm11T3lqMXpkUkZUUW9Vb0lndjZBSl9kTExvMzFwa0FNcGJEbzJTSmE3SG9VSzNsbmpTYUFQQW5FSWp2RWhYbnpwRHBJWWJHSkJ6Y1Z2Y2Z2VUptdG8tbFhMeXVyeGh6SUdfbU5rNENjY0YtV1FjamlhdDludC1iYzJBaThmZ1drbTg3LUs0dnJGUGljYUNNc0oyTTlTWm5YVWJWS2ktdw?oc=5"
+    },
+    {
+      "termo": "Região Metropolitana do Recife",
+      "volume": "Últimas 12h",
       "manchete": "ClickPB: Novos pertences de estudante desaparecida após sair do Recife para João Pessoa são encontrados em Pernambuco",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdXlpdmdhUFVpRkNEUkdvdG1NRmVFMS1meWNCUTlJRzI1dVpwV0cyVWIzUzFmYmZHb2pjTmRjZjFZT0VfQnFuMl9EMlUxZWJmRVU1N1hxZ3d1eTFZNG9nNkJlYUJYV1lSalBXZnhUeTE2VHNfckU5ZUo5bTkweDF0aklLZU10QQ?oc=5"
     },
     {
-      "termo": "Região Metropolitana do Recife",
+      "termo": "Alepe",
       "volume": "Últimas 12h",
-      "manchete": "G1: Estudante desaparecida em viagem de moto de PE para PB: veja o que se sabe sobre o caso",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUjYzS3pXZ0tWc2VIXzNTSzQyeUlPVlc4S3VzQ2Y4NjNHNjMwUWYxR3gwZzZpRmRqcmZtdDF0WFlSX3hYQWF3WmFWQTJTTTY2cS1menRWWF9wMTFEc19YRU0yV3lZbzZhMFpLSG51aEJZSmI4TGplc2NBVWR2NmtobHlvUXJRcWRaVk5lTlV2MUxLU25VVGdMWDZwek1ScTVjY2xoYW9OdzA5aDNQTDE0UWN5ckF1bkpGeG9MVTFTaFdKYnU1d0dweXhYUmZFaU9XY00yWWtWWS1JVHc40gHrAUFVX3lxTE1YZ1NoQ21SM0JYcldJaVBqTEdHU3IwT3FEbUZwVUF5Y082YTJYSzNIMmNROXJaN2NDT0thd3ZVbXdCS254a2VHSWVIQ21KX1dCbFZhWE1vU2IyLXd6UWVYTVFOODdwcWV5TXBaZGk5ZzZXdnVjWE9nV3hoSjd6SVBDb0hLSERnNVppWlVOZnI3bTM0Q24xSElKVFcySjdPWXRHbE5wSHBlTUVjdUlIcnEweGtZX1RkU2luaFBTMU4ySVpBd2xCalBiUGNQNTFyVWRwVHV2U0ZvUG1DNjB5TzUzMlZzaXNWcjdIVVU?oc=5"
-    },
-    {
-      "termo": "Região Metropolitana do Recife",
-      "volume": "Últimas 12h",
-      "manchete": "Diario de Pernambuco: Pernambuco entra em 2027 com os olhos voltados para as eleições de 2028",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeVlnbFo4akR5NGVHYnhGc1RxVk56XzJaaEUxUDY3Zi1VaGZNQmR5R1Y2UUh6aUxXTVlOTnd3Mml1cmYwMDNGMDFRUE9aT3JKM2FFV21wMmN4YThEbXpHRE95NmZ2QXhrNUltWEQ2Mk8wTEJPOVJmMk9xY29sd1ZwU2xoVENyRG5ydUUxM1NaRmNCbEZTbFpQZ2Y3UXo5TTEyM2VNMVpHOFpDWUxHTnU0VVgweGJ3bWpPODR1VmtEQmhmVkNLalpyTnlweWlvOERjUmJyU0syVlhjUdIB3wFBVV95cUxNQWZJMUJFbXhrd29IRi1tOW9Xd2JfVXh1dnpIQUd3UTRndEJRLWFncThMNFFETlJ2ekZkMk5qWjlNQWhreVdfUGhuaW5hTm9PX0FBWkQxeV9PSTNEeUVEUERNaDd6UU1VRjFjS2poWlNPZ3BGWEg2LTJNSjNpOVBsNXpOZU9aeU1FTC03RndUSEtBMEEySkFEbWx6aUxQQXV0MXJQcDRfbHBjWFl5TC1lcWlFUDdCYnM1ZU80ZkRQcTM5UDRFUWVnV21BMjdLdm5GUG1jdmdHUE9TY0JrV3Zv?oc=5"
+      "manchete": "Blog Edmar Lyra: Raquel Lyra convida Carlos Veras para o secretariado em articulação pelo apoio do PT, diz Blog Dellas",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTXFGVXpaRnBXbmUzaktLWnlMaS1reFRINW92SVdzbzMxcGVveWYxbTNNeWVxZFAxZ0lqdU1EcGlQY3NVXzBkMVV4WHRsQVVHaXdPU0o2RWhOZXZwT0dldTVBZkVJYjUxY21wUlJWV0Fqek9ZUmtzS1EtOXpoU0gyejJESGJJaVc0VXgwaUY5QW84X19RbGloUzN4blhnTmFJVGxlX3VnWXpTMVU3STJaVk9yanFEbVltRkRXU0tvTDNUVTIwWUE?oc=5"
     },
     {
       "termo": "Alepe",
       "volume": "Últimas 12h",
-      "manchete": "Folha PE: Segundo mandato de Raquel Lyra pode ser marcado por relação pacificada com Legislativo",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMGxEc1psMVQ3VmtRNHpoZDFiQm5MSmJVYTZMS0Z2bjkxd3psVDU0cHZrOHYtdWREd1N3NG1WMUgxZV9zTVVrMXdhVzlPLVhRSmR4bDFUQ0VMR0p5alpTZmh2WnJvQmRvMWRJa21fMDFmSUsxUUh0SEpVM0ptYllfWEVhV3ZNQkZEU1J3QlEyUWtWV2NQUVVuTExKRTRLcmI5UEpVdU5EOWhkZnhRMHN5aFRIUDhYb2M3M2p6dF9ZTW1pOWxUSkNjWXVyd1RnOTBndW9tMjNJMTI3ZDQ?oc=5"
-    },
-    {
-      "termo": "Alepe",
-      "volume": "Últimas 12h",
-      "manchete": "Blog do Roberto Gonçalves: Raimundo Pimentel publica mensagem de Ano Novo após ano de desafios nas urnas em 2026",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZWxxTERhQUtOWWhEUGtrMlpaNnV2LVlxa21iNEN6dXdxM2p5WUV2RzdjaXBxSy1nbHJjYjktY3lYaWN0RjhPU3NaUF81bHBhYTNQZGpPZkM3VUlfRXVDNXMxUWtaaWk0TGJSbEJjYmFhWTRjeFA3WWhYTk85cElBa3oyemRzS0ptU3Z4bGh3dElqcWxHc0RScURLRFFIcHFwcEhaTm53ZFBrQ2c2ZEl6aW5sdTRoQWkzWWxVYWEtenRDdGhDZ0ZZ?oc=5"
-    },
-    {
-      "termo": "Governo de Pernambuco",
-      "volume": "Últimas 12h",
-      "manchete": "Edenevaldo Alves: Governo de Pernambuco recebe a sexta parcela dos precatórios do Fundef",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTWlrUkR4M1MtM1dWVXdZelZCbGZPNGxWSjNuZGFJQktxTHRONjNaeDhQWDRVdzJJcFFsYXFxMTU2MkVBOWMtUzVnZkl1cmxPMTdTZjliZFVCRzVQbmwyeFp0dFkwdktXM0pwNU96MUZISXNuSHp2SXdvRlczVmxtR3BPb2NPblBEa2lqTjdJWEVER2tFa2xtdEs4UG0tc09Kbjc5VQ?oc=5"
+      "manchete": "Blog do Roberto Gonçalves: Raquel Lyra diz que novo secretariado será anunciado no dia da posse, em 6 de janeiro",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQU0U0SWtIeU54Ymg0VlRsa3Q1WDZiakswM2pOVEl3akZEQmlEcTVWMGRrcTZmNnJIcjFHcnJNTVE4TmNOa3ZHQzljQTBSZDBCSV9hUkRudzNkZDR3U0RWZllBdk0zendSWXhGc2Y5WnhiTG50VDhvWEQ5S1FTUk5PTGg5S2NMR2xRaGoxbU5HbU9NZ1hqMElLbEhyODBOV2p5VEVQRjdWSkp4NWY3TkdXdkl1VGtTc3JMNmZ5TXdZZUVMRGNaaWc?oc=5"
     },
     {
       "termo": "Governo de Pernambuco",
@@ -293,56 +293,20 @@
   ],
   "picos": [
     {
-      "termo": "Judiciário",
-      "razao_aumento": 92.6,
+      "termo": "Cleitinho",
+      "razao_aumento": 87.0,
       "gatilho": {
         "rede": "Imprensa",
-        "fonte": "G1",
-        "hora": "2027-01-01T16:07:50Z",
-        "titulo": "Lula veta regra que pouparia Congresso e Judiciário de cortar gastos para atingir meta fiscal",
-        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVVc0ZjJPRjNiTS1aQWh2UzI3UGZLQ0VfdFpuc3JuOWo1TjNZUU5pRDgza2V6dkpCa1FUeVMydTZJdldrNWgzWGtKN2VQdEpKdVhSUjVFMHJvMXFsdnVQZDB1LTZVcVRXQVNad1N3enJMaEdhUGJSQUplMDFYM2pOTUdwQjlReUluQnpCVk9wWVJiTk91azlWLVVYcnhNRzZQZ1Z6RU1tb202SEVkQ1pBbGhCSWNXTFdrWnR6S05Nb0dzdEltbWlfbUo5ekpxb21KZ1FaR1Z4ZFdYZ3dyVWxEX3pR0gHwAUFVX3lxTE9tM1JZZDA5cDlzUDljc3BtMWpNM2lWYlo0ZGdRYnVNdWJ6LUMyclk1UHM2MVlqUjJxcHdhaDRnbDRwUEh6dnBFYk9sWVFiMTQxTHlWM2pJRDJhalN0U000XzUzcGJMMDhDSTJIaWZZd3gwNGdBTVkwcjZzdWYyMFVCU0Rad0FqaEM2N3RNREotUVdtdGVhUnlfM19MU1Y0WUdtdGwzb0VNYUtGQWNSNzMtODdhT3JIeWxsczk5TDRVZWdSMzdnaEdaUkZOeUFrTTRmQTFiQ0llMXVGN05QTnNQOWxKTVZaUE9ZRzhQM204cw?oc=5",
-        "peso": 1.0
-      }
-    },
-    {
-      "termo": "após decisão",
-      "razao_aumento": 77.7,
-      "gatilho": {
-        "rede": "Imprensa",
-        "fonte": "Aliados Brasil",
-        "hora": "2026-12-31T21:14:00Z",
-        "titulo": "Flávio Bolsonaro diz que Moraes “deixou de ser juiz há muito tempo” após decisão contra Jair Bolsonaro",
-        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxORGg3eHB3c3BLb2E2dEVOVXRFM2lHVjEwQ08wdUwwODgxSmRseWJTYmxVbTZuTm5mNHRTeDQxZzlWSzhuVExxUDBIalp2Nm43ZDhGMGg2WS1fbFZFSVlBS3dHWDZ0X2I5UU14c1pkc2pfaEtaVDViWTllbWdvV29mY3JDRFlpVVdTMXUzN3lVX0pjSUNqYTEzLXJrcFpTbnhZaTJQUjN1a2RrNUpkN2Y4Y050clJKb2thZnEwR1ozZkt2UUZLQnV4S01jZU1laGkzUk85RXlYbmxseXBpYl9BeUR3?oc=5",
-        "peso": 1.0
-      }
-    },
-    {
-      "termo": "Lula veta",
-      "razao_aumento": 74.1,
-      "gatilho": {
-        "rede": "Imprensa",
-        "fonte": "G1",
-        "hora": "2027-01-01T16:07:50Z",
-        "titulo": "Lula veta regra que pouparia Congresso e Judiciário de cortar gastos para atingir meta fiscal",
-        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVVc0ZjJPRjNiTS1aQWh2UzI3UGZLQ0VfdFpuc3JuOWo1TjNZUU5pRDgza2V6dkpCa1FUeVMydTZJdldrNWgzWGtKN2VQdEpKdVhSUjVFMHJvMXFsdnVQZDB1LTZVcVRXQVNad1N3enJMaEdhUGJSQUplMDFYM2pOTUdwQjlReUluQnpCVk9wWVJiTk91azlWLVVYcnhNRzZQZ1Z6RU1tb202SEVkQ1pBbGhCSWNXTFdrWnR6S05Nb0dzdEltbWlfbUo5ekpxb21KZ1FaR1Z4ZFdYZ3dyVWxEX3pR0gHwAUFVX3lxTE9tM1JZZDA5cDlzUDljc3BtMWpNM2lWYlo0ZGdRYnVNdWJ6LUMyclk1UHM2MVlqUjJxcHdhaDRnbDRwUEh6dnBFYk9sWVFiMTQxTHlWM2pJRDJhalN0U000XzUzcGJMMDhDSTJIaWZZd3gwNGdBTVkwcjZzdWYyMFVCU0Rad0FqaEM2N3RNREotUVdtdGVhUnlfM19MU1Y0WUdtdGwzb0VNYUtGQWNSNzMtODdhT3JIeWxsczk5TDRVZWdSMzdnaEdaUkZOeUFrTTRmQTFiQ0llMXVGN05QTnNQOWxKTVZaUE9ZRzhQM204cw?oc=5",
-        "peso": 1.0
-      }
-    },
-    {
-      "termo": "Congresso",
-      "razao_aumento": 63.8,
-      "gatilho": {
-        "rede": "Imprensa",
-        "fonte": "G1",
-        "hora": "2027-01-01T16:07:50Z",
-        "titulo": "Lula veta regra que pouparia Congresso e Judiciário de cortar gastos para atingir meta fiscal",
-        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVVc0ZjJPRjNiTS1aQWh2UzI3UGZLQ0VfdFpuc3JuOWo1TjNZUU5pRDgza2V6dkpCa1FUeVMydTZJdldrNWgzWGtKN2VQdEpKdVhSUjVFMHJvMXFsdnVQZDB1LTZVcVRXQVNad1N3enJMaEdhUGJSQUplMDFYM2pOTUdwQjlReUluQnpCVk9wWVJiTk91azlWLVVYcnhNRzZQZ1Z6RU1tb202SEVkQ1pBbGhCSWNXTFdrWnR6S05Nb0dzdEltbWlfbUo5ekpxb21KZ1FaR1Z4ZFdYZ3dyVWxEX3pR0gHwAUFVX3lxTE9tM1JZZDA5cDlzUDljc3BtMWpNM2lWYlo0ZGdRYnVNdWJ6LUMyclk1UHM2MVlqUjJxcHdhaDRnbDRwUEh6dnBFYk9sWVFiMTQxTHlWM2pJRDJhalN0U000XzUzcGJMMDhDSTJIaWZZd3gwNGdBTVkwcjZzdWYyMFVCU0Rad0FqaEM2N3RNREotUVdtdGVhUnlfM19MU1Y0WUdtdGwzb0VNYUtGQWNSNzMtODdhT3JIeWxsczk5TDRVZWdSMzdnaEdaUkZOeUFrTTRmQTFiQ0llMXVGN05QTnNQOWxKTVZaUE9ZRzhQM204cw?oc=5",
+        "fonte": "O Tempo",
+        "hora": "2027-01-01T22:28:24Z",
+        "titulo": "Vile pede visita a Jair Bolsonaro antes de decidir se aceita convite de Cleitinho para a Secom",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNU2hOckZTYWFJUUw2T0N1Tm01a3k3ZU0teG1ubE90SGl0NXFjV1VwUmtTTTlOWUtjVkZRMDNFNzhLWHRpWUF2RV84cFM0MVVaV2NkZUVsNDZ6bjVjdXJ2d2xYTzVlYS10WWtUMmZIZ1hQN09zcl80Y3cxQTQxRFY0WXV3UGNqNUNVRG9zRDdNQktwdDhRbzNEZGN4VXQ4ZlE2aFRhb2lhajkzUXdiUUZlSUhoV1VMdFpsVzUzdm9oVEJ3aERvRlZkaG85UzEzdmRBZjUwVUoyZ2twemROenc?oc=5",
         "peso": 1.0
       }
     },
     {
       "termo": "manter pena",
-      "razao_aumento": 62.5,
+      "razao_aumento": 66.8,
       "gatilho": {
         "rede": "Imprensa",
         "fonte": "Notícias ao Minuto Brasil",
@@ -354,7 +318,7 @@
     },
     {
       "termo": "milhão de pessoas",
-      "razao_aumento": 52.6,
+      "razao_aumento": 66.7,
       "gatilho": {
         "rede": "Imprensa",
         "fonte": "Diario de Pernambuco",
@@ -366,7 +330,7 @@
     },
     {
       "termo": "mandatos dos filhos",
-      "razao_aumento": 52.6,
+      "razao_aumento": 66.7,
       "gatilho": {
         "rede": "Imprensa",
         "fonte": "ICL Notícias",
@@ -377,14 +341,50 @@
       }
     },
     {
-      "termo": "parcela dos precatórios",
-      "razao_aumento": 42.6,
+      "termo": "Judiciário",
+      "razao_aumento": 66.6,
       "gatilho": {
         "rede": "Imprensa",
-        "fonte": "Blog do Carlos Britto",
-        "hora": "2027-01-01T11:34:27Z",
-        "titulo": "Governo de PE recebe sexta parcela dos precatórios do Fundef",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSGF4OUJzYWxLMk9uQWYwcFEweVZ2Um1WU01haVVYOVcxaThVTzZIQ25BWG1CSWM4bEpRNHNNWGhldUJBVjgxc1VnMlliWXBnQ05Dc0Y4cjhsMkl4b29TM2xzMjVVSWxXTVBab1dEcWNScjhtQ1VvVDUxOFNmT0tkM015LW1qeWJYcldnUVBfQ2lPZHox?oc=5",
+        "fonte": "G1",
+        "hora": "2027-01-01T16:07:50Z",
+        "titulo": "Lula veta regra que pouparia Congresso e Judiciário de cortar gastos para atingir meta fiscal",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVVc0ZjJPRjNiTS1aQWh2UzI3UGZLQ0VfdFpuc3JuOWo1TjNZUU5pRDgza2V6dkpCa1FUeVMydTZJdldrNWgzWGtKN2VQdEpKdVhSUjVFMHJvMXFsdnVQZDB1LTZVcVRXQVNad1N3enJMaEdhUGJSQUplMDFYM2pOTUdwQjlReUluQnpCVk9wWVJiTk91azlWLVVYcnhNRzZQZ1Z6RU1tb202SEVkQ1pBbGhCSWNXTFdrWnR6S05Nb0dzdEltbWlfbUo5ekpxb21KZ1FaR1Z4ZFdYZ3dyVWxEX3pR0gHwAUFVX3lxTE9tM1JZZDA5cDlzUDljc3BtMWpNM2lWYlo0ZGdRYnVNdWJ6LUMyclk1UHM2MVlqUjJxcHdhaDRnbDRwUEh6dnBFYk9sWVFiMTQxTHlWM2pJRDJhalN0U000XzUzcGJMMDhDSTJIaWZZd3gwNGdBTVkwcjZzdWYyMFVCU0Rad0FqaEM2N3RNREotUVdtdGVhUnlfM19MU1Y0WUdtdGwzb0VNYUtGQWNSNzMtODdhT3JIeWxsczk5TDRVZWdSMzdnaEdaUkZOeUFrTTRmQTFiQ0llMXVGN05QTnNQOWxKTVZaUE9ZRzhQM204cw?oc=5",
+        "peso": 1.0
+      }
+    },
+    {
+      "termo": "Aliado",
+      "razao_aumento": 65.2,
+      "gatilho": {
+        "rede": "Imprensa",
+        "fonte": "Rádio Itatiaia",
+        "hora": "2027-01-01T23:41:15Z",
+        "titulo": "Aliado de Bolsonaro que deve compor governo Cleitinho pede ao STF para visitar ex-presidente",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZERFd1Jkdk1EM3NWV0V4S21VMU5GQ2xDYnZyTFNlRFA2TXhHNlZ1R0kySHNDc0RaNERPaThub0FkMGJJT2dMR3dLdGJTSktqX21VWGxiZDFqVlZzZHhISWc0Q0NVQUs2YkZpdkI0NFBhZXFoWWFoU0xRbWJscm5JbWpJVU5uNUZBeXRsMWNtaFpPaEZfZmRwTWVJWmlIT0RCXy02dkZWbm9sMTlCdWlMX3JXMXB0Q1d1SXhiUEs3eHEtYmJtZ1B2dU01NkxIcGswUlBtMVRoRmtKU3VSVlJRNnlVUDdPbkE?oc=5",
+        "peso": 1.0
+      }
+    },
+    {
+      "termo": "Cleitinho pede",
+      "razao_aumento": 65.2,
+      "gatilho": {
+        "rede": "Imprensa",
+        "fonte": "Rádio Itatiaia",
+        "hora": "2027-01-01T23:41:15Z",
+        "titulo": "Aliado de Bolsonaro que deve compor governo Cleitinho pede ao STF para visitar ex-presidente",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZERFd1Jkdk1EM3NWV0V4S21VMU5GQ2xDYnZyTFNlRFA2TXhHNlZ1R0kySHNDc0RaNERPaThub0FkMGJJT2dMR3dLdGJTSktqX21VWGxiZDFqVlZzZHhISWc0Q0NVQUs2YkZpdkI0NFBhZXFoWWFoU0xRbWJscm5JbWpJVU5uNUZBeXRsMWNtaFpPaEZfZmRwTWVJWmlIT0RCXy02dkZWbm9sMTlCdWlMX3JXMXB0Q1d1SXhiUEs3eHEtYmJtZ1B2dU01NkxIcGswUlBtMVRoRmtKU3VSVlJRNnlVUDdPbkE?oc=5",
+        "peso": 1.0
+      }
+    },
+    {
+      "termo": "Pela primeira",
+      "razao_aumento": 62.5,
+      "gatilho": {
+        "rede": "Imprensa",
+        "fonte": "Agência Brasil",
+        "hora": "2027-01-01T16:11:00Z",
+        "titulo": "Pela primeira vez, posse presidencial será no dia 5 de janeiro",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUnRHbWlGUUw3Y2lKRnFfUC1HVjZXT0FtakxPYVNqQkFOLXRlcGNjM0pYbTBRa05sMllHbHExN3RzU292NFk3SmQ3OFhIeHU4bnVxWVB4LVc4blQ5QlM5ZHBhOFp4QWNBVlFyWkFYUDBDalZvVEpmQkptVGlvTVBTR19ZNGRweFg3bUxuRjYzOW5aS0kwRl9yWFV4TW01bTl5dkxBNkZPZ0FHeGw0azZtbFkxbHZtNF80S0MybEFEQkpwdnVpcTk1WlRjNHVjYjk2OXc?oc=5",
         "peso": 1.0
       }
     }
@@ -393,271 +393,271 @@
     {
       "termo": "Bolsonaro",
       "peso_relativo": 100.0,
-      "fatia_pct": 20.61,
-      "fontes_distintas": 31
+      "fatia_pct": 20.12,
+      "fontes_distintas": 28
     },
     {
       "termo": "Lula",
-      "peso_relativo": 88.2,
-      "fatia_pct": 18.18,
-      "fontes_distintas": 25
+      "peso_relativo": 78.8,
+      "fatia_pct": 15.85,
+      "fontes_distintas": 21
     },
     {
       "termo": "Flávio",
-      "peso_relativo": 52.9,
-      "fatia_pct": 10.91,
-      "fontes_distintas": 18
+      "peso_relativo": 54.5,
+      "fatia_pct": 10.98,
+      "fontes_distintas": 17
     },
     {
       "termo": "Flávio Bolsonaro",
-      "peso_relativo": 41.2,
-      "fatia_pct": 8.48,
-      "fontes_distintas": 14
+      "peso_relativo": 45.5,
+      "fatia_pct": 9.15,
+      "fontes_distintas": 15
     },
     {
-      "termo": "Virada",
-      "peso_relativo": 30.9,
-      "fatia_pct": 6.36,
-      "fontes_distintas": 7
+      "termo": "Raquel",
+      "peso_relativo": 21.2,
+      "fatia_pct": 4.27,
+      "fontes_distintas": 6
+    },
+    {
+      "termo": "Lyra",
+      "peso_relativo": 21.2,
+      "fatia_pct": 4.27,
+      "fontes_distintas": 6
+    },
+    {
+      "termo": "Raquel Lyra",
+      "peso_relativo": 21.2,
+      "fatia_pct": 4.27,
+      "fontes_distintas": 6
     },
     {
       "termo": "Moraes",
-      "peso_relativo": 23.5,
-      "fatia_pct": 4.85,
-      "fontes_distintas": 8
-    },
-    {
-      "termo": "Judiciário",
-      "peso_relativo": 20.6,
-      "fatia_pct": 4.24,
+      "peso_relativo": 21.2,
+      "fatia_pct": 4.27,
       "fontes_distintas": 7
     },
     {
-      "termo": "João",
-      "peso_relativo": 17.6,
-      "fatia_pct": 3.64,
-      "fontes_distintas": 5
-    },
-    {
-      "termo": "Campos",
-      "peso_relativo": 17.6,
-      "fatia_pct": 3.64,
-      "fontes_distintas": 5
-    },
-    {
-      "termo": "João Campos",
-      "peso_relativo": 17.6,
-      "fatia_pct": 3.64,
-      "fontes_distintas": 5
-    },
-    {
       "termo": "Congresso",
-      "peso_relativo": 17.6,
-      "fatia_pct": 3.64,
+      "peso_relativo": 18.2,
+      "fatia_pct": 3.66,
+      "fontes_distintas": 6
+    },
+    {
+      "termo": "Virada",
+      "peso_relativo": 18.2,
+      "fatia_pct": 3.66,
       "fontes_distintas": 6
     },
     {
       "termo": "Nordeste",
-      "peso_relativo": 17.6,
-      "fatia_pct": 3.64,
+      "peso_relativo": 18.2,
+      "fatia_pct": 3.66,
       "fontes_distintas": 1
     },
     {
-      "termo": "Arthur",
-      "peso_relativo": 16.8,
-      "fatia_pct": 3.45,
+      "termo": "Israel",
+      "peso_relativo": 17.3,
+      "fatia_pct": 3.48,
       "fontes_distintas": 1
     },
     {
-      "termo": "Sales",
-      "peso_relativo": 16.8,
-      "fatia_pct": 3.45,
+      "termo": "Teerã",
+      "peso_relativo": 16.4,
+      "fatia_pct": 3.29,
       "fontes_distintas": 1
     },
     {
-      "termo": "Arthur Sales",
-      "peso_relativo": 16.8,
-      "fatia_pct": 3.45,
+      "termo": "Iran",
+      "peso_relativo": 15.5,
+      "fatia_pct": 3.11,
       "fontes_distintas": 1
     },
     {
-      "termo": "Mamelodi",
-      "peso_relativo": 15.9,
-      "fatia_pct": 3.27,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "Sundowns",
-      "peso_relativo": 15.9,
-      "fatia_pct": 3.27,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "Mamelodi Sundowns",
-      "peso_relativo": 15.9,
-      "fatia_pct": 3.27,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "Raquel",
-      "peso_relativo": 14.7,
-      "fatia_pct": 3.03,
+      "termo": "João",
+      "peso_relativo": 15.2,
+      "fatia_pct": 3.05,
       "fontes_distintas": 4
     },
     {
-      "termo": "Lyra",
-      "peso_relativo": 14.7,
-      "fatia_pct": 3.03,
+      "termo": "Campos",
+      "peso_relativo": 15.2,
+      "fatia_pct": 3.05,
       "fontes_distintas": 4
     },
     {
-      "termo": "Raquel Lyra",
-      "peso_relativo": 14.7,
-      "fatia_pct": 3.03,
+      "termo": "João Campos",
+      "peso_relativo": 15.2,
+      "fatia_pct": 3.05,
       "fontes_distintas": 4
     },
     {
       "termo": "posse de Lula",
-      "peso_relativo": 14.7,
-      "fatia_pct": 3.03,
+      "peso_relativo": 15.2,
+      "fatia_pct": 3.05,
       "fontes_distintas": 4
     },
     {
-      "termo": "Lula veta",
-      "peso_relativo": 14.7,
-      "fatia_pct": 3.03,
+      "termo": "Judiciário",
+      "peso_relativo": 15.2,
+      "fatia_pct": 3.05,
+      "fontes_distintas": 5
+    },
+    {
+      "termo": "Jair",
+      "peso_relativo": 15.2,
+      "fatia_pct": 3.05,
+      "fontes_distintas": 5
+    },
+    {
+      "termo": "Jair Bolsonaro",
+      "peso_relativo": 15.2,
+      "fatia_pct": 3.05,
       "fontes_distintas": 5
     },
     {
       "termo": "Brasil",
-      "peso_relativo": 14.7,
-      "fatia_pct": 3.03,
+      "peso_relativo": 15.2,
+      "fatia_pct": 3.05,
       "fontes_distintas": 5
     },
     {
       "termo": "milhão de pessoas",
-      "peso_relativo": 14.7,
-      "fatia_pct": 3.03,
+      "peso_relativo": 15.2,
+      "fatia_pct": 3.05,
       "fontes_distintas": 5
     },
     {
       "termo": "Virada Recife",
-      "peso_relativo": 14.7,
-      "fatia_pct": 3.03,
+      "peso_relativo": 15.2,
+      "fatia_pct": 3.05,
       "fontes_distintas": 5
     },
     {
       "termo": "Pina",
-      "peso_relativo": 14.7,
-      "fatia_pct": 3.03,
+      "peso_relativo": 15.2,
+      "fatia_pct": 3.05,
       "fontes_distintas": 5
     },
     {
-      "termo": "Caio",
-      "peso_relativo": 14.1,
-      "fatia_pct": 2.91,
+      "termo": "Mojtaba",
+      "peso_relativo": 14.5,
+      "fatia_pct": 2.93,
       "fontes_distintas": 1
     },
     {
-      "termo": "Paulista",
-      "peso_relativo": 14.1,
-      "fatia_pct": 2.91,
+      "termo": "Khamenei",
+      "peso_relativo": 14.5,
+      "fatia_pct": 2.93,
       "fontes_distintas": 1
     },
     {
-      "termo": "Caio Paulista",
-      "peso_relativo": 14.1,
-      "fatia_pct": 2.91,
+      "termo": "Mojtaba Khamenei",
+      "peso_relativo": 14.5,
+      "fatia_pct": 2.93,
       "fontes_distintas": 1
     },
     {
-      "termo": "Mega",
-      "peso_relativo": 13.2,
-      "fatia_pct": 2.73,
+      "termo": "Mashhad",
+      "peso_relativo": 13.6,
+      "fatia_pct": 2.74,
       "fontes_distintas": 1
     },
     {
-      "termo": "Mega da Virada",
-      "peso_relativo": 13.2,
-      "fatia_pct": 2.73,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "Veiga",
-      "peso_relativo": 12.4,
-      "fatia_pct": 2.55,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "Jair",
-      "peso_relativo": 11.8,
-      "fatia_pct": 2.42,
+      "termo": "Lula veta",
+      "peso_relativo": 12.1,
+      "fatia_pct": 2.44,
       "fontes_distintas": 4
     },
     {
-      "termo": "Jair Bolsonaro",
-      "peso_relativo": 11.8,
-      "fatia_pct": 2.42,
-      "fontes_distintas": 4
-    },
-    {
-      "termo": "Nikolas",
-      "peso_relativo": 11.8,
-      "fatia_pct": 2.42,
-      "fontes_distintas": 4
-    },
-    {
-      "termo": "pena de Bolsonaro",
-      "peso_relativo": 11.8,
-      "fatia_pct": 2.42,
-      "fontes_distintas": 4
-    },
-    {
-      "termo": "Iowa",
-      "peso_relativo": 11.5,
-      "fatia_pct": 2.36,
-      "fontes_distintas": 1
-    },
-    {
-      "termo": "Rafael",
-      "peso_relativo": 10.9,
-      "fatia_pct": 2.24,
+      "termo": "Luiz",
+      "peso_relativo": 12.1,
+      "fatia_pct": 2.44,
       "fontes_distintas": 2
     },
     {
-      "termo": "Apolo",
-      "peso_relativo": 10.6,
-      "fatia_pct": 2.18,
+      "termo": "Cleitinho",
+      "peso_relativo": 12.1,
+      "fatia_pct": 2.44,
+      "fontes_distintas": 4
+    },
+    {
+      "termo": "Educação",
+      "peso_relativo": 11.8,
+      "fatia_pct": 2.38,
       "fontes_distintas": 1
     },
     {
-      "termo": "emilly vick",
-      "peso_relativo": 9.7,
-      "fatia_pct": 2.0,
+      "termo": "Cortes",
+      "peso_relativo": 11.8,
+      "fatia_pct": 2.38,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "Educação Sem Cortes",
+      "peso_relativo": 11.8,
+      "fatia_pct": 2.38,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "Aviv",
+      "peso_relativo": 10.9,
+      "fatia_pct": 2.2,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "Tel Aviv",
+      "peso_relativo": 10.9,
+      "fatia_pct": 2.2,
+      "fontes_distintas": 1
+    },
+    {
+      "termo": "Lyris",
+      "peso_relativo": 10.0,
+      "fatia_pct": 2.01,
       "fontes_distintas": 1
     },
     {
       "termo": "Legislativo",
-      "peso_relativo": 8.8,
-      "fatia_pct": 1.82,
+      "peso_relativo": 9.1,
+      "fatia_pct": 1.83,
       "fontes_distintas": 3
     },
     {
       "termo": "Fundef",
-      "peso_relativo": 8.8,
-      "fatia_pct": 1.82,
+      "peso_relativo": 9.1,
+      "fatia_pct": 1.83,
       "fontes_distintas": 3
     },
     {
       "termo": "sexta parcela",
-      "peso_relativo": 8.8,
-      "fatia_pct": 1.82,
+      "peso_relativo": 9.1,
+      "fatia_pct": 1.83,
       "fontes_distintas": 3
     },
     {
       "termo": "parcela dos precatórios",
-      "peso_relativo": 8.8,
-      "fatia_pct": 1.82,
+      "peso_relativo": 9.1,
+      "fatia_pct": 1.83,
+      "fontes_distintas": 3
+    },
+    {
+      "termo": "precatórios do Fundef",
+      "peso_relativo": 9.1,
+      "fatia_pct": 1.83,
+      "fontes_distintas": 3
+    },
+    {
+      "termo": "Ministério",
+      "peso_relativo": 9.1,
+      "fatia_pct": 1.83,
+      "fontes_distintas": 3
+    },
+    {
+      "termo": "Eduardo",
+      "peso_relativo": 9.1,
+      "fatia_pct": 1.83,
       "fontes_distintas": 3
     }
   ]
